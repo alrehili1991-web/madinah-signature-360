@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مبادرات وتحسينات البيئة التعليمية ومنجزات الاستعداد في منطقة المدينة المنورة">
+<title>MADINAH SIGNATURE 360 | مبادرات المدينة المنورة</title>
+<link rel="stylesheet" href="site.css">
+<script defer src="content.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="header">
+  <a href="#top" class="brand" aria-label="الصفحة الرئيسية"><span dir="ltr">MADINAH <b>360</b></span><small>منصة مبادرات المدينة المنورة</small></a>
+  <nav aria-label="التنقل الرئيسي"><a href="#initiatives">المبادرات</a><a href="#readiness">الاستعداد</a><a href="#library">المكتبة</a></nav>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="main-title">
+    <picture><source media="(max-width: 650px)" srcset="assets/city/nabawi-small.webp"><img fetchpriority="high" src="assets/city/nabawi.webp" alt="ساحات المسجد النبوي في المدينة المنورة"></picture>
+    <div class="hero-copy">
+      <p class="eyebrow">المدينة المنورة</p>
+      <h1 id="main-title" dir="ltr">MADINAH<br>SIGNATURE <span>360</span></h1>
+      <p>مبادرات ميدانية لتحسين البيئة التعليمية وتوثيق منجزات الاستعداد المدرسي.</p>
+      <a class="action" href="#initiatives">استكشف المبادرات <span aria-hidden="true">←</span></a>
+    </div>
+    <a class="photo-credit" href="#credits">ساحات المسجد النبوي</a>
+  </section>
+  <section class="section" id="initiatives">
+    <div class="section-head"><div><p class="eyebrow">البيئة التعليمية</p><h2>المبادرات الميدانية</h2></div><p id="count" role="status"></p></div>
+    <div class="filters"><label>بحث في المبادرات<input id="search" type="search" placeholder="مثال: النظافة أو ينبع"></label><label>المجال<select id="category"><option value="">جميع المجالات</option></select></label></div>
+    <div id="cards" class="cards"></div>
+    <noscript>فعّل JavaScript لعرض المبادرات والمكتبة.</noscript>
+  </section>
+  <section class="readiness" id="readiness">
+    <img src="assets/city/quba.webp" width="1080" height="810" loading="lazy" alt="مسجد قباء في المدينة المنورة">
+    <div><p class="eyebrow">العام الدراسي 1447هـ</p><h2>منجزات خطة الاستعداد</h2><p>أعمال السلامة والصيانة والنظافة، والزيارات الميدانية، وتحسينات البيئة المدرسية في منطقة المدينة المنورة.</p><button class="action" id="readiness-doc" type="button">استعرض عرض الاستعداد <span aria-hidden="true">←</span></button></div>
+  </section>
+  <section class="section" id="library"><div class="section-head"><div><p class="eyebrow">الوثائق والعروض</p><h2>مكتبة المشروع</h2></div></div><div id="documents" class="document-grid"></div></section>
+</main>
+<footer id="credits">
+  <img src="assets/archive/brand.png" alt="الهوية المؤسسية الواردة في ملفات المشروع" loading="lazy">
+  <div><b>حقوق صور معالم المدينة</b><ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Al-Masjid_al-Nabawi,_Medina_-_panoramio.jpg">المسجد النبوي · Vebra</a>، <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg">مسجد قباء · Kaliper1</a>، <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+  </ul><small>صُغّر حجم الصور وحُوّلت إلى WebP. يُقصّ إطار العرض بحسب الشاشة.</small></div>
+</footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="dialog-bar"><h2 id="viewer-title" tabindex="-1"></h2><form method="dialog"><button class="close" aria-label="إغلاق">×</button></form></div>
+  <div id="viewer-body" class="dialog-body"></div>
+</dialog>
+</body>
+</html>
