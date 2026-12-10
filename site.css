@@ -68,3 +68,30 @@ dialog{width:min(850px,calc(100% - 24px));max-height:88dvh;margin:auto;padding:0
 @media(prefers-reduced-motion:reduce){.photo-stage img,.showcase-media img{animation:none}}
 .photo-stage{grid-template:minmax(0,1fr)/minmax(0,1fr)}
 .photo-stage img,.card .photo-stage img,.dialog-body .photo-stage img{width:100%;height:100%;object-fit:scale-down}
+
+/* Field photography leads the initiative, with source documents one click away. */
+.photo-stage{background:radial-gradient(ellipse at center,#f0eee7,#e1ded3)}
+.photo-stage img{animation:photo-reveal .78s cubic-bezier(.2,.7,.3,1) both}
+.photo-play{border:1px solid #cfc9bb;background:white;border-radius:5px;padding:3px 10px;min-height:32px;color:var(--navy);font-size:.8rem}
+.photo-play:hover{background:#e9e4d7}
+.photo-toolbar{gap:9px}
+.photo-count{white-space:nowrap}
+.photo-caption{font-weight:650;color:var(--navy)}
+#viewer{width:min(1110px,calc(100% - 28px));border:0;background:#f9f7f1}
+#viewer .dialog-bar{background:#102338;color:#fff;border:0}
+#viewer .dialog-bar h2{line-height:1.3;color:white}
+#viewer .close{color:#fff;background:#ffffff14;border-color:#ffffff55}
+.initiative-intro{display:grid;gap:4px;padding:1px 2px}
+.initiative-intro .eyebrow{color:#765722}
+.initiative-views{display:flex;gap:6px;align-self:start;padding:4px;background:#eae6db;border-radius:8px;width:max-content}
+.view-switch{min-height:38px;border:0;border-radius:5px;background:transparent;color:var(--ink);padding:5px 19px;font-weight:700}
+.view-switch[aria-pressed=true]{background:white;box-shadow:0 1px 3px #1c263217}
+.initiative-evidence:not([hidden]){display:grid;gap:12px}
+#viewer .photo-viewer{border:1px solid #ddd7c9}
+#viewer .photo-stage{background:radial-gradient(ellipse at center,#25384b,#0d1b2a);height:min(56dvh,620px);padding:14px}
+#viewer .photo-stage img{object-fit:contain}
+#viewer .photo-stage:has(img[src*="doc8-photo-"] ) img,#viewer .photo-stage:has(img[src*="doc31-slide-39-"] ) img{object-fit:scale-down}
+@keyframes photo-reveal{from{opacity:.18;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+@media(max-width:570px){#viewer .photo-stage{height:min(49dvh,480px);padding:8px}#viewer .dialog-bar h2{font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){.photo-stage img{animation:none}}
+@media(max-width:570px){#viewer .photo-stage{height:clamp(220px,72vw,335px)}}

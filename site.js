@@ -7,7 +7,8 @@ const dialog = byId('viewer');
 const body = byId('viewer-body');
 const heading = byId('viewer-title');
 const number = new Intl.NumberFormat('ar-SA');
-const archive = file => 'assets/archive/' + encodeURIComponent(file);
+const refreshedPhoto = /^(?:doc8-photo-\d+|photo(?:1[1-7]|2[0-3]))\.webp$/;
+const archive = file => 'assets/archive/' + encodeURIComponent(file) + (refreshedPhoto.test(file) ? '?v=1.2' : '');
 const node = (tag, text, className) => {
   const element = document.createElement(tag);
   if (text) element.textContent = text;
@@ -41,48 +42,100 @@ function documentLink(file) {
 }
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const activeGalleries = new Set();
+
+function visibleInViewport(element) {
+  const frame = element.getBoundingClientRect();
+  return frame.bottom > 0 && frame.top < innerHeight && frame.height > 0;
+}
+
+setInterval(() => {
+  if (document.hidden) return;
+  for (const gallery of activeGalleries) {
+    if (!gallery.element.isConnected) activeGalleries.delete(gallery);
+    else gallery.tick();
+  }
+}, 1000);
 
 function photoLabel(photo, index) {
   return (photo.generated ? 'صورة توضيحية مولّدة' : 'صورة من الأرشيف') + ' ' + number.format(index + 1);
 }
 
-function photoViewer(photos, title, interactive = false) {
-  const group = node('div', null, interactive ? 'photo-viewer card-media' : 'photo-viewer');
+function photoViewer(photos, title, card = false) {
+  const group = node('div', null, card ? 'photo-viewer card-media' : 'photo-viewer');
   const stage = node('div', null, 'photo-stage');
   const caption = node('p', null, 'photo-caption');
   const counter = node('span', null, 'photo-count');
   const link = node('a', null, 'photo-link');
+  const multiple = photos.length > 1;
   link.target = '_blank';
   link.rel = 'noopener';
   let selected = 0;
+  let lastMotionPreference = reducedMotion.matches;
+  let playing = !lastMotionPreference && multiple;
+  let hovering = false;
+  let startedAt = performance.now();
 
   function show(index) {
     selected = (index + photos.length) % photos.length;
+    startedAt = performance.now();
     const photo = photos[selected];
-    const label = photoLabel(photo, selected);
-    const photoImage = image(photo.file, title + ' — ' + label);
+    const label = photo.label || photoLabel(photo, selected);
+    const nextImage = image(photo.file, title + ' — ' + label);
+    nextImage.decoding = 'async';
     link.href = archive(photo.file);
-    link.setAttribute('aria-label', label + '، فتح الصورة الأصلية');
-    link.replaceChildren(photoImage);
+    link.setAttribute('aria-label', label + '، فتح الصورة بالدقة المتاحة');
+    link.replaceChildren(nextImage);
     caption.textContent = label;
     counter.textContent = number.format(selected + 1) + ' / ' + number.format(photos.length);
   }
 
   stage.append(link);
   group.append(stage);
-  const toolbar = node('div', null, 'photo-toolbar');
-  if (photos.length > 1) {
-    toolbar.append(button('→', () => show(selected - 1), 'photo-arrow'));
-    toolbar.lastChild.setAttribute('aria-label', 'الصورة السابقة: ' + title);
+  const bar = node('div', null, 'photo-toolbar');
+  if (multiple) {
+    const previous = button('→', () => show(selected - 1), 'photo-arrow');
+    previous.setAttribute('aria-label', 'الصورة السابقة: ' + title);
+    bar.append(previous);
   }
-  toolbar.append(counter);
-  counter.setAttribute('role', 'status');
-  if (photos.length > 1) {
-    toolbar.append(button('←', () => show(selected + 1), 'photo-arrow'));
-    toolbar.lastChild.setAttribute('aria-label', 'الصورة التالية: ' + title);
+  bar.append(counter);
+  if (multiple) {
+    const next = button('←', () => show(selected + 1), 'photo-arrow');
+    next.setAttribute('aria-label', 'الصورة التالية: ' + title);
+    const playback = button('', () => {
+      playing = !playing;
+      startedAt = performance.now();
+      showPlayback();
+    }, 'photo-play');
+    function showPlayback() {
+      playback.textContent = playing ? 'إيقاف' : 'تشغيل';
+      playback.setAttribute('aria-label', (playing ? 'إيقاف عرض صور ' : 'تشغيل عرض صور ') + title);
+    }
+    showPlayback();
+    bar.append(next, playback);
+    group.addEventListener('pointerenter', event => { hovering = event.pointerType === 'mouse'; });
+    group.addEventListener('pointerleave', () => { hovering = false; });
+    activeGalleries.add({
+      element: group,
+      tick() {
+        if (reducedMotion.matches !== lastMotionPreference) {
+          lastMotionPreference = reducedMotion.matches;
+          if (lastMotionPreference) {
+            playing = false;
+            showPlayback();
+          }
+        }
+        if (!playing || hovering || (card && dialog.open) || !visibleInViewport(stage) ||
+          group.contains(document.activeElement)) {
+          startedAt = performance.now();
+          return;
+        }
+        if (performance.now() - startedAt >= (card ? 5200 : 4200)) show(selected + 1);
+      }
+    });
   }
-  group.append(toolbar);
-  if (!interactive || photos.some(photo => photo.generated)) group.append(caption);
+  group.append(bar);
+  if (!card || photos.some(photo => photo.generated || photo.label)) group.append(caption);
   show(0);
   return group;
 }
@@ -91,6 +144,7 @@ function photosFor(item) {
   const originals = item.images.filter(photo => !photo.generated);
   const photos = originals.concat(item.images.filter(photo => photo.generated));
   if (!photos.length && item.preview) photos.push({file: item.preview});
+  if (item.id === 2) return photos.map((photo, i) => ({...photo, label: i === 0 ? 'قبل التنظيف' : 'بعد التنظيف'}));
   return photos;
 }
 
@@ -187,12 +241,37 @@ function openDocument(doc, start = 0) {
 }
 
 function openInitiative(item) {
-  const content = [node('p', item.summary)];
-  if (item.images.length) content.push(photoViewer(item.images, item.title));
-  if (item.preview) content.push(image(item.preview, 'صفحة التوثيق الأصلية للمبادرة'));
+  const intro = node('div', null, 'initiative-intro');
+  intro.append(node('p', item.category, 'eyebrow'), node('p', item.summary));
+  const photos = photosFor(item);
   const doc = docs.find(record => record.id === item.source);
-  if (doc) content.push(button('استعرض الوثيقة المرتبطة', () => openDocument(doc, item.page - 1), 'text-button'));
-  openViewer(item.title, ...content);
+  const media = photos.length ? photoViewer(photos, item.title) : null;
+  const evidence = node('div', null, 'initiative-evidence');
+  if (item.preview) evidence.append(image(item.preview, 'صفحة التوثيق الأصلية للمبادرة'));
+  if (doc) evidence.append(button('افتح الوثيقة المرتبطة ←', () => openDocument(doc, item.page - 1), 'text-button'));
+  if (!evidence.childElementCount) {
+    openViewer(item.title, ...(media ? [intro, media] : [intro]));
+    return;
+  }
+  if (!media || !item.images.length) {
+    openViewer(item.title, intro, evidence);
+    return;
+  }
+
+  const bar = node('div', null, 'initiative-views');
+  const panel = node('div', null, 'initiative-panel');
+  const photoButton = button('الصور', () => showPanel(false), 'view-switch');
+  const documentButton = button('التوثيق', () => showPanel(true), 'view-switch');
+  function showPanel(showEvidence) {
+    photoButton.setAttribute('aria-pressed', String(!showEvidence));
+    documentButton.setAttribute('aria-pressed', String(showEvidence));
+    media.hidden = showEvidence;
+    evidence.hidden = !showEvidence;
+  }
+  bar.append(photoButton, documentButton);
+  panel.append(media, evidence);
+  showPanel(false);
+  openViewer(item.title, intro, bar, panel);
 }
 
 function renderCards() {
