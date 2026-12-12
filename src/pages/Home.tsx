@@ -1,7 +1,7 @@
 import {useEffect,useRef} from 'react'
 import gsap from 'gsap'
 import {ScrollTrigger} from 'gsap/ScrollTrigger'
-import {useApp,type Initiative} from '../lib/data'
+import {useApp,type Initiative,type Img} from '../lib/data'
 import {Lattice,Reveal,Pic,reduced} from '../components/ui'
 gsap.registerPlugin(ScrollTrigger)
 export default function Home(){
@@ -11,12 +11,9 @@ export default function Home(){
   const features=lead.length?lead:list.slice(0,4)
   const done=list.filter(i=>i.status&&/تم التنفيذ|تم التطبيق|منف|تمت المعالجة/.test(i.status.ar)).length
   const ws=(c.workshops??[]).filter(w=>w.visible&&w.gallery.length)
-  const visit=c.visits.find(v=>v.id==='ceo')??c.visits.find(v=>v.id!=='award')
-  const more=[
-    {to:'#/workshops',title:u('ورش العمل والاجتماعات','Workshops and meetings'),text:u('الدورات واللقاءات الموثّقة','Documented courses and meetings'),img:ws.find(w=>w.id==='gate-course')?.gallery[0]??ws[0]?.gallery[0]},
-    {to:'#/achievements',title:u('التكريم والزيارات','Recognition and visits'),text:u('زيارات القيادات والجولات الميدانية','Leadership and field visits'),img:visit?.gallery[1]??visit?.gallery[0]},
-    {to:'#/dashboard',title:u('المؤشرات','Impact figures'),text:u('الأرقام الموثّقة بمصادرها','Documented figures with sources'),img:by('bins')?.cover},
-    {to:'#/journey',title:u('رحلة الإنجاز','The journey'),text:u('المحطات حسب التاريخ','Milestones by date'),img:by('subsidence')?.cover}]
+  const allWs=(c.workshops??[]).filter(w=>w.visible).length
+  const picks=['gate-course','school-safety','partners','cleaning-training'].flatMap(id=>ws.filter(w=>w.id===id))
+  const stats=c.metrics.filter(m=>m.visible&&['buildings','gatekeepers','acInstalled','injuries'].includes(m.id))
   useEffect(()=>{
     if(reduced())return
     const ctx=gsap.context(()=>{
@@ -45,7 +42,8 @@ export default function Home(){
     </section>
 
     <section className="bg-night py-14 text-white md:py-20"><div className="wrap"><Reveal><p className="kicker !text-gold">{u('المدينة المنورة','Madinah')}</p><h2 className="display mt-2 text-3xl md:text-5xl">{u('من هنا يبدأ الأثر','Where the impact begins')}</h2></Reveal>
-      <figure className="mx-0 mt-8"><picture><source media="(max-width:700px)" srcSet="./brand/team-small.webp"/><img src="./brand/team.webp" alt={u('فريق العمل أمام مبنى تطوير بالمدينة المنورة','The team in front of the Tatweer building in Madinah')} width="2000" height="1144" loading="lazy" className="h-auto w-full rounded-sm"/></picture><figcaption className="mt-2 text-sm text-gold">{u('فريق العمل — المدينة المنورة','Our team — Madinah')}</figcaption></figure></div></section>
+    </div>
+      <figure className="team-photo mx-0 mb-0 mt-8 w-full"><picture><source media="(max-width:700px)" srcSet="./brand/team-small.webp"/><img src="./brand/team.webp" alt={u('فريق العمل أمام مبنى تطوير بالمدينة المنورة','The team in front of the Tatweer building in Madinah')} width="2000" height="1144" loading="lazy" className="block h-auto w-full"/></picture><figcaption className="wrap mt-2 text-sm text-gold">{u('فريق العمل — المدينة المنورة','Our team — Madinah')}</figcaption></figure></section>
 
     <section className="wrap py-20 md:py-28">
       <div className="grid items-center gap-8 lg:grid-cols-2">
@@ -55,13 +53,32 @@ export default function Home(){
       <ul className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">{c.axes.map(a=><li key={a.id}><a href={'#/initiatives?a='+a.id} className="axis-box group flex h-full flex-col rounded-md border border-ink/15 border-t-4 border-t-gold bg-white p-4 md:p-6"><h3 className="display text-base md:text-xl">{u(a.ar,a.en)}</h3><p className="mt-2 text-sm opacity-75">{list.filter(x=>x.axis===a.id).length} {u('مبادرات','initiatives')}</p><span className="mt-auto pt-4 font-bold text-teal-deep">{u('المزيد ←','More →')}</span></a></li>)}</ul>
     </section>
 
-    {c.visits.filter(v=>v.id==='award').map(v=><section key={v.id} className="bg-night py-20 text-white md:py-28"><figure className="wrap m-0 max-w-4xl text-center"><h2 className="display text-3xl text-gold md:text-5xl">{u('التكريم','Recognition')}</h2><Pic img={v.gallery[0]} full className="mt-6 h-auto w-full"/></figure></section>)}
+    <Block tone="dark" kicker={u('التكريم والزيارات','Recognition and visits')} title={u('الإنجازات','Achievements')}
+      text={u('تكريم، وزيارة الرؤساء التنفيذيين، وزيارة وزير التعليم لمدينة طيبة التعليمية، والزيارات الميدانية لفريق إدارة المرافق، موثّقة بصورها.','Recognition, the chief executives’ visit, the Minister of Education’s visit to Taibah Educational City, and facility team field visits, documented in photos.')}
+      photos={c.visits.flatMap(v=>v.gallery[0]?[{to:'#/achievements?w=v-'+v.id,label:t(v.title),img:v.gallery[0]}]:[]).slice(0,4)}
+      boxes={c.visits.slice(0,4).map(v=>({to:'#/achievements?w=v-'+v.id,title:t(v.title),note:u(v.gallery.length===1?'صورة واحدة':v.gallery.length===2?'صورتان':`${v.gallery.length} ${v.gallery.length<=10?'صور':'صورة'}`,`${v.gallery.length} photo${v.gallery.length===1?'':'s'}`)}))}/>
 
-    <section className="wrap py-20"><ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">{more.map(m=><li key={m.to}><a href={m.to} className="more-box group flex h-full flex-col overflow-hidden rounded-md border border-ink/15 bg-white">
-      {m.img&&<span className="block overflow-hidden"><Pic img={m.img} className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105" sizes="(max-width:1024px) 50vw, 25vw"/></span>}
-      <span className="flex flex-1 flex-col p-4"><b className="display text-base md:text-xl">{m.title}</b><span className="mt-1 text-sm opacity-75">{m.text}</span><span className="mt-auto pt-4 font-bold text-teal-deep">{u('المزيد ←','More →')}</span></span></a></li>)}</ul></section>
+    <Block kicker={u('تأهيل ومعرفة','Capability building')} title={u('ورش العمل','Workshops')}
+      text={u(`${allWs} من الورش والدورات والاجتماعات، منها دورة البواب المدرسي وتوعية الطلاب بالسلامة وتدريب الكوادر على أدوات التنظيف.`,`${allWs} workshops, courses and meetings, including gatekeeper training, student safety awareness and cleaning-tool training.`)}
+      photos={picks.flatMap(w=>[{to:'#/workshops?w='+w.id,label:t(w.title),img:w.gallery[0]}])}
+      boxes={picks.map(w=>({to:'#/workshops?w='+w.id,title:t(w.title),note:''}))}/>
+
+    <Block tone="dark" kicker={u('أرقام موثّقة','Documented figures')} title={u('المؤشرات','Impact figures')}
+      text={u('أبرز الأرقام الموثّقة من ملفات المبادرات، ولكل رقم مصدره في لوحة المؤشرات.','Key documented figures from the initiative files, each with its source on the dashboard.')}
+      photos={[]} boxes={stats.map(m=>({to:'#/dashboard',big:m.value.toLocaleString('en-US'),title:t(m.label),note:''}))}/>
 
     <section className="relative flex min-h-[70svh] items-center overflow-hidden text-white"><div className="absolute inset-0 overflow-hidden"><img src={'./'+s.closing.src} alt={u(s.closing.alt,s.closing.altEn??'')} loading="lazy" width={s.closing.w} height={s.closing.h} className="par h-[115%] w-full object-cover"/></div><div className="absolute inset-0 bg-night/65"/>
       <div className="wrap relative text-center"><p className="display text-3xl md:text-5xl">{u('الاستثمار في جودة البيئة التعليمية استثمار في مستقبل الأجيال.','Investing in learning environments is investing in future generations.')}</p><a href="#/journey" className="btn mt-8">{u('رحلة الإنجاز','The journey')}</a></div></section>
   </div>
+}
+type Tile={to:string;title:string;note:string;big?:string}
+function Block({kicker,title,text,photos,boxes,tone}:{kicker:string;title:string;text:string;photos:{to:string;label:string;img:Img}[];boxes:Tile[];tone?:'dark'}){
+  const {u}=useApp();const dark=tone==='dark'
+  return <section className={'home-block py-20 md:py-28 '+(dark?'bg-night text-white':'')}><div className="wrap">
+    <div className={'grid items-center gap-8 '+(photos.length?'lg:grid-cols-2':'')}>
+      <Reveal><p className={'kicker '+(dark?'!text-gold':'')}>{kicker}</p><h2 className="display mt-2 text-3xl md:text-5xl">{title}</h2><p className="mt-5 text-lg leading-loose md:text-xl">{text}</p></Reveal>
+      {photos.length>0&&<div className="grid grid-cols-2 gap-2">{photos.map(p=><a key={p.to} href={p.to} aria-label={p.label} className="block overflow-hidden rounded-sm"><Pic img={p.img} className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105" sizes="(max-width:1024px) 50vw, 25vw"/></a>)}</div>}</div>
+    <ul className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">{boxes.map(b=><li key={b.title}><a href={b.to} className="more-box flex h-full flex-col rounded-md border border-ink/15 border-t-4 border-t-gold bg-white p-4 text-ink md:p-6">
+      {b.big&&<span className="display text-4xl text-teal-deep md:text-5xl">{b.big}</span>}<h3 className="display text-base md:text-xl">{b.title}</h3>{b.note&&<p className="mt-2 text-sm opacity-75">{b.note}</p>}<span className="mt-auto pt-4 font-bold text-teal-deep">{u('المزيد ←','More →')}</span></a></li>)}</ul>
+  </div></section>
 }

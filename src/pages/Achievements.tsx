@@ -3,7 +3,7 @@ import {useApp} from '../lib/data'
 import {PageHead,Gallery,BeforeAfter} from '../components/ui'
 export default function Achievements({focus}:{focus:string|null}){
   const {c,t,u}=useApp()
-  useEffect(()=>{if(focus)setTimeout(()=>document.getElementById('w-'+focus)?.scrollIntoView(),80)},[focus])
+  useEffect(()=>{if(focus)setTimeout(()=>document.getElementById(focus.startsWith('v-')?focus:'w-'+focus)?.scrollIntoView(),80)},[focus])
   const jump=(id:string)=>document.getElementById(id)?.scrollIntoView({behavior:'smooth'})
   return <><PageHead kicker={u('العام الدراسي 1447هـ','Academic year 1447H')} title={u('التكريم والزيارات','Recognition and visits')}>{u('التكريم وزيارات القيادات والجولات الميدانية، بصورها الأصلية.','Recognition, leadership and field visits, with original photos.')}</PageHead>
     <nav className="sticky top-18 z-30 flex gap-2 overflow-x-auto border-b border-ink/15 bg-stone/95 px-4 py-3 whitespace-nowrap backdrop-blur" aria-label={u('مسارات العمل','Work streams')}>{c.works.map(w=><button key={w.id} className="pill shrink-0" onClick={()=>jump('w-'+w.id)}>{t(w.title)}</button>)}{c.visits.map(v=><button key={v.id} className="pill shrink-0" onClick={()=>jump('v-'+v.id)}>{t(v.title)}</button>)}</nav>
