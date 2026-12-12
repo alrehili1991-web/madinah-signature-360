@@ -10,7 +10,6 @@ export default function Home(){
   const by=(id:string)=>list.find(i=>i.id===id)
   const lead=[by('furniture'),by('partnership'),by('landscape'),by('ac-reuse')].filter(Boolean) as Initiative[]
   const features=lead.length?lead:list.slice(0,4)
-  const done=list.filter(i=>i.status&&/تم التنفيذ|تم التطبيق|منف|تمت المعالجة/.test(i.status.ar)).length
   const ws=(c.workshops??[]).filter(w=>w.visible&&w.gallery.length)
   const allWs=(c.workshops??[]).filter(w=>w.visible).length
   const picks=['gate-course','school-safety','partners','cleaning-training'].flatMap(id=>ws.filter(w=>w.id===id))
@@ -36,7 +35,7 @@ export default function Home(){
         <p className="rise display text-2xl text-gold md:text-3xl" style={{animationDelay:'.35s'}}>{t(s.subtitle)}</p>
         <h1 dir="ltr" className="rise my-2 text-[clamp(2.6rem,10vw,8.5rem)] leading-[.98] font-bold tracking-tight ltr:text-left rtl:text-right" style={{animationDelay:'.5s'}}>MADINAH<br/>SIGNATURE <span className="text-transparent [-webkit-text-stroke:1.5px_#e3c77f]">360</span></h1>
         <p className="rise max-w-xl text-lg md:text-2xl" style={{animationDelay:'.7s'}}>{t(s.tagline)}</p>
-        <dl className="key-figures rise mt-6 grid max-w-xl grid-cols-4 gap-2" style={{animationDelay:'.8s'}}>{([[list.length,u('مبادرة','Initiatives'),'#/initiatives'],[done,u('منجزة ومطبقة','Delivered'),'#/dashboard'],[allWs,u('ورش واجتماعات','Workshops'),'#/workshops'],[c.visits.length,u('تكريم وزيارات','Visits'),'#/achievements']] as [number,string,string][]).map(([n,label,to])=><a key={label} href={to} className="flex flex-col-reverse justify-end rounded-md border border-white/20 bg-night/50 p-2 text-center backdrop-blur"><dt className="text-[11px] leading-tight md:text-sm">{label}</dt><dd className="display m-0 text-3xl text-gold md:text-4xl">{n}</dd></a>)}</dl>
+        <dl className="key-figures rise mt-6 grid max-w-md grid-cols-3 gap-2" style={{animationDelay:'.8s'}}>{([[list.length,u('مبادرة','Initiatives'),'#/initiatives'],[allWs,u('ورش واجتماعات','Workshops'),'#/workshops'],[c.visits.length,u('تكريم وزيارات','Visits'),'#/achievements']] as [number,string,string][]).map(([n,label,to])=><a key={label} href={to} className="flex flex-col-reverse justify-end rounded-md border border-white/20 bg-night/50 p-2 text-center backdrop-blur"><dt className="text-[11px] leading-tight md:text-sm">{label}</dt><dd className="display m-0 text-3xl text-gold md:text-4xl">{n}</dd></a>)}</dl>
         <div className="rise mt-7 flex flex-wrap gap-3" style={{animationDelay:'.85s'}}><a className="btn" href="#/initiatives">{u('استكشف المبادرات','Explore initiatives')}</a><a className="btn-ghost !min-h-[46px]" href="#/present">{u('ابدأ العرض التنفيذي','Start presentation')} ▷</a></div>
       </div></div>
       <span className="absolute bottom-3 end-4 text-xs text-white/60">{u(s.hero.alt,s.hero.altEn??'')} · Vebra, CC BY 3.0</span>
