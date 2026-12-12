@@ -43,7 +43,9 @@ export default function Home(){
 
     <section className="bg-night py-14 text-white md:py-20"><div className="wrap"><Reveal><p className="kicker !text-gold">{u('المدينة المنورة','Madinah')}</p><h2 className="display mt-2 text-3xl md:text-5xl">{u('من هنا يبدأ الأثر','Where the impact begins')}</h2></Reveal>
     </div>
-      <figure className="team-photo mx-0 mb-0 mt-8 w-full"><picture><source media="(max-width:700px)" srcSet="./brand/team-small.webp"/><img src="./brand/team.webp" alt={u('فريق العمل أمام مبنى تطوير بالمدينة المنورة','The team in front of the Tatweer building in Madinah')} width="2000" height="1144" loading="lazy" className="block h-auto w-full"/></picture><figcaption className="wrap mt-2 text-sm text-gold">{u('فريق العمل — المدينة المنورة','Our team — Madinah')}</figcaption></figure></section>
+      <figure className="team-photo mx-0 mb-0 mt-8 w-full"><div className="team-stage relative flex justify-center overflow-hidden bg-black md:py-[5svh]">
+        <img src="./brand/team-small.webp" alt="" aria-hidden loading="lazy" className="absolute inset-0 hidden h-full w-full scale-110 object-cover opacity-40 blur-2xl md:block"/>
+        <picture className="relative block w-full md:w-auto md:shadow-[0_30px_90px_rgba(0,0,0,.7)]"><source media="(max-width:700px)" srcSet="./brand/team-small.webp"/><img src="./brand/team.webp" alt={u('فريق العمل أمام مبنى تطوير بالمدينة المنورة','The team in front of the Tatweer building in Madinah')} width="2000" height="1144" loading="lazy" className="block h-auto w-full md:max-h-[76svh] md:w-auto md:max-w-[92vw] md:rounded-sm"/></picture></div><figcaption className="wrap mt-3 text-sm text-gold">{u('فريق العمل — المدينة المنورة','Our team — Madinah')}</figcaption></figure></section>
 
     <section className="wrap py-20 md:py-28">
       <div className="grid items-center gap-8 lg:grid-cols-2">
