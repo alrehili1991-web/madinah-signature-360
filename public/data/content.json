@@ -3019,6 +3019,34 @@
  ],
  "workshops": [
   {
+   "id": "school-safety",
+   "title": {
+    "ar": "توعية الطلاب بالسلامة في المدرسة «خطوات آمنة»",
+    "en": "School safety awareness for students, “Safe Steps”"
+   },
+   "summary": {
+    "ar": "جلسات توعوية داخل الفصول ضمن مبادرة «خطوات آمنة».",
+    "en": "Classroom safety awareness sessions under the “Safe Steps” initiative."
+   },
+   "gallery": [
+    {
+     "src": "media/site-students.webp",
+     "thumb": "media/site-students.s.webp",
+     "w": 1280,
+     "h": 960,
+     "id": "site-students",
+     "alt": "توعية الطلاب داخل الفصل ضمن مبادرة «خطوات آمنة»",
+     "altEn": "Classroom safety awareness, “Safe Steps”",
+     "kind": "field"
+    }
+   ],
+   "source": "الموقع الرسمي للمبادرات",
+   "initiative": "safety-awareness",
+   "date": null,
+   "docs": [],
+   "visible": true
+  },
+  {
    "id": "gate-course",
    "title": {
     "ar": "ورشة دورة البواب المدرسي",
