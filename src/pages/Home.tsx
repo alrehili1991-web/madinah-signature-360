@@ -3,7 +3,7 @@ import gsap from 'gsap'
 import {ScrollTrigger} from 'gsap/ScrollTrigger'
 import {useApp,type Initiative,type Img} from '../lib/data'
 import {Lattice,Reveal,Pic,reduced} from '../components/ui'
-import {GOALS} from '../lib/goals'
+import {GOALS,WORKSHOP_PHRASE,WORKSHOP_START} from '../lib/goals'
 gsap.registerPlugin(ScrollTrigger)
 export default function Home(){
   const {c,t,u,list}=useApp();const root=useRef<HTMLDivElement>(null);const s=c.settings
@@ -47,23 +47,24 @@ export default function Home(){
         <img src="./brand/team-small.webp" alt="" aria-hidden loading="lazy" className="absolute inset-0 hidden h-full w-full scale-110 object-cover opacity-40 blur-2xl md:block"/>
         <picture className="relative block w-full md:w-auto md:shadow-[0_30px_90px_rgba(0,0,0,.7)]"><source media="(max-width:700px)" srcSet="./brand/team-small.webp"/><img src="./brand/team.webp" alt={u('فريق العمل أمام مبنى تطوير بالمدينة المنورة','The team in front of the Tatweer building in Madinah')} width="2000" height="1144" loading="lazy" className="block h-auto w-full md:max-h-[76svh] md:w-auto md:max-w-[92vw] md:rounded-sm"/></picture></div><figcaption className="wrap mt-3 text-sm text-gold">{u('فريق العمل — المدينة المنورة','Our team — Madinah')}</figcaption></figure></section>
 
-    <section className="wrap py-20 md:py-28">
-      <div className="grid items-center gap-8 lg:grid-cols-2">
-        <Reveal><p className="kicker">{u('نبذة','About')}</p><h2 className="display mt-2 text-3xl md:text-5xl">{u('المبادرات','Initiatives')}</h2>
-          <p className="mt-5 text-lg leading-loose md:text-xl">{u(`${list.length} مبادرة ميدانية في مدارس منطقة المدينة المنورة، من تأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي. لكل مبادرة قصتها وصورها.`,`${list.length} field initiatives in schools across the Madinah region, from furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care. Each one has its own story and photos.`)} {u(...GOALS.initiatives)}</p></Reveal>
-        <div className="grid grid-cols-2 gap-2">{features.map(i=><a key={i.id} href={'#/i/'+i.id} aria-label={t(i.title)} className="block overflow-hidden rounded-sm bg-night"><Pic img={i.cover} className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105" sizes="(max-width:1024px) 50vw, 25vw"/></a>)}</div></div>
-      <ul className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">{c.axes.map(a=><li key={a.id}><a href={'#/initiatives?a='+a.id} className="axis-box group flex h-full flex-col rounded-md border border-ink/15 border-t-4 border-t-gold bg-white p-4 md:p-6"><h3 className="display text-base md:text-xl">{u(a.ar,a.en)}</h3><p className="mt-2 text-sm opacity-75">{list.filter(x=>x.axis===a.id).length} {u('مبادرات','initiatives')}</p><span className="mt-auto pt-4 font-bold text-teal-deep">{u('المزيد ←','More →')}</span></a></li>)}</ul>
-    </section>
+    <Cine title={u('المبادرات','Initiatives')} bg={by('landscape')!.cover} pos="object-[center_70%]"
+      goal={u('توفير بيئة تعليمية آمنة ونظيفة ومستدامة في مدارس منطقة المدينة المنورة.','Safe, clean and sustainable learning environments in Madinah region schools.')}
+      ambition={u('بيئة تعليمية رائدة تسهم في تحقيق رؤية المملكة 2030 ومحورها «مجتمع حيوي».','Leading learning environments contributing to Saudi Vision 2030, “A Vibrant Society”.')}
+      about={u(`${list.length} مبادرة ميدانية، من تأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي.`,`${list.length} field initiatives, from furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care.`)}
+      cardClass="axis-box" cards={c.axes.flatMap(a=>{const g=a.id==='safety'?by('safety-awareness')?.gallery[0]:features.find(x=>x.axis===a.id)?.cover;const img=g??list.find(x=>x.axis===a.id)?.cover;return img?[{to:'#/initiatives?a='+a.id,title:u(a.ar,a.en),note:`${list.filter(x=>x.axis===a.id).length} ${u('مبادرات','initiatives')}`,img}]:[]})}/>
 
-    <Block goal={u(...GOALS.achievements)} tone="dark" kicker={u('التكريم والزيارات','Recognition and visits')} title={u('الإنجازات','Achievements')}
-      text={u('تكريم، وزيارة الرؤساء التنفيذيين، وزيارة وزير التعليم لمدينة طيبة التعليمية، والزيارات الميدانية لفريق إدارة المرافق، موثّقة بصورها.','Recognition, the chief executives’ visit, the Minister of Education’s visit to Taibah Educational City, and facility team field visits, documented in photos.')}
-      photos={c.visits.flatMap(v=>v.gallery[0]?[{to:'#/achievements?w=v-'+v.id,label:t(v.title),img:v.gallery[0]}]:[]).slice(0,4)}
-      boxes={c.visits.slice(0,4).map(v=>({to:'#/achievements?w=v-'+v.id,title:t(v.title),note:u(v.gallery.length===1?'صورة واحدة':v.gallery.length===2?'صورتان':`${v.gallery.length} ${v.gallery.length<=10?'صور':'صورة'}`,`${v.gallery.length} photo${v.gallery.length===1?'':'s'}`)}))}/>
+    <Cine title={u('التكريم والزيارات','Recognition and visits')} bg={(c.visits.find(v=>v.id==='minister')??c.visits[0]).gallery[0]}
+      goal={u('إبراز التميز وتقدير فرق العمل.','Showcase excellence and recognise teams.')}
+      ambition={u('ترسيخ التميز المؤسسي، إسهامًا في تحقيق رؤية المملكة 2030 ومحورها «وطن طموح».','Embed institutional excellence, contributing to Saudi Vision 2030, “An Ambitious Nation”.')}
+      about={u('التكريم، وزيارة الرؤساء التنفيذيين، وزيارة وزير التعليم لمدينة طيبة التعليمية، والزيارات الميدانية لفريق إدارة المرافق.','Recognition, the chief executives’ visit, the Minister of Education’s visit, and facility team field visits.')}
+      cards={c.visits.slice(0,4).flatMap(v=>v.gallery[0]?[{to:'#/achievements?w=v-'+v.id,title:t(v.title),note:u(v.gallery.length===1?'صورة واحدة':v.gallery.length===2?'صورتان':`${v.gallery.length} ${v.gallery.length<=10?'صور':'صورة'}`,`${v.gallery.length} photo${v.gallery.length===1?'':'s'}`),img:v.gallery[0]}]:[])}/>
 
-    <Block goal={u(...GOALS.workshops)} kicker={u('تأهيل ومعرفة','Capability building')} title={u('ورش العمل','Workshops')}
-      text={u(`${allWs} من الورش والدورات والاجتماعات، منها دورة البواب المدرسي وتوعية الطلاب بالسلامة وتدريب الكوادر على أدوات التنظيف.`,`${allWs} workshops, courses and meetings, including gatekeeper training, student safety awareness and cleaning-tool training.`)}
-      photos={picks.flatMap(w=>[{to:'#/workshops?w='+w.id,label:t(w.title),img:w.gallery[0]}])}
-      boxes={picks.map(w=>({to:'#/workshops?w='+w.id,title:t(w.title),note:''}))}/>
+    <Cine title={u('ورش العمل','Workshops')} bg={(picks[0]??ws[0]).gallery[0]}
+      goal={u('تأهيل الكوادر ورفع كفاءتها.','Train and upskill staff.')}
+      ambition={u('كوادر مؤهلة، دعمًا لمستهدفات رؤية المملكة 2030 في تنمية القدرات البشرية.','Qualified teams, supporting Saudi Vision 2030 human capability development.')}
+      about={u(`${WORKSHOP_PHRASE[0]} ${allWs} من الورش والدورات والاجتماعات.`,`${WORKSHOP_PHRASE[1]} ${allWs} workshops, courses and meetings.`)}
+      date={u(WORKSHOP_START[0],WORKSHOP_START[1])}
+      cards={picks.map(w=>({to:'#/workshops?w='+w.id,title:t(w.title),note:'',img:w.gallery[0]}))}/>
 
     <Block goal={u(...GOALS.dashboard)} tone="dark" kicker={u('أرقام موثّقة','Documented figures')} title={u('المؤشرات','Impact figures')}
       text={u('أبرز الأرقام الموثّقة من ملفات المبادرات، ولكل رقم مصدره في لوحة المؤشرات.','Key documented figures from the initiative files, each with its source on the dashboard.')}
@@ -72,6 +73,21 @@ export default function Home(){
     <section id="launch" className="home-launch relative flex min-h-[70svh] items-center overflow-hidden"><div className="absolute inset-0 overflow-hidden"><img src={'./'+s.closing.src} alt={u(s.closing.alt,s.closing.altEn??'')} loading="lazy" width={s.closing.w} height={s.closing.h} className="par h-[115%] w-full object-cover"/></div>
       <div className="launch-space wrap relative text-center">{s.launch&&<p className="display rounded-lg bg-night/70 p-6 text-2xl text-white md:text-4xl">{t(s.launch)}</p>}</div></section>
   </div>
+}
+type Card={to:string;title:string;note:string;img:Img}
+function Cine({title,bg,pos,goal,ambition,about,date,cards,cardClass=''}:{title:string;bg:Img;pos?:string;goal:string;ambition:string;about:string;date?:string;cards:Card[];cardClass?:string}){
+  const {u}=useApp()
+  return <section className="home-block cine bg-night py-10 text-white md:py-16"><div className="wrap">
+    <Reveal><div className="relative overflow-hidden rounded-2xl">
+      <Pic img={bg} full className={'absolute inset-0 h-full w-full object-cover '+(pos??'')} sizes="100vw"/>
+      <div className="absolute inset-0 bg-night/70 md:bg-transparent md:bg-gradient-to-l md:from-night/95 md:via-night/70 md:to-night/15 ltr:md:bg-gradient-to-r"/>
+      <div className="relative flex min-h-[440px] max-w-2xl flex-col justify-center gap-5 p-6 md:p-12"><h2 className="display text-4xl md:text-6xl">{title}</h2>
+        {[[u('الهدف','Goal'),goal],[u('الطموح','Ambition'),ambition]].map(([k,v])=><div key={k}><p className="font-bold text-gold">{k}</p><p className="mt-1 text-lg leading-loose md:text-2xl">{v}</p></div>)}</div></div></Reveal>
+    <p className="mt-6 text-base leading-loose text-white/85 md:text-lg">{about}</p>
+    {date&&<p className="workshop-start mt-2 font-bold text-gold">{date}</p>}
+    <ul className="mt-6 grid gap-3 md:grid-cols-2">{cards.map(k=><li key={k.to}><a href={k.to} className={'group flex h-full items-center gap-4 rounded-xl border border-gold/35 p-3 transition-colors hover:border-gold '+cardClass}>
+      <Pic img={k.img} className="h-20 w-28 shrink-0 rounded-lg object-cover md:h-24 md:w-36" sizes="150px"/><span className="flex-1"><b className="display block text-base md:text-xl">{k.title}</b>{k.note&&<span className="mt-1 block text-sm text-gold">{k.note}</span>}</span><span aria-hidden className="text-2xl text-gold">{u('←','→')}</span></a></li>)}</ul>
+  </div></section>
 }
 type Tile={to:string;title:string;note:string;big?:string}
 function Block({goal,kicker,title,text,photos,boxes,tone}:{goal:string;kicker:string;title:string;text:string;photos:{to:string;label:string;img:Img}[];boxes:Tile[];tone?:'dark'}){

@@ -77,6 +77,6 @@ function Footer(){
         <p><a className="underline" href="https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg" target="_blank" rel="noreferrer">{u('مسجد قباء','Quba Mosque')} — Kaliper1</a> · <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></p>
         <p className="mt-1 text-white/50">{u('حُوّلت إلى WebP وأُضيف تدرّج لوني للعرض.','Converted to WebP, shown with a colour overlay.')}</p></div>
       <div className="md:text-end"><a href="#/studio" className="underline">{u('استوديو المحتوى','Content studio')}</a></div>
-      <p className="rights border-t border-white/15 pt-5 text-center font-bold text-gold md:col-span-3">{u('الحقوق محفوظة مكتب المدينة المنورة','All rights reserved — Madinah Office')}</p>
+      <p className="rights border-t border-white/15 pt-5 text-center font-bold text-gold md:col-span-3">{u('الحقوق محفوظة لمكتب المدينة المنورة','All rights reserved — Madinah Office')}</p>
     </div></footer>
 }

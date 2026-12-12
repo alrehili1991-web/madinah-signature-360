@@ -5,3 +5,5 @@ export const GOALS={
   workshops:['وهدفها تأهيل الكوادر ورفع كفاءتها، دعمًا لمستهدفات رؤية المملكة 2030 في تنمية القدرات البشرية.','Their goal is to train and upskill staff, supporting Saudi Vision 2030 human capability development.'],
   dashboard:['وهدفها متابعة الأداء بأرقام موثّقة، إسهامًا في تحقيق رؤية المملكة 2030 ومحورها «وطن طموح».','Their goal is to track performance with documented figures, contributing to Saudi Vision 2030 and its theme “An Ambitious Nation”.'],
 } as const
+export const WORKSHOP_PHRASE=['تأتي هذه المبادرة لتعزيز تبادل المعرفة والاستفادة من خبرات الفريق، وبما يسهم في تحسين جودة التنفيذ بالميدان.','This initiative strengthens knowledge sharing and draws on the team’s experience, improving delivery quality in the field.'] as const
+export const WORKSHOP_START=['تاريخ انطلاق ورش العمل: 4 فبراير 2026','Workshops launched: 4 February 2026'] as const
