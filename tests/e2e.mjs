@@ -44,6 +44,8 @@ await ctx.addInitScript(()=>sessionStorage.setItem('ms360-intro','1'))
 const go=async h=>{await p.evaluate(x=>{location.hash=x},h);await p.waitForSelector('#main h1');await p.waitForTimeout(500)}
 await p.goto(BASE);await p.waitForSelector('h1')
 check('logo loaded',await p.locator('header img').evaluate(i=>i.naturalWidth>0))
+await go('/');check('home: key figures',/12[\s\S]*7[\s\S]*4/.test((await p.locator('.key-figures').innerText())));check('home: team photo',await p.locator('img[src$="team.webp"]').count()===1);check('home: four category boxes',await p.locator('.axis-box').count()===4);check('home: no initiative list',await p.getByText('جميع المبادرات').count()===0)
+await p.locator('.axis-box[href$="a=assets"]').click();await p.waitForTimeout(800);check('category box opens filtered page',await p.locator('#main h2').count()===data.initiatives.filter(i=>i.axis==='assets').length)
 await go('/initiatives');await p.fill('input[type=search]','ينبع');await p.waitForTimeout(800)
 check('initiative search (ينبع)',await p.locator('#main h2').count()===3,String(await p.locator('#main h2').count()))
 await p.fill('input[type=search]','');await p.getByRole('button',{name:'استدامة الأصول وإعادة الاستخدام'}).click();await p.waitForTimeout(900)

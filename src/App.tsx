@@ -29,7 +29,7 @@ export default function App(){
   if(err)return <p className="p-10 text-center">تعذّر تحميل المحتوى. حدّث الصفحة.</p>
   if(!c)return <div className="min-h-screen bg-night"/>
   const {path,query}=route
-  const page=path==='/'?<Home/>:path==='/initiatives'?<Initiatives/>:path.startsWith('/i/')?<Detail key={path} id={path.slice(3)}/>:
+  const page=path==='/'?<Home/>:path==='/initiatives'?<Initiatives key={query.get('a')??''} axisId={query.get('a')}/>:path.startsWith('/i/')?<Detail key={path} id={path.slice(3)}/>:
     path==='/workshops'?<Workshops/>:path==='/achievements'?<Achievements focus={query.get('w')}/>:path==='/dashboard'?<Dashboard/>:path==='/map'?<MapPage/>:path==='/journey'?<Journey/>:
     path==='/library'?<Library d={query.get('d')} p={query.get('p')}/>:path==='/present'?<Present/>:path==='/assistant'?<Assistant/>:path==='/studio'?<Studio/>:<Home/>
   const bare=path==='/present'

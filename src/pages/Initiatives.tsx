@@ -3,8 +3,8 @@ import {AnimatePresence,motion} from 'motion/react'
 import {useApp} from '../lib/data'
 import {PageHead,Pic} from '../components/ui'
 import {norm} from '../lib/search'
-export default function Initiatives(){
-  const {c,t,u,list,axis}=useApp();const [a,setA]=useState(''),[q,setQ]=useState(''),[loc,setLoc]=useState('')
+export default function Initiatives({axisId}:{axisId?:string|null}){
+  const {c,t,u,list,axis}=useApp();const [a,setA]=useState(axisId??''),[q,setQ]=useState(''),[loc,setLoc]=useState('')
   const shown=list.filter(i=>(!a||i.axis===a)&&(!loc||i.location===loc||i.locations?.includes(loc))&&(!q||norm(`${i.title.ar} ${i.title.en} ${i.summary.ar} ${i.summary.en} ${i.place?.ar??''}`).includes(norm(q))))
   return <><PageHead kicker={u('المعرض التفاعلي','Interactive gallery')} title={u('المبادرات','Initiatives')}>{u('اختر مبادرة لمشاهدة قصتها وصورها ومستنداتها.','Pick an initiative to see its story, photos and documents.')}</PageHead>
     <div className="wrap py-8"><div className="flex flex-wrap items-center gap-2"><button className="pill" aria-pressed={!a} onClick={()=>setA('')}>{u('الكل','All')}</button>{c.axes.map(x=><button key={x.id} className="pill" aria-pressed={a===x.id} onClick={()=>setA(x.id)}>{u(x.ar,x.en)}</button>)}</div>
