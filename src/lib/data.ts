@@ -12,7 +12,7 @@ export type Doc={id:string;title:L;category:L;file:string;size:number;visible:bo
 export type Work={id:string;title:L;slides:number[];gallery:Img[];pairs:Pair[]}
 export type Workshop={id:string;title:L;summary:L;gallery:Img[];source:string;initiative?:string|null;date?:string|null;docs:string[];visible:boolean}
 export type Content={version:number;
-  settings:{title:string;subtitle:L;tagline:L;hero:Img;closing:Img;presentation:{seconds:number;ids:string[]}};
+  settings:{title:string;subtitle:L;tagline:L;hero:Img;closing:Img;launch?:L;presentation:{seconds:number;ids:string[]}};
   axes:{id:string;ar:string;en:string}[];initiatives:Initiative[];works:Work[];visits:{id:string;title:L;gallery:Img[]}[];workshops?:Workshop[];
   metrics:Metric[];charts:Chart[];timeline:{date:string;title:L;image:Img;initiative:string|null;basis:string}[];
   places:{id:string;name:L;lat:number;lng:number}[];documents:Doc[]}

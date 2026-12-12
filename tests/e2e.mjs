@@ -44,7 +44,7 @@ await ctx.addInitScript(()=>sessionStorage.setItem('ms360-intro','1'))
 const go=async h=>{await p.evaluate(x=>{location.hash=x},h);await p.waitForSelector('#main h1');await p.waitForTimeout(500)}
 await p.goto(BASE);await p.waitForSelector('h1')
 check('logo loaded',await p.locator('header img').evaluate(i=>i.naturalWidth>0))
-await go('/');check('home: key figures',/12[\s\S]*7[\s\S]*4/.test((await p.locator('.key-figures').innerText())));check('home: team photo full width',await p.locator('.team-photo img').evaluate(i=>Math.abs(i.getBoundingClientRect().width-document.documentElement.clientWidth)<2));check('home: sections share one layout',await p.locator('.home-block').count()===3);await p.locator('.home-block a[href*="w=v-minister"]').first().click();await p.waitForTimeout(1200);check('achievement box jumps to its section',await p.locator('#v-minister').evaluate(e=>Math.abs(e.getBoundingClientRect().top)<250));await go('/');check('home: team photo',await p.locator('img[src$="team.webp"]').count()===1);check('home: four category boxes',await p.locator('.axis-box').count()===4);check('home: no initiative list',await p.getByText('جميع المبادرات').count()===0)
+await go('/');check('home: key figures',/12[\s\S]*7[\s\S]*7[\s\S]*4/.test((await p.locator('.key-figures').innerText())));check('home: team photo full width',await p.locator('.team-photo img').evaluate(i=>Math.abs(i.getBoundingClientRect().width-document.documentElement.clientWidth)<2));check('home: sections share one layout',await p.locator('.home-block').count()===3);await p.locator('.home-block a[href*="w=v-minister"]').first().click();await p.waitForTimeout(1200);check('achievement box jumps to its section',await p.locator('#v-minister').evaluate(e=>Math.abs(e.getBoundingClientRect().top)<250));await go('/');check('home: team photo',await p.locator('img[src$="team.webp"]').count()===1);check('home: four category boxes',await p.locator('.axis-box').count()===4);check('home: no initiative list',await p.getByText('جميع المبادرات').count()===0)
 await p.locator('.axis-box[href$="a=assets"]').click();await p.waitForTimeout(800);check('category box opens filtered page',await p.locator('#main h2').count()===data.initiatives.filter(i=>i.axis==='assets').length)
 await go('/initiatives');await p.fill('input[type=search]','ينبع');await p.waitForTimeout(800)
 check('initiative search (ينبع)',await p.locator('#main h2').count()===3,String(await p.locator('#main h2').count()))
@@ -82,6 +82,14 @@ await p.getByRole('button',{name:'إلغاء المعاينة'}).click();await p
 await go('/');const bg=()=>p.evaluate(()=>getComputedStyle(document.querySelector('footer')).backgroundColor)
 const g=await bg();await p.locator('.theme-btn').click();const n=await bg();check('colour toggle',g!==n,g+' -> '+n);await p.reload();await p.waitForSelector('#main h1');check('colour choice remembered',await bg()===n);await p.locator('.theme-btn').click();check('back to green',await bg()===g)
 await p.getByRole('button',{name:'EN',exact:true}).click();check('English + LTR',await p.evaluate(()=>document.documentElement.dir==='ltr')&&(await p.locator('#main').innerText()).includes('Explore initiatives'))
+// reports: every initiative, workshop and visit has a PDF, and pages link to it
+await go('/');check('home: launch message space, no Quba section',(await p.locator('.launch-space').innerText()).trim()===''&&await p.locator('#main img[src*="quba"]').count()===0);check('home: Vision 2030 line per section',await p.locator('.vision').count()===4);check('footer rights',(await p.locator('footer .rights').innerText()).match(/مكتب المدينة المنورة|Madinah Office/)!==null)
+const reports=[...data.initiatives.map(i=>i.id),...data.workshops.map(w=>'ws-'+w.id),...data.visits.map(v=>'v-'+v.id)]
+const bad=[];for(const id of reports){const r=await p.request.get(new URL('reports/'+id+'.pdf',BASE).href);if(!r.ok()||(await r.body()).subarray(0,4).toString()!=='%PDF')bad.push(id)}
+check('a report PDF for every item ('+reports.length+')',!bad.length,bad.join(' '))
+await go('/i/furniture');check('initiative report link',await p.locator('.report-links a[href$="reports/furniture.pdf"]').count()===2)
+await go('/workshops');check('workshop report links',await p.locator('.report-links').count()===data.workshops.length)
+await go('/achievements');check('achievement report links',await p.locator('.report-links').count()===data.visits.length)
 // internal / personal data must not be in the build
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(d+'/'+e.name):[d+'/'+e.name])
 const txt=walk('dist').filter(f=>/\.(json|js|html)$/.test(f)).map(f=>fs.readFileSync(f,'utf8')).join('')

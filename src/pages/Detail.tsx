@@ -1,6 +1,6 @@
 import {useEffect} from 'react'
 import {useApp,type L} from '../lib/data'
-import {Pic,Gallery,BeforeAfter,Reveal,Counter,Lattice,Tag} from '../components/ui'
+import {Pic,Gallery,BeforeAfter,Reveal,Counter,Lattice,Tag,ReportLinks} from '../components/ui'
 export default function Detail({id}:{id:string}){
   const {c,t,u,list,axis}=useApp();const n=list.findIndex(i=>i.id===id);const i=list[n]
   useEffect(()=>{if(i){const x=list[(n+1)%list.length];const im=new Image();im.src='./'+x.cover.src}},[n])
@@ -12,7 +12,7 @@ export default function Detail({id}:{id:string}){
   return <article>
     <header className="relative overflow-hidden bg-night pt-24 text-white"><Lattice className="opacity-[.08]"/>
       <div className="relative grid lg:min-h-[88svh] lg:grid-cols-[1fr_1.25fr]">
-        <div className="order-2 flex flex-col justify-end p-6 md:p-12 lg:order-1"><a href="#/initiatives" className="mb-6 text-sm text-white/60 underline">{u('كل المبادرات','All initiatives')}</a><p className="kicker">{axis(i.axis)}</p><h1 className="display rise mt-2 text-4xl md:text-6xl">{t(i.title)}</h1><p className="rise mt-5 max-w-xl text-lg text-white/80" style={{animationDelay:'.2s'}}>{t(i.summary)}</p></div>
+        <div className="order-2 flex flex-col justify-end p-6 md:p-12 lg:order-1"><a href="#/initiatives" className="mb-6 text-sm text-white/60 underline">{u('كل المبادرات','All initiatives')}</a><p className="kicker">{axis(i.axis)}</p><h1 className="display rise mt-2 text-4xl md:text-6xl">{t(i.title)}</h1><p className="rise mt-5 max-w-xl text-lg text-white/80" style={{animationDelay:'.2s'}}>{t(i.summary)}</p><ReportLinks id={i.id}/></div>
         <figure className="order-1 m-0 flex items-center justify-center p-3 lg:order-2"><Pic img={i.cover} full eager className="unveil max-h-[60svh] w-auto max-w-full object-contain lg:max-h-[82svh]"/><figcaption className="sr-only">{i.cover.alt}</figcaption><span className="absolute top-28 end-4"><Tag img={i.cover}/></span></figure>
       </div></header>
     {(meta.length>0||i.highlight)&&<dl className="wrap grid gap-6 border-b border-ink/15 py-10 sm:grid-cols-2 lg:grid-cols-5">

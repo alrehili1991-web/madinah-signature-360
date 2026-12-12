@@ -67,3 +67,8 @@ export function PageHead({kicker,title,children}:{kicker:string;title:string;chi
   return <section className="relative overflow-hidden bg-night pt-32 pb-12 text-white md:pt-40 md:pb-16"><Lattice className="opacity-[.09] [mask-image:linear-gradient(to_left,black,transparent)]"/>
     <div className="wrap relative"><p className="kicker">{kicker}</p><h1 className="display rise mt-2 text-4xl md:text-6xl">{title}</h1>{children&&<div className="mt-4 max-w-2xl text-white/75">{children}</div>}</div></section>
 }
+
+export function ReportLinks({id}:{id:string}){
+  const href=`./reports/${id}.pdf`
+  return <p className="report-links mt-5 flex flex-wrap gap-3"><a className="btn" href={href} target="_blank" rel="noopener">عرض وطباعة التقرير</a><a className="pill inline-flex items-center" href={href} download>تحميل PDF</a></p>
+}
