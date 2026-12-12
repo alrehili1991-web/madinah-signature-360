@@ -1,0 +1,4317 @@
+{
+ "version": 1,
+ "settings": {
+  "title": "MADINAH SIGNATURE 360",
+  "subtitle": {
+   "ar": "مبادرات طيبة",
+   "en": "Taibah Initiatives"
+  },
+  "tagline": {
+   "ar": "من طيبة نصنع الأثر، وبالابتكار نرتقي بالبيئة التعليمية.",
+   "en": "From Taibah we create impact; with innovation we elevate learning environments."
+  },
+  "hero": {
+   "src": "brand/nabawi.webp",
+   "thumb": "brand/nabawi-small.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "ساحات المسجد النبوي الشريف",
+   "altEn": "The Prophet’s Mosque courtyards"
+  },
+  "closing": {
+   "src": "brand/quba.webp",
+   "thumb": "brand/quba.webp",
+   "w": 1080,
+   "h": 810,
+   "alt": "مسجد قباء",
+   "altEn": "Quba Mosque"
+  },
+  "presentation": {
+   "seconds": 8,
+   "ids": [
+    "partnership",
+    "desk-cleaning",
+    "furniture",
+    "ac-reuse",
+    "landscape",
+    "fragrance",
+    "gatekeeper",
+    "safety-awareness",
+    "bins",
+    "accessible-alarm",
+    "subsidence",
+    "expansion-joints"
+   ]
+  }
+ },
+ "axes": [
+  {
+   "id": "safety",
+   "ar": "الأمن والسلامة وتأهيل الكوادر",
+   "en": "Safety and capability building"
+  },
+  {
+   "id": "clean",
+   "ar": "النظافة الذكية والكفاءة التشغيلية",
+   "en": "Smart cleaning and operational efficiency"
+  },
+  {
+   "id": "assets",
+   "ar": "استدامة الأصول وإعادة الاستخدام",
+   "en": "Asset sustainability and reuse"
+  },
+  {
+   "id": "environment",
+   "ar": "جودة البيئة المحيطة والمظهر العام",
+   "en": "Surroundings and appearance"
+  }
+ ],
+ "initiatives": [
+  {
+   "id": "partnership",
+   "axis": "clean",
+   "title": {
+    "ar": "الشراكة التشغيلية وحلول النظافة المستدامة",
+    "en": "Operational partnership and sustainable cleaning"
+   },
+   "summary": {
+    "ar": "شراكة مع مدينة طيبة التعليمية للتربية الخاصة لتطبيق حلول نظافة مبتكرة وصديقة للبيئة تعتمد على البكتيريا النافعة.",
+    "en": "A partnership with Taibah Educational City for Special Education to apply eco-friendly, probiotic-based cleaning solutions."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/w6-9.webp",
+    "thumb": "media/w6-9.s.webp",
+    "w": 1600,
+    "h": 900,
+    "id": "w6-9",
+    "alt": "فريق المبادرة أمام مكتب التشخيص والنمو في مدينة طيبة التعليمية",
+    "altEn": "The team at the diagnosis and development office",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "جمع اجتماع موسّع وزيارة ميدانية الجهات المشاركة لبناء فهم مشترك للبيئة التشغيلية والاحتياجات الحالية، واستكشاف المجالات التي تضيف فيها حلول النظافة المتكاملة قيمة.",
+     "en": "A joint meeting and site visit brought the parties together to understand operating needs and explore where integrated cleaning solutions add value."
+    },
+    {
+     "ar": "جرى التطبيق بإشراف شركة تطوير للمباني وبالتعاون بين المجال العربي وشركة عالمنا أخضر، بمواد تمت مراجعتها واعتمادها من الجهات ذات العلاقة والاختصاص.",
+     "en": "Application is supervised by TBC with Al Majal Al Arabi and InnuScience, using materials reviewed and approved by the competent parties."
+    }
+   ],
+   "challenge": {
+    "ar": "رفع جودة خدمات النظافة وكفاءتها التشغيلية في مرافق متنوعة، منها تعليمية وطبية وحساسة.",
+    "en": "Raising cleaning quality and efficiency across educational, medical and sensitive facilities."
+   },
+   "goals": [
+    {
+     "ar": "الاتفاق على المجالات ذات الأولوية",
+     "en": "Agree priority areas"
+    },
+    {
+     "ar": "استكمال الدراسة أو التقييم الفني عند الحاجة",
+     "en": "Complete technical assessment where needed"
+    },
+    {
+     "ar": "مناقشة فرص التعاون والتقييم العملي ضمن نطاق مناسب",
+     "en": "Discuss cooperation and a practical trial scope"
+    }
+   ],
+   "steps": [
+    {
+     "ar": "اجتماع إطلاق المبادرة",
+     "en": "Launch meeting"
+    },
+    {
+     "ar": "الزيارة الميدانية لمدينة طيبة التعليمية",
+     "en": "Site visit"
+    },
+    {
+     "ar": "التطبيق في مدينة طيبة التعليمية وفي مدرسة أسماء بنت أبي بكر",
+     "en": "Application at Taibah city and Asma bint Abi Bakr school"
+    },
+    {
+     "ar": "توثيق النتائج بفيديو مقارنة قبل/بعد تمهيداً لتقييم التجربة والتوسع",
+     "en": "Document before/after results ahead of evaluation and scale-up"
+    }
+   ],
+   "results": [
+    {
+     "ar": "المحافظة على المرافق ورفع مستوى رضا المستفيدين (الأثر المستهدف كما ورد في التقرير)",
+     "en": "Protect facilities and raise satisfaction (intended impact, as stated in the report)"
+    }
+   ],
+   "partners": [
+    "شركة تطوير للمباني",
+    "الاستشاري LAND STERLING",
+    "إدارة مدينة طيبة التعليمية للتربية الخاصة",
+    "شركة المجال العربي",
+    "شركة InnuScience عالمنا أخضر"
+   ],
+   "location": "madinah",
+   "place": {
+    "ar": "مدينة طيبة التعليمية للتربية الخاصة — قطاع Cluster03-Zone30",
+    "en": "Taibah Educational City for Special Education"
+   },
+   "status": {
+    "ar": "تم التطبيق الميداني",
+    "en": "Applied on site"
+   },
+   "highlight": {
+    "value": 5,
+    "label": {
+     "ar": "جهات مشاركة",
+     "en": "participating parties"
+    }
+   },
+   "gallery": [
+    {
+     "src": "media/w6-7.webp",
+     "thumb": "media/w6-7.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-7",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية",
+     "altEn": "Site visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-3.webp",
+     "thumb": "media/w6-3.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-3",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية",
+     "altEn": "Site visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-5.webp",
+     "thumb": "media/w6-5.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-5",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية",
+     "altEn": "Site visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-6.webp",
+     "thumb": "media/w6-6.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-6",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية",
+     "altEn": "Site visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-0.webp",
+     "thumb": "media/w6-0.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-0",
+     "alt": "اجتماع إطلاق المبادرة",
+     "altEn": "Launch meeting",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-1.webp",
+     "thumb": "media/w6-1.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-1",
+     "alt": "اجتماع إطلاق المبادرة",
+     "altEn": "Launch meeting",
+     "kind": "field"
+    },
+    {
+     "src": "media/tayba-p03-05.webp",
+     "thumb": "media/tayba-p03-05.s.webp",
+     "w": 938,
+     "h": 528,
+     "id": "tayba-p03-05",
+     "alt": "من الزيارة الميدانية",
+     "altEn": "From the site visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/tayba-p05-02.webp",
+     "thumb": "media/tayba-p05-02.s.webp",
+     "w": 936,
+     "h": 684,
+     "id": "tayba-p05-02",
+     "alt": "بعض من أعمال عالمنا الأخضر (من ملف الشراكة)",
+     "altEn": "Sample work from InnuScience profile",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/ai-1.webp",
+     "thumb": "media/ai-1.s.webp",
+     "w": 1755,
+     "h": 896,
+     "id": "ai-1",
+     "alt": "تعبئة موزّع مادة التنظيف",
+     "altEn": "Refilling a cleaning dispenser",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/ai-2.webp",
+     "thumb": "media/ai-2.s.webp",
+     "w": 2167,
+     "h": 726,
+     "id": "ai-2",
+     "alt": "فريق النظافة مع أدوات التنظيف",
+     "altEn": "Cleaning team with tools",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/ai-4.webp",
+     "thumb": "media/ai-4.s.webp",
+     "w": 1210,
+     "h": 651,
+     "id": "ai-4",
+     "alt": "أدوات النظافة والتطهير الحديثة",
+     "altEn": "Cleaning equipment",
+     "kind": "illustrative"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "partnership",
+    "six"
+   ]
+  },
+  {
+   "id": "desk-cleaning",
+   "axis": "clean",
+   "title": {
+    "ar": "نظافة الطاولات والأسطح",
+    "en": "Desk and surface cleaning"
+   },
+   "summary": {
+    "ar": "آلية لإزالة آثار الأقلام والأحبار والكتابات من الطاولات والأبواب والنوافذ بمواد لا تؤثر على جودة الأسطح.",
+    "en": "Removing pen, ink and graffiti marks from desks, doors and windows with materials that do not damage surfaces."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/rd-s39-07.webp",
+    "thumb": "media/rd-s39-07.s.webp",
+    "w": 335,
+    "h": 252,
+    "id": "rd-s39-07",
+    "alt": "سطح طاولة طالب بعد المعالجة",
+    "altEn": "A student desk after treatment",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "آلية لتنظيف الطاولات والأسطح داخل المدارس من آثار الأقلام والأحبار والكتابات، بعد دراسة واختيار مواد تنظيف مناسبة وفعّالة.",
+     "en": "A method for cleaning school surfaces after studying and selecting suitable, effective materials."
+    }
+   ],
+   "challenge": {
+    "ar": "الأحبار والكتابات تشوّه الأسطح وتدفع إلى استبدالها أو معالجتها بشكل متكرر.",
+    "en": "Ink and writing deface surfaces and drive repeated replacement."
+   },
+   "goals": [
+    {
+     "ar": "رفع مستوى النظافة والمظهر العام للفصول والمرافق",
+     "en": "Improve cleanliness and appearance"
+    },
+    {
+     "ar": "تقليل تكرار استبدال الأسطح المتضررة أو معالجتها",
+     "en": "Reduce repeated replacement or treatment"
+    }
+   ],
+   "status": {
+    "ar": "ضمن المبادرات التطويرية",
+    "en": "Development initiative"
+   },
+   "location": null,
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s39-10.webp",
+     "thumb": "media/rd-s39-10.s.webp",
+     "w": 314,
+     "h": 237,
+     "id": "rd-s39-10",
+     "alt": "سطح طاولة أثناء المعالجة",
+     "altEn": "A desk during treatment",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s39-11.webp",
+     "thumb": "media/rd-s39-11.s.webp",
+     "w": 314,
+     "h": 237,
+     "id": "rd-s39-11",
+     "alt": "فصل بطاولات نظيفة",
+     "altEn": "A classroom with clean desks",
+     "kind": "field"
+    },
+    {
+     "src": "media/ai-3.webp",
+     "thumb": "media/ai-3.s.webp",
+     "w": 1794,
+     "h": 876,
+     "id": "ai-3",
+     "alt": "إزالة الكتابات عن سطح طاولة",
+     "altEn": "Removing writing from a desk",
+     "kind": "illustrative"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/six-p03-14.webp",
+      "thumb": "media/six-p03-14.s.webp",
+      "w": 542,
+      "h": 331,
+      "id": "six-p03-14",
+      "alt": "قبل — إزالة الكتابات والألوان عن طاولة",
+      "altEn": "Before — Removing paint and writing",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/six-p03-15.webp",
+      "thumb": "media/six-p03-15.s.webp",
+      "w": 542,
+      "h": 331,
+      "id": "six-p03-15",
+      "alt": "بعد — إزالة الكتابات والألوان عن طاولة",
+      "altEn": "After — Removing paint and writing",
+      "kind": "field"
+     },
+     "title": "إزالة الكتابات والألوان عن طاولة",
+     "titleEn": "Removing paint and writing",
+     "note": "زوج «قبل/بعد» كما ورد في ملف المبادرات"
+    },
+    {
+     "before": {
+      "src": "media/rd-s39-06.webp",
+      "thumb": "media/rd-s39-06.s.webp",
+      "w": 335,
+      "h": 252,
+      "id": "rd-s39-06",
+      "alt": "قبل — إزالة الأحبار من طاولة طالب",
+      "altEn": "Before — Ink removal from a desk",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s39-07.webp",
+      "thumb": "media/rd-s39-07.s.webp",
+      "w": 335,
+      "h": 252,
+      "id": "rd-s39-07",
+      "alt": "بعد — إزالة الأحبار من طاولة طالب",
+      "altEn": "After — Ink removal from a desk",
+      "kind": "field"
+     },
+     "title": "إزالة الأحبار من طاولة طالب",
+     "titleEn": "Ink removal from a desk",
+     "note": "زوج «قبل/بعد» كما ورد في عرض خطة الاستعداد"
+    }
+   ],
+   "docs": [
+    "six",
+    "readiness"
+   ]
+  },
+  {
+   "id": "furniture",
+   "axis": "assets",
+   "title": {
+    "ar": "إعادة تأهيل الأثاث المدرسي",
+    "en": "School furniture restoration"
+   },
+   "summary": {
+    "ar": "إعادة تأهيل الطاولات والكراسي من الفرز حتى إعادة الطلاء، لإطالة عمرها بدلاً من استبدالها.",
+    "en": "Restoring desks and chairs, from sorting to repainting, to extend their life instead of replacing them."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/dsc719.webp",
+    "thumb": "media/dsc719.s.webp",
+    "w": 2400,
+    "h": 1600,
+    "id": "dsc719",
+    "alt": "طاولات وكراسٍ بعد التأهيل",
+    "altEn": "Desks and chairs after restoration",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "عملية فنية وتنظيمية متكاملة تبدأ من الفرز وحتى إعادة الطلاء، تعيد الحياة للأثاث المدرسي وتعيده إلى المدرسة بحالة جديدة.",
+     "en": "An end-to-end technical process that returns furniture to schools in renewed condition."
+    }
+   ],
+   "challenge": {
+    "ar": "التخلص من الأثاث المتضرر يرفع الهدر ونسبة الاستبدال ويكدّس المستودعات.",
+    "en": "Discarding damaged furniture increases waste, replacement and storage clutter."
+   },
+   "goals": [
+    {
+     "ar": "رفع جودة البيئة التعليمية وجاهزية الفصول",
+     "en": "Raise classroom readiness"
+    },
+    {
+     "ar": "تقليل الهدر المالي بصيانة الأصول بدلاً من التخلص منها",
+     "en": "Reduce waste by maintaining assets"
+    },
+    {
+     "ar": "تنظيم المستودعات وتقليل التكدسات",
+     "en": "Tidy stores and reduce backlog"
+    }
+   ],
+   "steps": [
+    {
+     "ar": "تجميع الكراسي والطاولات",
+     "en": "Collect"
+    },
+    {
+     "ar": "شرح المهمة للفريق",
+     "en": "Brief the team"
+    },
+    {
+     "ar": "الفرز",
+     "en": "Sort"
+    },
+    {
+     "ar": "إزالة الملصقات وآثار الكتابة",
+     "en": "Remove stickers and marks"
+    },
+    {
+     "ar": "الصيانة وإعادة الطلاء",
+     "en": "Repair and repaint"
+    },
+    {
+     "ar": "إعادتها إلى المدرسة",
+     "en": "Return to school"
+    }
+   ],
+   "status": {
+    "ar": "تم التنفيذ",
+    "en": "Implemented"
+   },
+   "location": null,
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "gallery": [
+    {
+     "src": "media/dsc717.webp",
+     "thumb": "media/dsc717.s.webp",
+     "w": 2400,
+     "h": 1600,
+     "id": "dsc717",
+     "alt": "أعمال إزالة الملصقات عن أسطح الطاولات",
+     "altEn": "Removing stickers",
+     "kind": "field"
+    },
+    {
+     "src": "media/dsc700.webp",
+     "thumb": "media/dsc700.s.webp",
+     "w": 2400,
+     "h": 1600,
+     "id": "dsc700",
+     "alt": "الأثاث قبل التأهيل",
+     "altEn": "Before restoration",
+     "kind": "field"
+    },
+    {
+     "src": "media/dsc711.webp",
+     "thumb": "media/dsc711.s.webp",
+     "w": 2400,
+     "h": 1600,
+     "id": "dsc711",
+     "alt": "الأثاث قبل التأهيل",
+     "altEn": "Before restoration",
+     "kind": "field"
+    },
+    {
+     "src": "media/six-p04-15.webp",
+     "thumb": "media/six-p04-15.s.webp",
+     "w": 389,
+     "h": 368,
+     "id": "six-p04-15",
+     "alt": "مراحل التأهيل (من التقرير)",
+     "altEn": "Restoration stages",
+     "kind": "field"
+    },
+    {
+     "src": "media/six-p04-16.webp",
+     "thumb": "media/six-p04-16.s.webp",
+     "w": 389,
+     "h": 368,
+     "id": "six-p04-16",
+     "alt": "مراحل التأهيل (من التقرير)",
+     "altEn": "Restoration stages",
+     "kind": "field"
+    },
+    {
+     "src": "media/six-p04-17.webp",
+     "thumb": "media/six-p04-17.s.webp",
+     "w": 389,
+     "h": 365,
+     "id": "six-p04-17",
+     "alt": "مراحل التأهيل (من التقرير)",
+     "altEn": "Restoration stages",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/dsc700.webp",
+      "thumb": "media/dsc700.s.webp",
+      "w": 2400,
+      "h": 1600,
+      "id": "dsc700",
+      "alt": "قبل — طاولات وكراسي الطلاب",
+      "altEn": "Before — Student desks and chairs",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/dsc719.webp",
+      "thumb": "media/dsc719.s.webp",
+      "w": 2400,
+      "h": 1600,
+      "id": "dsc719",
+      "alt": "بعد — طاولات وكراسي الطلاب",
+      "altEn": "After — Student desks and chairs",
+      "kind": "field"
+     },
+     "title": "طاولات وكراسي الطلاب",
+     "titleEn": "Student desks and chairs",
+     "note": "صورتان بالإعداد نفسه من مجلد صور المبادرة"
+    },
+    {
+     "before": {
+      "src": "media/dsc711.webp",
+      "thumb": "media/dsc711.s.webp",
+      "w": 2400,
+      "h": 1600,
+      "id": "dsc711",
+      "alt": "قبل — طاولات وكراسي قبل التأهيل وبعده",
+      "altEn": "Before — Desks and chairs, before and after",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/site-after6.webp",
+      "thumb": "media/site-after6.s.webp",
+      "w": 1920,
+      "h": 1280,
+      "id": "site-after6",
+      "alt": "بعد — طاولات وكراسي قبل التأهيل وبعده",
+      "altEn": "After — Desks and chairs, before and after",
+      "kind": "field"
+     },
+     "title": "طاولات وكراسي قبل التأهيل وبعده",
+     "titleEn": "Desks and chairs, before and after",
+     "note": "زوج «قبل/بعد» كما ورد في الموقع الرسمي للمبادرات"
+    }
+   ],
+   "docs": [
+    "six"
+   ]
+  },
+  {
+   "id": "ac-reuse",
+   "axis": "assets",
+   "title": {
+    "ar": "تدوير المكيفات وإعادة استخدامها",
+    "en": "Air-conditioner reuse"
+   },
+   "summary": {
+    "ar": "إعادة استخدام المكيفات ذات الحالة الجيدة بين مشاريع الترميم والتأهيل ومدارس المرافق، بما يزيد على 150 مكيفاً.",
+    "en": "Redeploying more than 150 serviceable air conditioners between renovation projects and operating schools."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/six-p04-12.webp",
+    "thumb": "media/six-p04-12.s.webp",
+    "w": 860,
+    "h": 624,
+    "id": "six-p04-12",
+    "alt": "تحميل المكيفات لنقلها",
+    "altEn": "Loading units for transfer",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "الاستفادة من الأجهزة الصالحة للعمل بنقلها من مشاريع الترميم والتأهيل إلى المدارس بدلاً من استبدالها.",
+     "en": "Working units move from renovation projects to schools instead of being replaced."
+    }
+   ],
+   "challenge": {
+    "ar": "تلبية احتياجات التكييف في المدارس بسرعة مع ترشيد الإنفاق.",
+    "en": "Meeting cooling needs quickly while controlling spend."
+   },
+   "goals": [
+    {
+     "ar": "ترشيد الإنفاق بدل شراء أجهزة جديدة",
+     "en": "Avoid buying new units"
+    },
+    {
+     "ar": "تلبية احتياجات التكييف بسرعة أعلى ورفع جاهزية الفصول",
+     "en": "Faster response and readiness"
+    },
+    {
+     "ar": "تقليل الهدر ودعم استدامة الأصول",
+     "en": "Less waste, sustainable assets"
+    }
+   ],
+   "steps": [
+    {
+     "ar": "نقل المكيفات",
+     "en": "Transport"
+    },
+    {
+     "ar": "التوصيل داخل المدرسة",
+     "en": "Delivery inside the school"
+    },
+    {
+     "ar": "المناولة والتسليم",
+     "en": "Handover"
+    }
+   ],
+   "status": {
+    "ar": "تم التنفيذ",
+    "en": "Implemented"
+   },
+   "location": null,
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "highlight": {
+    "value": 150,
+    "prefix": "+",
+    "label": {
+     "ar": "مكيفاً أُعيد توظيفه",
+     "en": "units redeployed"
+    }
+   },
+   "gallery": [
+    {
+     "src": "media/six-p04-13.webp",
+     "thumb": "media/six-p04-13.s.webp",
+     "w": 860,
+     "h": 624,
+     "id": "six-p04-13",
+     "alt": "المناولة والتسليم",
+     "altEn": "Handling and handover",
+     "kind": "field"
+    },
+    {
+     "src": "media/six-p04-14.webp",
+     "thumb": "media/six-p04-14.s.webp",
+     "w": 860,
+     "h": 624,
+     "id": "six-p04-14",
+     "alt": "المناولة والتسليم",
+     "altEn": "Handling and handover",
+     "kind": "field"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "six"
+   ]
+  },
+  {
+   "id": "landscape",
+   "axis": "environment",
+   "title": {
+    "ar": "تحسين المظهر الخارجي ومكافحة الحشائش",
+    "en": "Grounds care and weed control"
+   },
+   "summary": {
+    "ar": "تنسيق المسطحات الخضراء ومكافحة الحشائش العشوائية بمادة معتمدة تراعي السلامة البيئية، مع تجربة مبيد لما بعد الإنبات في العلا.",
+    "en": "Grounds care and weed control with an approved, safety-conscious material, plus a post-emergence trial in AlUla."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/f8-0.webp",
+    "thumb": "media/f8-0.s.webp",
+    "w": 1200,
+    "h": 1600,
+    "id": "f8-0",
+    "alt": "أعمال العناية بالمسطحات أمام مدينة طيبة التعليمية للتربية الخاصة",
+    "altEn": "Grounds care at Taibah Educational City",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "دراسة واختيار مادة مناسبة لمكافحة الحشائش والنباتات العشوائية في محيط المدارس، مع التأكد من ملاءمتها لمحيط المنشآت التعليمية.",
+     "en": "Selecting a suitable material for weeds around schools and confirming it suits educational settings."
+    },
+    {
+     "ar": "وفي محافظة العلا جُرّب مبيد أعشاب لمكافحة الأعشاب بعد الإنبات بمحيط خنادق الصرف ونقاط التفتيش بالمدارس.",
+     "en": "In AlUla a post-emergence herbicide was trialled around drainage trenches and inspection points."
+    }
+   ],
+   "challenge": {
+    "ar": "الحشائش العشوائية في الساحات والمحيط الخارجي تشوّه المظهر العام.",
+    "en": "Uncontrolled weeds deface yards and surroundings."
+   },
+   "goals": [
+    {
+     "ar": "الحد من نمو الحشائش وإزالة التشوهات البصرية",
+     "en": "Limit weeds and visual clutter"
+    },
+    {
+     "ar": "استدامة النتائج والمحافظة على سلامة الطلاب والمرافق",
+     "en": "Sustain results safely"
+    }
+   ],
+   "status": {
+    "ar": "تم التنفيذ",
+    "en": "Implemented"
+   },
+   "location": "madinah",
+   "locations": [
+    "madinah",
+    "alula"
+   ],
+   "place": {
+    "ar": "مدينة طيبة التعليمية · محافظة العلا",
+    "en": "Taibah Educational City · AlUla"
+   },
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "gallery": [
+    {
+     "src": "media/f8-1.webp",
+     "thumb": "media/f8-1.s.webp",
+     "w": 1200,
+     "h": 1600,
+     "id": "f8-1",
+     "alt": "أعمال تنسيق المسطحات ورش الحشائش",
+     "altEn": "Grounds care and spraying",
+     "kind": "field"
+    },
+    {
+     "src": "media/f8-2.webp",
+     "thumb": "media/f8-2.s.webp",
+     "w": 1200,
+     "h": 1600,
+     "id": "f8-2",
+     "alt": "أعمال تنسيق المسطحات ورش الحشائش",
+     "altEn": "Grounds care and spraying",
+     "kind": "field"
+    },
+    {
+     "src": "media/f8-3.webp",
+     "thumb": "media/f8-3.s.webp",
+     "w": 1200,
+     "h": 1600,
+     "id": "f8-3",
+     "alt": "أعمال تنسيق المسطحات ورش الحشائش",
+     "altEn": "Grounds care and spraying",
+     "kind": "field"
+    },
+    {
+     "src": "media/f8-4.webp",
+     "thumb": "media/f8-4.s.webp",
+     "w": 1200,
+     "h": 1600,
+     "id": "f8-4",
+     "alt": "أعمال تنسيق المسطحات ورش الحشائش",
+     "altEn": "Grounds care and spraying",
+     "kind": "field"
+    },
+    {
+     "src": "media/f8-5.webp",
+     "thumb": "media/f8-5.s.webp",
+     "w": 1200,
+     "h": 1600,
+     "id": "f8-5",
+     "alt": "أعمال تنسيق المسطحات ورش الحشائش",
+     "altEn": "Grounds care and spraying",
+     "kind": "field"
+    },
+    {
+     "src": "media/f8-6.webp",
+     "thumb": "media/f8-6.s.webp",
+     "w": 1200,
+     "h": 1600,
+     "id": "f8-6",
+     "alt": "أعمال تنسيق المسطحات ورش الحشائش",
+     "altEn": "Grounds care and spraying",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/six-p05-08.webp",
+      "thumb": "media/six-p05-08.s.webp",
+      "w": 353,
+      "h": 331,
+      "id": "six-p05-08",
+      "alt": "قبل — إزالة الحشائش حول غرفة تفتيش",
+      "altEn": "Before — Weed removal around a manhole",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/six-p05-09.webp",
+      "thumb": "media/six-p05-09.s.webp",
+      "w": 353,
+      "h": 331,
+      "id": "six-p05-09",
+      "alt": "بعد — إزالة الحشائش حول غرفة تفتيش",
+      "altEn": "After — Weed removal around a manhole",
+      "kind": "field"
+     },
+     "title": "إزالة الحشائش حول غرفة تفتيش",
+     "titleEn": "Weed removal around a manhole",
+     "note": "زوج «قبل/بعد» كما ورد في ملف المبادرات"
+    },
+    {
+     "before": {
+      "src": "media/rd-s40-06.webp",
+      "thumb": "media/rd-s40-06.s.webp",
+      "w": 335,
+      "h": 252,
+      "id": "rd-s40-06",
+      "alt": "قبل — مكافحة الأعشاب — محافظة العلا",
+      "altEn": "Before — Weed treatment — AlUla",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s40-07.webp",
+      "thumb": "media/rd-s40-07.s.webp",
+      "w": 335,
+      "h": 252,
+      "id": "rd-s40-07",
+      "alt": "بعد — مكافحة الأعشاب — محافظة العلا",
+      "altEn": "After — Weed treatment — AlUla",
+      "kind": "field"
+     },
+     "title": "مكافحة الأعشاب — محافظة العلا",
+     "titleEn": "Weed treatment — AlUla",
+     "note": ""
+    }
+   ],
+   "docs": [
+    "six",
+    "readiness"
+   ]
+  },
+  {
+   "id": "fragrance",
+   "axis": "environment",
+   "title": {
+    "ar": "تعطير المباني وتطييبها",
+    "en": "Building fragrance programme"
+   },
+   "summary": {
+    "ar": "دراسة واختيار معطر مناسب للمدارس لتحسين جودة الروائح وتعزيز الانطباع العام عن نظافة المرافق.",
+    "en": "Selecting a suitable school air freshener to improve air quality perception and cleanliness."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/frag-0.webp",
+    "thumb": "media/frag-0.s.webp",
+    "w": 171,
+    "h": 167,
+    "id": "frag-0",
+    "alt": "المعطر المختار",
+    "altEn": "Selected freshener",
+    "kind": "product"
+   },
+   "story": [
+    {
+     "ar": "ضمن جهود إدارة المرافق للارتقاء بالبيئة الداخلية، جرت دراسة واختيار نوع مناسب من المعطرات للاستخدام في المدارس.",
+     "en": "Part of facility management efforts to improve indoor environments."
+    }
+   ],
+   "goals": [
+    {
+     "ar": "منتج مناسب للبيئة التعليمية سهل التشغيل والمتابعة",
+     "en": "Suitable and easy to operate"
+    },
+    {
+     "ar": "مراعاة السلامة وجودة المنتج وملاءمته لمختلف الفراغات",
+     "en": "Safe, good quality, fits all spaces"
+    },
+    {
+     "ar": "انطباع إيجابي لدى الطلاب والمنسوبين والزوار",
+     "en": "Positive impression for students, staff and visitors"
+    }
+   ],
+   "status": {
+    "ar": "تم اختيار المنتج",
+    "en": "Product selected"
+   },
+   "location": null,
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "gallery": [
+    {
+     "src": "media/frag-1.webp",
+     "thumb": "media/frag-1.s.webp",
+     "w": 128,
+     "h": 156,
+     "id": "frag-1",
+     "alt": "المعطر المختار",
+     "altEn": "Selected freshener",
+     "kind": "product"
+    },
+    {
+     "src": "media/frag-2.webp",
+     "thumb": "media/frag-2.s.webp",
+     "w": 174,
+     "h": 272,
+     "id": "frag-2",
+     "alt": "المعطر المختار",
+     "altEn": "Selected freshener",
+     "kind": "product"
+    },
+    {
+     "src": "media/frag-3.webp",
+     "thumb": "media/frag-3.s.webp",
+     "w": 181,
+     "h": 284,
+     "id": "frag-3",
+     "alt": "المعطر المختار",
+     "altEn": "Selected freshener",
+     "kind": "product"
+    },
+    {
+     "src": "media/site-pour.webp",
+     "thumb": "media/site-pour.s.webp",
+     "w": 1920,
+     "h": 980,
+     "id": "site-pour",
+     "alt": "تعبئة موزعات الصابون بالمواد المعتمدة",
+     "altEn": "Refilling soap dispensers",
+     "kind": "field"
+    },
+    {
+     "src": "media/site-system.webp",
+     "thumb": "media/site-system.s.webp",
+     "w": 1288,
+     "h": 1600,
+     "id": "site-system",
+     "alt": "نظام توزيع مواد التنظيف والتطهير",
+     "altEn": "Cleaning chemical dispensing system",
+     "kind": "product"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "six"
+   ]
+  },
+  {
+   "id": "gatekeeper",
+   "axis": "safety",
+   "title": {
+    "ar": "دورة البواب المدرسي: الجولة الفنية والاستجابة الأولية",
+    "en": "School gatekeeper course"
+   },
+   "summary": {
+    "ar": "ورشة تعرّف البواب بأنظمة السلامة وتدرّبه على التصرف المبدئي الآمن في البلاغات الطارئة حتى وصول الفرق المختصة.",
+    "en": "A workshop teaching gatekeepers safety systems and safe first response until specialists arrive."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/bawab-p06-00.webp",
+    "thumb": "media/bawab-p06-00.s.webp",
+    "w": 878,
+    "h": 1171,
+    "id": "bawab-p06-00",
+    "alt": "لوحة التحكم في الإنذار",
+    "altEn": "Fire alarm control panel",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "البواب هو أول من يصل إلى الموقع، وأول من يرى المشكلة. تهدف الدورة إلى أن يعرف، ويتصرف، ويبلغ.",
+     "en": "The gatekeeper is first on site and first to see a problem: know, act, report."
+    },
+    {
+     "ar": "شملت الدورة مهام البواب اليومية، وجولة فنية مع المراقب والمشرف، وقاعدة «افعل ولا تفعل»، وطريقة PASS لاستخدام طفاية الحريق، وقائمة الجولة اليومية.",
+     "en": "It covers daily duties, a technical walk-through, do and don’t rules, the PASS extinguisher method and a daily checklist."
+    }
+   ],
+   "challenge": {
+    "ar": "البلاغات الطارئة تحتاج تصرفاً مبدئياً آمناً قبل وصول فرقة الصيانة أو الجهات المختصة.",
+    "en": "Emergencies need a safe first response before specialists arrive."
+   },
+   "goals": [
+    {
+     "ar": "يعرف: مواقع غرف الكهرباء والمضخات ولوحة الإنذار وصناديق الحريق ومخارج الطوارئ",
+     "en": "Know: critical rooms, panels, hose cabinets and exits"
+    },
+    {
+     "ar": "يتصرف: الإجراء المبدئي الآمن عند الحريق أو التسرب أو الأعطال أو الإنذار",
+     "en": "Act: safe first action"
+    },
+    {
+     "ar": "يبلغ: بلاغ صحيح واستقبال الفريق وتوثيق ما حدث",
+     "en": "Report: accurate reporting and documentation"
+    }
+   ],
+   "steps": [
+    {
+     "ar": "الجولة الفنية",
+     "en": "Technical walk-through"
+    },
+    {
+     "ar": "أنظمة السلامة في المدرسة",
+     "en": "School safety systems"
+    },
+    {
+     "ar": "الاستجابة الأولية: أمّن نفسك، قيّم، بلّغ، اعزل، استقبل، وثّق",
+     "en": "First response: secure, assess, report, isolate, receive, document"
+    },
+    {
+     "ar": "سيناريوهات عملية",
+     "en": "Practical scenarios"
+    },
+    {
+     "ar": "الإبلاغ والتوثيق",
+     "en": "Reporting and documentation"
+    }
+   ],
+   "status": {
+    "ar": "تم عقد الورشة",
+    "en": "Workshop held"
+   },
+   "location": null,
+   "place": {
+    "ar": "منطقة المدينة المنورة ومحافظاتها",
+    "en": "Madinah region"
+   },
+   "date": "2026-10",
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "highlight": {
+    "value": 5,
+    "label": {
+     "ar": "محاور تدريبية",
+     "en": "training modules"
+    }
+   },
+   "gallery": [
+    {
+     "src": "media/bawab-p06-01.webp",
+     "thumb": "media/bawab-p06-01.s.webp",
+     "w": 878,
+     "h": 1171,
+     "id": "bawab-p06-01",
+     "alt": "أنظمة السلامة التي تناولتها الدورة",
+     "altEn": "Safety systems covered",
+     "kind": "field"
+    },
+    {
+     "src": "media/bawab-p06-02.webp",
+     "thumb": "media/bawab-p06-02.s.webp",
+     "w": 878,
+     "h": 1171,
+     "id": "bawab-p06-02",
+     "alt": "أنظمة السلامة التي تناولتها الدورة",
+     "altEn": "Safety systems covered",
+     "kind": "field"
+    },
+    {
+     "src": "media/bawab-p06-03.webp",
+     "thumb": "media/bawab-p06-03.s.webp",
+     "w": 878,
+     "h": 1171,
+     "id": "bawab-p06-03",
+     "alt": "أنظمة السلامة التي تناولتها الدورة",
+     "altEn": "Safety systems covered",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s35-07.webp",
+     "thumb": "media/rd-s35-07.s.webp",
+     "w": 487,
+     "h": 800,
+     "id": "rd-s35-07",
+     "alt": "اجتماع البوابين لاستلام المباني المدرسية (1447هـ)",
+     "altEn": "Gatekeepers meeting, 1447H",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s35-08.webp",
+     "thumb": "media/rd-s35-08.s.webp",
+     "w": 443,
+     "h": 788,
+     "id": "rd-s35-08",
+     "alt": "اجتماع البوابين لاستلام المباني المدرسية (1447هـ)",
+     "altEn": "Gatekeepers meeting, 1447H",
+     "kind": "field"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "gatekeeper"
+   ]
+  },
+  {
+   "id": "safety-awareness",
+   "axis": "safety",
+   "title": {
+    "ar": "التوعية بالأمن والسلامة",
+    "en": "Safety awareness"
+   },
+   "summary": {
+    "ar": "اجتماعات سلامة دورية ودروس مستفادة وتنبيهات وقائية تعمّم على المدارس، وهدفها صفر إصابات.",
+    "en": "Regular safety meetings, lessons learned and preventive alerts shared with schools, aiming at zero injuries."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/safety-p09-02.webp",
+    "thumb": "media/safety-p09-02.s.webp",
+    "w": 709,
+    "h": 1065,
+    "id": "safety-p09-02",
+    "alt": "تنبيه السلامة للأمطار الغزيرة المعمّم على المدارس",
+    "altEn": "Heavy-rain safety alert",
+    "kind": "poster"
+   },
+   "story": [
+    {
+     "ar": "عُقد اجتماع الأمن والسلامة يوم الخميس 08/10/2026 لمشروع إدارة مرافق مدارس تطوير بمنطقة المدينة المنورة.",
+     "en": "A safety meeting was held on 8 October 2026 for the facility management project."
+    },
+    {
+     "ar": "لم تُسجَّل أي إصابة بشرية في أكتوبر 2026 رغم وقوع 3 حوادث، وتمت معالجة البلاغات الأربعة والاستجابة لها بنسبة 100%.",
+     "en": "No injuries were recorded in October 2026 despite 3 incidents; all 4 reports were responded to and resolved."
+    }
+   ],
+   "challenge": {
+    "ar": "أجهزة وتمديدات كهربائية داخل مطابخ الإدارة كانت مصدر حوادث يمكن منعها.",
+    "en": "Appliances and wiring in staff kitchens caused preventable incidents."
+   },
+   "solutions": [
+    {
+     "ar": "حصر وإزالة التمديدات العشوائية والمشتركات في المدارس (مقترح: شهر)",
+     "en": "Remove improvised wiring (target: 1 month)"
+    },
+    {
+     "ar": "إدراج أجهزة المطابخ ضمن الصيانة الوقائية (مقترح: شهر)",
+     "en": "Add kitchen appliances to preventive maintenance"
+    },
+    {
+     "ar": "فحص لوحات الإنذار واعتماد استجابة فورية (مقترح: أسبوعان)",
+     "en": "Test alarm panels (2 weeks)"
+    },
+    {
+     "ar": "جولة استباقية على الأسطح والمصارف قبل الحالة المطرية",
+     "en": "Pre-rain inspection of roofs and drains"
+    },
+    {
+     "ar": "توعية منسوبي المدارس بمخاطر التمديدات العشوائية",
+     "en": "Staff awareness"
+    }
+   ],
+   "goals": [
+    {
+     "ar": "صفر إصابات",
+     "en": "Zero injuries"
+    },
+    {
+     "ar": "السلامة مسؤولية الجميع: أوقف العمل غير الآمن وبلّغ فوراً",
+     "en": "Stop unsafe work and report"
+    }
+   ],
+   "status": {
+    "ar": "مستمرة",
+    "en": "Ongoing"
+   },
+   "location": null,
+   "date": "2026-10-08",
+   "partners": [
+    "شركة تطوير للمباني",
+    "الاستشاري لاند ستيرلينغ"
+   ],
+   "highlight": {
+    "value": 0,
+    "label": {
+     "ar": "إصابات بشرية — أكتوبر 2026",
+     "en": "injuries, October 2026"
+    }
+   },
+   "gallery": [
+    {
+     "src": "media/site-students.webp",
+     "thumb": "media/site-students.s.webp",
+     "w": 1280,
+     "h": 960,
+     "id": "site-students",
+     "alt": "توعية الطلاب داخل الفصل ضمن مبادرة «خطوات آمنة»",
+     "altEn": "Classroom safety awareness, “Safe Steps”",
+     "kind": "field"
+    }
+   ],
+   "pairs": [],
+   "docs": []
+  },
+  {
+   "id": "bins",
+   "axis": "clean",
+   "title": {
+    "ar": "منظومة الحاويات BICSc",
+    "en": "BICSc waste-bin system"
+   },
+   "summary": {
+    "ar": "طُبّقت المنظومة في 51 مدرسة بمحافظة ينبع لرفع كفاءة النظافة وإعادة تدوير النفايات.",
+    "en": "Applied in 51 schools in Yanbu to improve cleaning efficiency and recycling."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/rd-s38-06.webp",
+    "thumb": "media/rd-s38-06.s.webp",
+    "w": 538,
+    "h": 840,
+    "id": "rd-s38-06",
+    "alt": "حاويات فرز ملونة داخل مدرسة",
+    "altEn": "Colour-coded bins in a school",
+    "kind": "field"
+   },
+   "goals": [
+    {
+     "ar": "رفع كفاءة عمليات النظافة المدرسية",
+     "en": "Improve school cleaning"
+    },
+    {
+     "ar": "إعادة تدوير النفايات",
+     "en": "Recycle waste"
+    },
+    {
+     "ar": "المحافظة على البيئة وفق معايير الجودة العالمية",
+     "en": "Protect the environment to global standards"
+    }
+   ],
+   "status": {
+    "ar": "تم التطبيق",
+    "en": "Applied"
+   },
+   "location": "yanbu",
+   "place": {
+    "ar": "محافظة ينبع",
+    "en": "Yanbu"
+   },
+   "schools": 51,
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "highlight": {
+    "value": 51,
+    "label": {
+     "ar": "مدرسة في ينبع",
+     "en": "schools in Yanbu"
+    }
+   },
+   "gallery": [
+    {
+     "src": "media/rd-s38-07.webp",
+     "thumb": "media/rd-s38-07.s.webp",
+     "w": 504,
+     "h": 896,
+     "id": "rd-s38-07",
+     "alt": "حاويات الفرز",
+     "altEn": "Sorting bins",
+     "kind": "field"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "readiness"
+   ]
+  },
+  {
+   "id": "accessible-alarm",
+   "axis": "safety",
+   "title": {
+    "ar": "جرس إنذار في دورات مياه ذوي الإعاقة",
+    "en": "Accessible restroom alarm bell"
+   },
+   "summary": {
+    "ar": "جرس إنذار في دورات المياه الخاصة لذوي الاحتياجات الخاصة بمحافظة ينبع.",
+    "en": "An alarm bell in accessible restrooms in Yanbu."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/rd-s37-07.webp",
+    "thumb": "media/rd-s37-07.s.webp",
+    "w": 472,
+    "h": 629,
+    "id": "rd-s37-07",
+    "alt": "جرس الإنذار",
+    "altEn": "Alarm bell",
+    "kind": "field"
+   },
+   "status": {
+    "ar": "منفّذة",
+    "en": "Implemented"
+   },
+   "location": "yanbu",
+   "place": {
+    "ar": "محافظة ينبع",
+    "en": "Yanbu"
+   },
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s37-06.webp",
+     "thumb": "media/rd-s37-06.s.webp",
+     "w": 472,
+     "h": 629,
+     "id": "rd-s37-06",
+     "alt": "زر الاستدعاء داخل دورة المياه",
+     "altEn": "Call button",
+     "kind": "field"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "readiness"
+   ]
+  },
+  {
+   "id": "subsidence",
+   "axis": "environment",
+   "title": {
+    "ar": "معالجة الهبوطات في ساحات المدارس",
+    "en": "Ground subsidence repair"
+   },
+   "summary": {
+    "ar": "معالجة هبوطات بمساحة 620 متراً كما ورد في العرض، بما حسّن بيئة المبنى المدرسي ورفع كفاءة التشغيل في ينبع.",
+    "en": "Repair of 620 m (unit as written in the source) of subsidence, improving the school environment in Yanbu."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/rd-s41-09.webp",
+    "thumb": "media/rd-s41-09.s.webp",
+    "w": 1073,
+    "h": 621,
+    "id": "rd-s41-09",
+    "alt": "الممر بعد معالجة الهبوط",
+    "altEn": "Walkway after repair",
+    "kind": "field"
+   },
+   "status": {
+    "ar": "تمت المعالجة",
+    "en": "Completed"
+   },
+   "location": "yanbu",
+   "place": {
+    "ar": "محافظة ينبع",
+    "en": "Yanbu"
+   },
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "highlight": {
+    "value": 620,
+    "label": {
+     "ar": "م مساحة معالجة",
+     "en": "m treated"
+    }
+   },
+   "gallery": [],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s41-10.webp",
+      "thumb": "media/rd-s41-10.s.webp",
+      "w": 960,
+      "h": 1280,
+      "id": "rd-s41-10",
+      "alt": "قبل — الممر الأول",
+      "altEn": "Before — Walkway one",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s41-09.webp",
+      "thumb": "media/rd-s41-09.s.webp",
+      "w": 1073,
+      "h": 621,
+      "id": "rd-s41-09",
+      "alt": "بعد — الممر الأول",
+      "altEn": "After — Walkway one",
+      "kind": "field"
+     },
+     "title": "الممر الأول",
+     "titleEn": "Walkway one",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s41-12.webp",
+      "thumb": "media/rd-s41-12.s.webp",
+      "w": 960,
+      "h": 1280,
+      "id": "rd-s41-12",
+      "alt": "قبل — الممر الثاني",
+      "altEn": "Before — Walkway two",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s41-11.webp",
+      "thumb": "media/rd-s41-11.s.webp",
+      "w": 1128,
+      "h": 553,
+      "id": "rd-s41-11",
+      "alt": "بعد — الممر الثاني",
+      "altEn": "After — Walkway two",
+      "kind": "field"
+     },
+     "title": "الممر الثاني",
+     "titleEn": "Walkway two",
+     "note": ""
+    }
+   ],
+   "docs": [
+    "readiness"
+   ]
+  },
+  {
+   "id": "expansion-joints",
+   "axis": "assets",
+   "title": {
+    "ar": "فواصل التمدد الإنشائية",
+    "en": "Structural expansion joints"
+   },
+   "summary": {
+    "ar": "مادة فنية مرجعية عن فواصل التمدد في المباني: تعريفها وهدفها ومسافاتها والمواد المستخدمة وطرق تغطيتها.",
+    "en": "A technical reference on expansion joints: definition, purpose, spacing, materials and covers."
+   },
+   "visible": true,
+   "present": true,
+   "kind": "knowledge",
+   "cover": {
+    "src": "media/joints-p09-02.webp",
+    "thumb": "media/joints-p09-02.s.webp",
+    "w": 720,
+    "h": 1280,
+    "id": "joints-p09-02",
+    "alt": "فاصل تمدد على سطح مبنى",
+    "altEn": "A roof expansion joint",
+    "kind": "field"
+   },
+   "story": [
+    {
+     "ar": "فاصل التمدد فراغ إنشائي مخطط مسبقاً بعرض 2 إلى 5 سم يمتد من أعلى نقطة في المبنى ويستمر نزولاً عبر الأسقف والأعمدة والحوائط ويتوقف أعلى الأساسات.",
+     "en": "A planned 2–5 cm gap running from the top of a building down to just above the foundations."
+    },
+    {
+     "ar": "المسافات حسب الكود السعودي: المباني الخرسانية المستمرة كل 40 إلى 45 متراً. وفي بلاط الأسطح والأرضيات الخارجية فواصل صغيرة كل 4×4 أمتار.",
+     "en": "Saudi code spacing: every 40–45 m for continuous concrete buildings; 4×4 m for roof and external tiles."
+    }
+   ],
+   "challenge": {
+    "ar": "التغيرات الحرارية اليومية والسنوية تولّد إجهادات تسبب الشروخ.",
+    "en": "Daily and annual thermal change creates stresses that crack structures."
+   },
+   "goals": [
+    {
+     "ar": "السماح للمبنى بالحركة الحرة دون تولد إجهادات",
+     "en": "Let the building move freely"
+    }
+   ],
+   "solutions": [
+    {
+     "ar": "ألواح الفايبر المشرب بالبيتومين",
+     "en": "Bitumen-impregnated fibre boards"
+    },
+    {
+     "ar": "معجون الفواصل (بولي يوريثين)",
+     "en": "Polyurethane sealant"
+    },
+    {
+     "ar": "حبل بولي إيثيلين",
+     "en": "Polyethylene backer rod"
+    },
+    {
+     "ar": "أغطية الفواصل المعدنية",
+     "en": "Metal joint covers"
+    }
+   ],
+   "location": null,
+   "partners": [
+    "شركة تطوير للمباني"
+   ],
+   "gallery": [
+    {
+     "src": "media/joints-p04-02.webp",
+     "thumb": "media/joints-p04-02.s.webp",
+     "w": 900,
+     "h": 1600,
+     "id": "joints-p04-02",
+     "alt": "فاصل في أرضية مدرسة",
+     "altEn": "Joint in a school floor",
+     "kind": "field"
+    },
+    {
+     "src": "media/joints-p04-03.webp",
+     "thumb": "media/joints-p04-03.s.webp",
+     "w": 963,
+     "h": 1280,
+     "id": "joints-p04-03",
+     "alt": "فاصل في ساحة",
+     "altEn": "Joint in a yard",
+     "kind": "field"
+    },
+    {
+     "src": "media/joints-p05-02.webp",
+     "thumb": "media/joints-p05-02.s.webp",
+     "w": 1024,
+     "h": 1024,
+     "id": "joints-p05-02",
+     "alt": "المواد المستخدمة في الفواصل",
+     "altEn": "Joint materials",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p05-03.webp",
+     "thumb": "media/joints-p05-03.s.webp",
+     "w": 1000,
+     "h": 701,
+     "id": "joints-p05-03",
+     "alt": "المواد المستخدمة في الفواصل",
+     "altEn": "Joint materials",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p05-04.webp",
+     "thumb": "media/joints-p05-04.s.webp",
+     "w": 738,
+     "h": 416,
+     "id": "joints-p05-04",
+     "alt": "المواد المستخدمة في الفواصل",
+     "altEn": "Joint materials",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p03-01.webp",
+     "thumb": "media/joints-p03-01.s.webp",
+     "w": 737,
+     "h": 705,
+     "id": "joints-p03-01",
+     "alt": "رسم توضيحي لمقطع الفاصل",
+     "altEn": "Joint section diagram",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p03-02.webp",
+     "thumb": "media/joints-p03-02.s.webp",
+     "w": 1224,
+     "h": 1214,
+     "id": "joints-p03-02",
+     "alt": "رسم توضيحي لمقطع الفاصل",
+     "altEn": "Joint section diagram",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p08-02.webp",
+     "thumb": "media/joints-p08-02.s.webp",
+     "w": 550,
+     "h": 412,
+     "id": "joints-p08-02",
+     "alt": "رسم توضيحي لمقطع الفاصل",
+     "altEn": "Joint section diagram",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p08-03.webp",
+     "thumb": "media/joints-p08-03.s.webp",
+     "w": 1500,
+     "h": 1100,
+     "id": "joints-p08-03",
+     "alt": "رسم توضيحي لمقطع الفاصل",
+     "altEn": "Joint section diagram",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p06-02.webp",
+     "thumb": "media/joints-p06-02.s.webp",
+     "w": 724,
+     "h": 701,
+     "id": "joints-p06-02",
+     "alt": "تغطية الفواصل",
+     "altEn": "Joint covers",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p06-03.webp",
+     "thumb": "media/joints-p06-03.s.webp",
+     "w": 725,
+     "h": 721,
+     "id": "joints-p06-03",
+     "alt": "تغطية الفواصل",
+     "altEn": "Joint covers",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p06-04.webp",
+     "thumb": "media/joints-p06-04.s.webp",
+     "w": 724,
+     "h": 701,
+     "id": "joints-p06-04",
+     "alt": "تغطية الفواصل",
+     "altEn": "Joint covers",
+     "kind": "illustrative"
+    },
+    {
+     "src": "media/joints-p07-02.webp",
+     "thumb": "media/joints-p07-02.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "joints-p07-02",
+     "alt": "فواصل التمدد في الأسطح والجدران",
+     "altEn": "Joints in roofs and walls",
+     "kind": "field"
+    },
+    {
+     "src": "media/joints-p07-03.webp",
+     "thumb": "media/joints-p07-03.s.webp",
+     "w": 1224,
+     "h": 552,
+     "id": "joints-p07-03",
+     "alt": "فواصل التمدد في الأسطح والجدران",
+     "altEn": "Joints in roofs and walls",
+     "kind": "field"
+    },
+    {
+     "src": "media/joints-p09-03.webp",
+     "thumb": "media/joints-p09-03.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "joints-p09-03",
+     "alt": "فواصل التمدد في الأسطح والجدران",
+     "altEn": "Joints in roofs and walls",
+     "kind": "field"
+    },
+    {
+     "src": "media/joints-p10-02.webp",
+     "thumb": "media/joints-p10-02.s.webp",
+     "w": 908,
+     "h": 1599,
+     "id": "joints-p10-02",
+     "alt": "فواصل التمدد في الأسطح والجدران",
+     "altEn": "Joints in roofs and walls",
+     "kind": "field"
+    },
+    {
+     "src": "media/joints-p10-03.webp",
+     "thumb": "media/joints-p10-03.s.webp",
+     "w": 906,
+     "h": 1601,
+     "id": "joints-p10-03",
+     "alt": "فواصل التمدد في الأسطح والجدران",
+     "altEn": "Joints in roofs and walls",
+     "kind": "field"
+    }
+   ],
+   "pairs": [],
+   "docs": [
+    "joints"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "systems",
+   "title": {
+    "ar": "أنظمة السلامة",
+    "en": "Safety systems"
+   },
+   "slides": [
+    11,
+    12
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s12-07.webp",
+     "thumb": "media/rd-s12-07.s.webp",
+     "w": 680,
+     "h": 914,
+     "id": "rd-s12-07",
+     "alt": "ضبط مضخة الحريق",
+     "altEn": "Fire pump adjustment",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s11-07.webp",
+      "thumb": "media/rd-s11-07.s.webp",
+      "w": 452,
+      "h": 341,
+      "id": "rd-s11-07",
+      "alt": "قبل — معالجة جهاز الإنذار",
+      "altEn": "Before — Alarm panel",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s11-10.webp",
+      "thumb": "media/rd-s11-10.s.webp",
+      "w": 452,
+      "h": 341,
+      "id": "rd-s11-10",
+      "alt": "بعد — معالجة جهاز الإنذار",
+      "altEn": "After — Alarm panel",
+      "kind": "field"
+     },
+     "title": "معالجة جهاز الإنذار",
+     "titleEn": "Alarm panel",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s11-08.webp",
+      "thumb": "media/rd-s11-08.s.webp",
+      "w": 512,
+      "h": 354,
+      "id": "rd-s11-08",
+      "alt": "قبل — فوهة وخرطوم الحريق",
+      "altEn": "Before — Hose nozzle",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s11-09.webp",
+      "thumb": "media/rd-s11-09.s.webp",
+      "w": 560,
+      "h": 341,
+      "id": "rd-s11-09",
+      "alt": "بعد — فوهة وخرطوم الحريق",
+      "altEn": "After — Hose nozzle",
+      "kind": "field"
+     },
+     "title": "فوهة وخرطوم الحريق",
+     "titleEn": "Hose nozzle",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s11-13.webp",
+      "thumb": "media/rd-s11-13.s.webp",
+      "w": 441,
+      "h": 506,
+      "id": "rd-s11-13",
+      "alt": "قبل — تركيب الريليه",
+      "altEn": "Before — Relay fitted",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s11-14.webp",
+      "thumb": "media/rd-s11-14.s.webp",
+      "w": 504,
+      "h": 672,
+      "id": "rd-s11-14",
+      "alt": "بعد — تركيب الريليه",
+      "altEn": "After — Relay fitted",
+      "kind": "field"
+     },
+     "title": "تركيب الريليه",
+     "titleEn": "Relay fitted",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s12-07.webp",
+      "thumb": "media/rd-s12-07.s.webp",
+      "w": 680,
+      "h": 914,
+      "id": "rd-s12-07",
+      "alt": "قبل — ضبط ضغط مضخة الحريق",
+      "altEn": "Before — Fire pump pressure",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s12-08.webp",
+      "thumb": "media/rd-s12-08.s.webp",
+      "w": 648,
+      "h": 864,
+      "id": "rd-s12-08",
+      "alt": "بعد — ضبط ضغط مضخة الحريق",
+      "altEn": "After — Fire pump pressure",
+      "kind": "field"
+     },
+     "title": "ضبط ضغط مضخة الحريق",
+     "titleEn": "Fire pump pressure",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s12-10.webp",
+      "thumb": "media/rd-s12-10.s.webp",
+      "w": 960,
+      "h": 1280,
+      "id": "rd-s12-10",
+      "alt": "قبل — نقطة الإنذار اليدوية",
+      "altEn": "Before — Manual call point",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s12-11.webp",
+      "thumb": "media/rd-s12-11.s.webp",
+      "w": 960,
+      "h": 1280,
+      "id": "rd-s12-11",
+      "alt": "بعد — نقطة الإنذار اليدوية",
+      "altEn": "After — Manual call point",
+      "kind": "field"
+     },
+     "title": "نقطة الإنذار اليدوية",
+     "titleEn": "Manual call point",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "om",
+   "title": {
+    "ar": "الصيانة والتشغيل",
+    "en": "Operations and maintenance"
+   },
+   "slides": [
+    13,
+    14,
+    15
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s14-07.webp",
+     "thumb": "media/rd-s14-07.s.webp",
+     "w": 409,
+     "h": 597,
+     "id": "rd-s14-07",
+     "alt": "أعمال الصيانة والتشغيل",
+     "altEn": "Maintenance works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s14-10.webp",
+     "thumb": "media/rd-s14-10.s.webp",
+     "w": 409,
+     "h": 597,
+     "id": "rd-s14-10",
+     "alt": "أعمال الصيانة والتشغيل",
+     "altEn": "Maintenance works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s15-08.webp",
+     "thumb": "media/rd-s15-08.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s15-08",
+     "alt": "أعمال الصيانة والتشغيل",
+     "altEn": "Maintenance works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s15-09.webp",
+     "thumb": "media/rd-s15-09.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s15-09",
+     "alt": "أعمال الصيانة والتشغيل",
+     "altEn": "Maintenance works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s15-10.webp",
+     "thumb": "media/rd-s15-10.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s15-10",
+     "alt": "أعمال الصيانة والتشغيل",
+     "altEn": "Maintenance works",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s13-07.webp",
+      "thumb": "media/rd-s13-07.s.webp",
+      "w": 517,
+      "h": 345,
+      "id": "rd-s13-07",
+      "alt": "قبل — إعادة رصف البلاط المتداخل",
+      "altEn": "Before — Interlock paving",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s13-08.webp",
+      "thumb": "media/rd-s13-08.s.webp",
+      "w": 517,
+      "h": 345,
+      "id": "rd-s13-08",
+      "alt": "بعد — إعادة رصف البلاط المتداخل",
+      "altEn": "After — Interlock paving",
+      "kind": "field"
+     },
+     "title": "إعادة رصف البلاط المتداخل",
+     "titleEn": "Interlock paving",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s13-11.webp",
+      "thumb": "media/rd-s13-11.s.webp",
+      "w": 640,
+      "h": 360,
+      "id": "rd-s13-11",
+      "alt": "قبل — رصف الممر الخارجي",
+      "altEn": "Before — External walkway",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s13-12.webp",
+      "thumb": "media/rd-s13-12.s.webp",
+      "w": 720,
+      "h": 960,
+      "id": "rd-s13-12",
+      "alt": "بعد — رصف الممر الخارجي",
+      "altEn": "After — External walkway",
+      "kind": "field"
+     },
+     "title": "رصف الممر الخارجي",
+     "titleEn": "External walkway",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s14-09.webp",
+      "thumb": "media/rd-s14-09.s.webp",
+      "w": 411,
+      "h": 597,
+      "id": "rd-s14-09",
+      "alt": "قبل — مفتاح السخان",
+      "altEn": "Before — Heater switch",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s14-11.webp",
+      "thumb": "media/rd-s14-11.s.webp",
+      "w": 410,
+      "h": 597,
+      "id": "rd-s14-11",
+      "alt": "بعد — مفتاح السخان",
+      "altEn": "After — Heater switch",
+      "kind": "field"
+     },
+     "title": "مفتاح السخان",
+     "titleEn": "Heater switch",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s14-14.webp",
+      "thumb": "media/rd-s14-14.s.webp",
+      "w": 391,
+      "h": 289,
+      "id": "rd-s14-14",
+      "alt": "قبل — الشطاف",
+      "altEn": "Before — Bidet spray",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s14-15.webp",
+      "thumb": "media/rd-s14-15.s.webp",
+      "w": 391,
+      "h": 289,
+      "id": "rd-s14-15",
+      "alt": "بعد — الشطاف",
+      "altEn": "After — Bidet spray",
+      "kind": "field"
+     },
+     "title": "الشطاف",
+     "titleEn": "Bidet spray",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ac",
+   "title": {
+    "ar": "صيانة وغسيل المكيفات",
+    "en": "AC service and washing"
+   },
+   "slides": [
+    16,
+    17
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s17-07.webp",
+     "thumb": "media/rd-s17-07.s.webp",
+     "w": 672,
+     "h": 449,
+     "id": "rd-s17-07",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s17-08.webp",
+     "thumb": "media/rd-s17-08.s.webp",
+     "w": 672,
+     "h": 449,
+     "id": "rd-s17-08",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s17-09.webp",
+     "thumb": "media/rd-s17-09.s.webp",
+     "w": 1120,
+     "h": 747,
+     "id": "rd-s17-09",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s16-10.webp",
+     "thumb": "media/rd-s16-10.s.webp",
+     "w": 488,
+     "h": 361,
+     "id": "rd-s16-10",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s16-07.webp",
+     "thumb": "media/rd-s16-07.s.webp",
+     "w": 488,
+     "h": 361,
+     "id": "rd-s16-07",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s16-08.webp",
+     "thumb": "media/rd-s16-08.s.webp",
+     "w": 577,
+     "h": 435,
+     "id": "rd-s16-08",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s16-09.webp",
+     "thumb": "media/rd-s16-09.s.webp",
+     "w": 577,
+     "h": 435,
+     "id": "rd-s16-09",
+     "alt": "صيانة وغسيل أجهزة التكييف",
+     "altEn": "AC servicing",
+     "kind": "field"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "tanks",
+   "title": {
+    "ar": "غسيل وتعقيم الخزانات",
+    "en": "Water tank cleaning"
+   },
+   "slides": [
+    18
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s18-09.webp",
+     "thumb": "media/rd-s18-09.s.webp",
+     "w": 615,
+     "h": 461,
+     "id": "rd-s18-09",
+     "alt": "خزان بعد الغسيل",
+     "altEn": "Cleaned tank",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s18-12.webp",
+     "thumb": "media/rd-s18-12.s.webp",
+     "w": 1536,
+     "h": 1024,
+     "id": "rd-s18-12",
+     "alt": "خزان بعد الغسيل",
+     "altEn": "Cleaned tank",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s18-07.webp",
+      "thumb": "media/rd-s18-07.s.webp",
+      "w": 672,
+      "h": 896,
+      "id": "rd-s18-07",
+      "alt": "قبل — غسيل خزان مياه",
+      "altEn": "Before — Tank cleaning",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s18-08.webp",
+      "thumb": "media/rd-s18-08.s.webp",
+      "w": 672,
+      "h": 896,
+      "id": "rd-s18-08",
+      "alt": "بعد — غسيل خزان مياه",
+      "altEn": "After — Tank cleaning",
+      "kind": "field"
+     },
+     "title": "غسيل خزان مياه",
+     "titleEn": "Tank cleaning",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "weeds",
+   "title": {
+    "ar": "إزالة الحشائش",
+    "en": "Weed removal"
+   },
+   "slides": [
+    19
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s19-08.webp",
+     "thumb": "media/rd-s19-08.s.webp",
+     "w": 455,
+     "h": 266,
+     "id": "rd-s19-08",
+     "alt": "أعمال إزالة الحشائش",
+     "altEn": "Clearing weeds",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s19-09.webp",
+     "thumb": "media/rd-s19-09.s.webp",
+     "w": 454,
+     "h": 266,
+     "id": "rd-s19-09",
+     "alt": "أعمال إزالة الحشائش",
+     "altEn": "Clearing weeds",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s19-07.webp",
+      "thumb": "media/rd-s19-07.s.webp",
+      "w": 551,
+      "h": 762,
+      "id": "rd-s19-07",
+      "alt": "قبل — محيط المبنى",
+      "altEn": "Before — Building surrounds",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s19-10.webp",
+      "thumb": "media/rd-s19-10.s.webp",
+      "w": 540,
+      "h": 720,
+      "id": "rd-s19-10",
+      "alt": "بعد — محيط المبنى",
+      "altEn": "After — Building surrounds",
+      "kind": "field"
+     },
+     "title": "محيط المبنى",
+     "titleEn": "Building surrounds",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pest",
+   "title": {
+    "ar": "رش المبيدات ومكافحة الحشرات",
+    "en": "Pest control"
+   },
+   "slides": [
+    20
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s20-07.webp",
+     "thumb": "media/rd-s20-07.s.webp",
+     "w": 672,
+     "h": 896,
+     "id": "rd-s20-07",
+     "alt": "أعمال مكافحة الحشرات",
+     "altEn": "Pest control",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s20-08.webp",
+     "thumb": "media/rd-s20-08.s.webp",
+     "w": 488,
+     "h": 361,
+     "id": "rd-s20-08",
+     "alt": "أعمال مكافحة الحشرات",
+     "altEn": "Pest control",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s20-09.webp",
+     "thumb": "media/rd-s20-09.s.webp",
+     "w": 720,
+     "h": 960,
+     "id": "rd-s20-09",
+     "alt": "أعمال مكافحة الحشرات",
+     "altEn": "Pest control",
+     "kind": "field"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "drain",
+   "title": {
+    "ar": "النزح والتوريد",
+    "en": "Pumping and water supply"
+   },
+   "slides": [
+    21
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s21-07.webp",
+     "thumb": "media/rd-s21-07.s.webp",
+     "w": 450,
+     "h": 800,
+     "id": "rd-s21-07",
+     "alt": "أعمال النزح والتوريد",
+     "altEn": "Pumping and supply",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s21-08.webp",
+     "thumb": "media/rd-s21-08.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s21-08",
+     "alt": "أعمال النزح والتوريد",
+     "altEn": "Pumping and supply",
+     "kind": "field"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "deep",
+   "title": {
+    "ar": "النظافة العميقة",
+    "en": "Deep cleaning"
+   },
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s22-08.webp",
+     "thumb": "media/rd-s22-08.s.webp",
+     "w": 672,
+     "h": 896,
+     "id": "rd-s22-08",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s22-09.webp",
+     "thumb": "media/rd-s22-09.s.webp",
+     "w": 672,
+     "h": 896,
+     "id": "rd-s22-09",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s23-07.webp",
+     "thumb": "media/rd-s23-07.s.webp",
+     "w": 672,
+     "h": 896,
+     "id": "rd-s23-07",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s23-08.webp",
+     "thumb": "media/rd-s23-08.s.webp",
+     "w": 1120,
+     "h": 843,
+     "id": "rd-s23-08",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s24-07.webp",
+     "thumb": "media/rd-s24-07.s.webp",
+     "w": 672,
+     "h": 896,
+     "id": "rd-s24-07",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s24-08.webp",
+     "thumb": "media/rd-s24-08.s.webp",
+     "w": 672,
+     "h": 449,
+     "id": "rd-s24-08",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s24-09.webp",
+     "thumb": "media/rd-s24-09.s.webp",
+     "w": 672,
+     "h": 896,
+     "id": "rd-s24-09",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s24-10.webp",
+     "thumb": "media/rd-s24-10.s.webp",
+     "w": 672,
+     "h": 449,
+     "id": "rd-s24-10",
+     "alt": "أعمال النظافة العميقة",
+     "altEn": "Deep cleaning",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s22-07.webp",
+      "thumb": "media/rd-s22-07.s.webp",
+      "w": 531,
+      "h": 385,
+      "id": "rd-s22-07",
+      "alt": "قبل — أرضية الصالة (أثناء ← بعد)",
+      "altEn": "Before — Hall floor (during → after)",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s22-10.webp",
+      "thumb": "media/rd-s22-10.s.webp",
+      "w": 531,
+      "h": 399,
+      "id": "rd-s22-10",
+      "alt": "بعد — أرضية الصالة (أثناء ← بعد)",
+      "altEn": "After — Hall floor (during → after)",
+      "kind": "field"
+     },
+     "title": "أرضية الصالة (أثناء ← بعد)",
+     "titleEn": "Hall floor (during → after)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "facades",
+   "title": {
+    "ar": "نظافة الواجهات الخارجية",
+    "en": "Facade cleaning"
+   },
+   "slides": [
+    25
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s25-07.webp",
+     "thumb": "media/rd-s25-07.s.webp",
+     "w": 1120,
+     "h": 747,
+     "id": "rd-s25-07",
+     "alt": "واجهات بعد النظافة",
+     "altEn": "Clean facades",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s25-08.webp",
+     "thumb": "media/rd-s25-08.s.webp",
+     "w": 640,
+     "h": 424,
+     "id": "rd-s25-08",
+     "alt": "واجهات بعد النظافة",
+     "altEn": "Clean facades",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s25-09.webp",
+     "thumb": "media/rd-s25-09.s.webp",
+     "w": 672,
+     "h": 448,
+     "id": "rd-s25-09",
+     "alt": "واجهات بعد النظافة",
+     "altEn": "Clean facades",
+     "kind": "field"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "paint",
+   "title": {
+    "ar": "الدهانات",
+    "en": "Painting"
+   },
+   "slides": [
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "gallery": [
+    {
+     "src": "media/rd-s29-09.webp",
+     "thumb": "media/rd-s29-09.s.webp",
+     "w": 1280,
+     "h": 960,
+     "id": "rd-s29-09",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s29-11.webp",
+     "thumb": "media/rd-s29-11.s.webp",
+     "w": 960,
+     "h": 1280,
+     "id": "rd-s29-11",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s29-10.webp",
+     "thumb": "media/rd-s29-10.s.webp",
+     "w": 1600,
+     "h": 1200,
+     "id": "rd-s29-10",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s27-07.webp",
+     "thumb": "media/rd-s27-07.s.webp",
+     "w": 517,
+     "h": 345,
+     "id": "rd-s27-07",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s27-08.webp",
+     "thumb": "media/rd-s27-08.s.webp",
+     "w": 517,
+     "h": 345,
+     "id": "rd-s27-08",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s27-10.webp",
+     "thumb": "media/rd-s27-10.s.webp",
+     "w": 518,
+     "h": 345,
+     "id": "rd-s27-10",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s27-11.webp",
+     "thumb": "media/rd-s27-11.s.webp",
+     "w": 518,
+     "h": 345,
+     "id": "rd-s27-11",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s28-08.webp",
+     "thumb": "media/rd-s28-08.s.webp",
+     "w": 960,
+     "h": 1280,
+     "id": "rd-s28-08",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s28-09.webp",
+     "thumb": "media/rd-s28-09.s.webp",
+     "w": 960,
+     "h": 1064,
+     "id": "rd-s28-09",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s29-12.webp",
+     "thumb": "media/rd-s29-12.s.webp",
+     "w": 1280,
+     "h": 960,
+     "id": "rd-s29-12",
+     "alt": "أعمال الدهانات",
+     "altEn": "Painting works",
+     "kind": "field"
+    }
+   ],
+   "pairs": [
+    {
+     "before": {
+      "src": "media/rd-s26-07.webp",
+      "thumb": "media/rd-s26-07.s.webp",
+      "w": 458,
+      "h": 663,
+      "id": "rd-s26-07",
+      "alt": "قبل — جدار الدرج",
+      "altEn": "Before — Stair wall",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s26-10.webp",
+      "thumb": "media/rd-s26-10.s.webp",
+      "w": 454,
+      "h": 663,
+      "id": "rd-s26-10",
+      "alt": "بعد — جدار الدرج",
+      "altEn": "After — Stair wall",
+      "kind": "field"
+     },
+     "title": "جدار الدرج",
+     "titleEn": "Stair wall",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s26-08.webp",
+      "thumb": "media/rd-s26-08.s.webp",
+      "w": 518,
+      "h": 345,
+      "id": "rd-s26-08",
+      "alt": "قبل — أبواب دورات المياه",
+      "altEn": "Before — Restroom doors",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s26-09.webp",
+      "thumb": "media/rd-s26-09.s.webp",
+      "w": 518,
+      "h": 345,
+      "id": "rd-s26-09",
+      "alt": "بعد — أبواب دورات المياه",
+      "altEn": "After — Restroom doors",
+      "kind": "field"
+     },
+     "title": "أبواب دورات المياه",
+     "titleEn": "Restroom doors",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s29-08.webp",
+      "thumb": "media/rd-s29-08.s.webp",
+      "w": 1280,
+      "h": 960,
+      "id": "rd-s29-08",
+      "alt": "قبل — جدار فصل دراسي",
+      "altEn": "Before — Classroom wall",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s29-07.webp",
+      "thumb": "media/rd-s29-07.s.webp",
+      "w": 1600,
+      "h": 1204,
+      "id": "rd-s29-07",
+      "alt": "بعد — جدار فصل دراسي",
+      "altEn": "After — Classroom wall",
+      "kind": "field"
+     },
+     "title": "جدار فصل دراسي",
+     "titleEn": "Classroom wall",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s30-09.webp",
+      "thumb": "media/rd-s30-09.s.webp",
+      "w": 780,
+      "h": 1040,
+      "id": "rd-s30-09",
+      "alt": "قبل — الفناء الداخلي",
+      "altEn": "Before — Courtyard",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s30-08.webp",
+      "thumb": "media/rd-s30-08.s.webp",
+      "w": 414,
+      "h": 596,
+      "id": "rd-s30-08",
+      "alt": "بعد — الفناء الداخلي",
+      "altEn": "After — Courtyard",
+      "kind": "field"
+     },
+     "title": "الفناء الداخلي",
+     "titleEn": "Courtyard",
+     "note": ""
+    },
+    {
+     "before": {
+      "src": "media/rd-s28-11.webp",
+      "thumb": "media/rd-s28-11.s.webp",
+      "w": 1231,
+      "h": 859,
+      "id": "rd-s28-11",
+      "alt": "قبل — جدار ونوافذ",
+      "altEn": "Before — Wall and windows",
+      "kind": "field"
+     },
+     "after": {
+      "src": "media/rd-s28-12.webp",
+      "thumb": "media/rd-s28-12.s.webp",
+      "w": 1211,
+      "h": 897,
+      "id": "rd-s28-12",
+      "alt": "بعد — جدار ونوافذ",
+      "altEn": "After — Wall and windows",
+      "kind": "field"
+     },
+     "title": "جدار ونوافذ",
+     "titleEn": "Wall and windows",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "visits": [
+  {
+   "id": "award",
+   "title": {
+    "ar": "التكريم",
+    "en": "Recognition"
+   },
+   "gallery": [
+    {
+     "src": "media/site-award.webp",
+     "thumb": "media/site-award.s.webp",
+     "w": 1920,
+     "h": 1258,
+     "id": "site-award",
+     "alt": "لحظة تكريم",
+     "altEn": "A recognition ceremony",
+     "kind": "field"
+    }
+   ]
+  },
+  {
+   "id": "ceo",
+   "title": {
+    "ar": "زيارة الرؤساء التنفيذيين",
+    "en": "Chief executives’ visit"
+   },
+   "gallery": [
+    {
+     "src": "media/rd-s04-07.webp",
+     "thumb": "media/rd-s04-07.s.webp",
+     "w": 576,
+     "h": 384,
+     "id": "rd-s04-07",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s04-08.webp",
+     "thumb": "media/rd-s04-08.s.webp",
+     "w": 800,
+     "h": 533,
+     "id": "rd-s04-08",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s04-09.webp",
+     "thumb": "media/rd-s04-09.s.webp",
+     "w": 720,
+     "h": 480,
+     "id": "rd-s04-09",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s04-10.webp",
+     "thumb": "media/rd-s04-10.s.webp",
+     "w": 560,
+     "h": 374,
+     "id": "rd-s04-10",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s04-11.webp",
+     "thumb": "media/rd-s04-11.s.webp",
+     "w": 640,
+     "h": 427,
+     "id": "rd-s04-11",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s04-12.webp",
+     "thumb": "media/rd-s04-12.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s04-12",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s05-07.webp",
+     "thumb": "media/rd-s05-07.s.webp",
+     "w": 576,
+     "h": 768,
+     "id": "rd-s05-07",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s05-08.webp",
+     "thumb": "media/rd-s05-08.s.webp",
+     "w": 384,
+     "h": 368,
+     "id": "rd-s05-08",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s05-09.webp",
+     "thumb": "media/rd-s05-09.s.webp",
+     "w": 383,
+     "h": 370,
+     "id": "rd-s05-09",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s05-10.webp",
+     "thumb": "media/rd-s05-10.s.webp",
+     "w": 565,
+     "h": 515,
+     "id": "rd-s05-10",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s05-11.webp",
+     "thumb": "media/rd-s05-11.s.webp",
+     "w": 800,
+     "h": 602,
+     "id": "rd-s05-11",
+     "alt": "من زيارة الرؤساء التنفيذيين",
+     "altEn": "Chief executives’ visit",
+     "kind": "field"
+    }
+   ]
+  },
+  {
+   "id": "minister",
+   "title": {
+    "ar": "زيارة وزير التعليم لمدينة طيبة التعليمية",
+    "en": "Minister of Education visit"
+   },
+   "gallery": [
+    {
+     "src": "media/rd-s06-07.webp",
+     "thumb": "media/rd-s06-07.s.webp",
+     "w": 640,
+     "h": 430,
+     "id": "rd-s06-07",
+     "alt": "من زيارة وزير التعليم",
+     "altEn": "Minister’s visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s06-08.webp",
+     "thumb": "media/rd-s06-08.s.webp",
+     "w": 768,
+     "h": 512,
+     "id": "rd-s06-08",
+     "alt": "من زيارة وزير التعليم",
+     "altEn": "Minister’s visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s06-09.webp",
+     "thumb": "media/rd-s06-09.s.webp",
+     "w": 768,
+     "h": 512,
+     "id": "rd-s06-09",
+     "alt": "من زيارة وزير التعليم",
+     "altEn": "Minister’s visit",
+     "kind": "field"
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": {
+    "ar": "الزيارات الميدانية لفريق إدارة المرافق",
+    "en": "Field visits"
+   },
+   "gallery": [
+    {
+     "src": "media/rd-s32-07.webp",
+     "thumb": "media/rd-s32-07.s.webp",
+     "w": 900,
+     "h": 598,
+     "id": "rd-s32-07",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s32-08.webp",
+     "thumb": "media/rd-s32-08.s.webp",
+     "w": 449,
+     "h": 768,
+     "id": "rd-s32-08",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s32-09.webp",
+     "thumb": "media/rd-s32-09.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s32-09",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s33-07.webp",
+     "thumb": "media/rd-s33-07.s.webp",
+     "w": 1120,
+     "h": 747,
+     "id": "rd-s33-07",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s33-08.webp",
+     "thumb": "media/rd-s33-08.s.webp",
+     "w": 516,
+     "h": 1119,
+     "id": "rd-s33-08",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s33-09.webp",
+     "thumb": "media/rd-s33-09.s.webp",
+     "w": 387,
+     "h": 839,
+     "id": "rd-s33-09",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s33-10.webp",
+     "thumb": "media/rd-s33-10.s.webp",
+     "w": 387,
+     "h": 839,
+     "id": "rd-s33-10",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s33-11.webp",
+     "thumb": "media/rd-s33-11.s.webp",
+     "w": 576,
+     "h": 768,
+     "id": "rd-s33-11",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s33-12.webp",
+     "thumb": "media/rd-s33-12.s.webp",
+     "w": 288,
+     "h": 384,
+     "id": "rd-s33-12",
+     "alt": "زيارة ميدانية",
+     "altEn": "Field visit",
+     "kind": "field"
+    }
+   ]
+  }
+ ],
+ "workshops": [
+  {
+   "id": "gate-course",
+   "title": {
+    "ar": "ورشة دورة البواب المدرسي",
+    "en": "School gatekeeper course"
+   },
+   "summary": {
+    "ar": "ورشة عن الجولة الفنية وأنظمة السلامة والاستجابة الأولية للبلاغات الطارئة وآلية الإبلاغ والتوثيق.",
+    "en": "Technical walk-through, safety systems, first response and reporting."
+   },
+   "gallery": [
+    {
+     "src": "media/ws-gate-1.webp",
+     "thumb": "media/ws-gate-1.s.webp",
+     "w": 1600,
+     "h": 1201,
+     "id": "ws-gate-1",
+     "alt": "ورشة عمل دورة البواب المدرسي",
+     "altEn": "Gatekeeper course workshop",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-2.webp",
+     "thumb": "media/ws-gate-2.s.webp",
+     "w": 1600,
+     "h": 1201,
+     "id": "ws-gate-2",
+     "alt": "جانب من جلسات الورشة",
+     "altEn": "A workshop session",
+     "kind": "field"
+    }
+   ],
+   "source": "الموقع الرسمي للمبادرات، ومستند الدورة",
+   "initiative": "gatekeeper",
+   "date": "2026-10",
+   "docs": [
+    "gatekeeper"
+   ],
+   "visible": true
+  },
+  {
+   "id": "gate-handover",
+   "title": {
+    "ar": "اجتماع البوابين لاستلام المباني المدرسية",
+    "en": "Gatekeepers’ building handover meeting"
+   },
+   "summary": {
+    "ar": "اجتماع البوابين لاستلام المباني المدرسية للعام الدراسي 1447هـ.",
+    "en": "Gatekeepers meeting to take over school buildings, 1447H."
+   },
+   "gallery": [
+    {
+     "src": "media/rd-s35-07.webp",
+     "thumb": "media/rd-s35-07.s.webp",
+     "w": 487,
+     "h": 800,
+     "id": "rd-s35-07",
+     "alt": "اجتماع البوابين لاستلام المباني المدرسية (1447هـ)",
+     "altEn": "Gatekeepers meeting, 1447H",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s35-08.webp",
+     "thumb": "media/rd-s35-08.s.webp",
+     "w": 443,
+     "h": 788,
+     "id": "rd-s35-08",
+     "alt": "اجتماع البوابين لاستلام المباني المدرسية (1447هـ)",
+     "altEn": "Gatekeepers meeting, 1447H",
+     "kind": "field"
+    }
+   ],
+   "source": "عرض منجزات خطة الاستعداد، شريحة 35",
+   "initiative": "gatekeeper",
+   "date": null,
+   "docs": [],
+   "visible": true
+  },
+  {
+   "id": "cleaning-training",
+   "title": {
+    "ar": "تدريب الكوادر على أدوات التنظيف والتطهير",
+    "en": "Cleaning and disinfection training"
+   },
+   "summary": {
+    "ar": "تدريب الكوادر على أدوات التنظيف والتطهير وموادها، ومراجعة المواد المعتمدة مع الاستشاري.",
+    "en": "Staff training on cleaning tools and materials, and review of approved products."
+   },
+   "gallery": [
+    {
+     "src": "media/ws-train.webp",
+     "thumb": "media/ws-train.s.webp",
+     "w": 1920,
+     "h": 643,
+     "id": "ws-train",
+     "alt": "تدريب الكوادر على أدوات التنظيف والتطهير وموادها",
+     "altEn": "Training on cleaning tools",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-inspect.webp",
+     "thumb": "media/ws-inspect.s.webp",
+     "w": 1920,
+     "h": 941,
+     "id": "ws-inspect",
+     "alt": "مراجعة مواد التنظيف والتطهير المعتمدة مع الاستشاري",
+     "altEn": "Reviewing approved materials",
+     "kind": "field"
+    }
+   ],
+   "source": "الموقع الرسمي للمبادرات",
+   "initiative": "fragrance",
+   "date": null,
+   "docs": [],
+   "visible": true
+  },
+  {
+   "id": "partners",
+   "title": {
+    "ar": "اجتماع الشركاء والزيارة الميدانية",
+    "en": "Partners’ meeting and field visit"
+   },
+   "summary": {
+    "ar": "اجتماع موسّع للجهات الشريكة لمناقشة البيئة التشغيلية والاحتياجات، ثم زيارة ميدانية لمدينة طيبة التعليمية للتربية الخاصة.",
+    "en": "A partners’ meeting followed by a site visit."
+   },
+   "gallery": [
+    {
+     "src": "media/w6-0.webp",
+     "thumb": "media/w6-0.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-0",
+     "alt": "اجتماع الجهات الشريكة",
+     "altEn": "Partners meeting",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-1.webp",
+     "thumb": "media/w6-1.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-1",
+     "alt": "اجتماع الجهات الشريكة",
+     "altEn": "Partners meeting",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-5.webp",
+     "thumb": "media/w6-5.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-5",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية للتربية الخاصة",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-6.webp",
+     "thumb": "media/w6-6.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-6",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية للتربية الخاصة",
+     "altEn": "Field visit",
+     "kind": "field"
+    },
+    {
+     "src": "media/w6-7.webp",
+     "thumb": "media/w6-7.s.webp",
+     "w": 1600,
+     "h": 900,
+     "id": "w6-7",
+     "alt": "الزيارة الميدانية لمدينة طيبة التعليمية للتربية الخاصة",
+     "altEn": "Field visit",
+     "kind": "field"
+    }
+   ],
+   "source": "ملف مبادرة الشراكة",
+   "initiative": "partnership",
+   "date": null,
+   "docs": [
+    "partnership"
+   ],
+   "visible": true
+  },
+  {
+   "id": "facility",
+   "title": {
+    "ar": "ورش واجتماعات فريق إدارة المرافق",
+    "en": "Facility management workshops and meetings"
+   },
+   "summary": {
+    "ar": "ورش واجتماعات ميدانية ومكتبية لفريق إدارة المرافق.",
+    "en": "Field and office workshops of the facility management team."
+   },
+   "gallery": [
+    {
+     "src": "media/rd-s34-07.webp",
+     "thumb": "media/rd-s34-07.s.webp",
+     "w": 516,
+     "h": 918,
+     "id": "rd-s34-07",
+     "alt": "ورش واجتماعات الفريق",
+     "altEn": "Team workshops",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s34-08.webp",
+     "thumb": "media/rd-s34-08.s.webp",
+     "w": 511,
+     "h": 800,
+     "id": "rd-s34-08",
+     "alt": "ورش واجتماعات الفريق",
+     "altEn": "Team workshops",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s34-09.webp",
+     "thumb": "media/rd-s34-09.s.webp",
+     "w": 490,
+     "h": 800,
+     "id": "rd-s34-09",
+     "alt": "ورش واجتماعات الفريق",
+     "altEn": "Team workshops",
+     "kind": "field"
+    },
+    {
+     "src": "media/rd-s34-10.webp",
+     "thumb": "media/rd-s34-10.s.webp",
+     "w": 540,
+     "h": 960,
+     "id": "rd-s34-10",
+     "alt": "ورش واجتماعات الفريق",
+     "altEn": "Team workshops",
+     "kind": "field"
+    }
+   ],
+   "source": "عرض منجزات خطة الاستعداد، شريحة 34",
+   "initiative": null,
+   "date": null,
+   "docs": [],
+   "visible": true
+  },
+  {
+   "id": "safety-meeting",
+   "title": {
+    "ar": "اجتماع الأمن والسلامة",
+    "en": "Safety meeting"
+   },
+   "summary": {
+    "ar": "اجتماع لمشروع إدارة مرافق مدارس تطوير بمنطقة المدينة المنورة، لمتابعة مؤشرات السلامة والدروس المستفادة.",
+    "en": "Safety indicators and lessons learned for the facility management project."
+   },
+   "gallery": [],
+   "source": "محضر الاجتماع (داخلي، غير منشور)",
+   "initiative": "safety-awareness",
+   "date": "2026-10-08",
+   "docs": [],
+   "visible": true
+  }
+ ],
+ "metrics": [
+  {
+   "id": "buildings",
+   "value": 1071,
+   "label": {
+    "ar": "مبنى في خطة الاستعداد",
+    "en": "buildings in the plan"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 8",
+   "visible": true,
+   "axis": "assets",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "cleanTeams",
+   "value": 47,
+   "label": {
+    "ar": "فرقة نظافة (455 عاملاً)",
+    "en": "cleaning teams (455 workers)"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 8",
+   "visible": true,
+   "axis": "clean",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "maintTeams",
+   "value": 62,
+   "label": {
+    "ar": "فرقة صيانة (246 فنياً)",
+    "en": "maintenance teams (246 technicians)"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 8",
+   "visible": true,
+   "axis": "assets",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "acTeams",
+   "value": 56,
+   "label": {
+    "ar": "فرقة تكييف (234 فنياً)",
+    "en": "AC teams (234 technicians)"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 8",
+   "visible": true,
+   "axis": "assets",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "gatekeepers",
+   "value": 1024,
+   "label": {
+    "ar": "بواباً في المباني المدرسية",
+    "en": "school gatekeepers"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 9",
+   "visible": true,
+   "axis": "safety",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "cleanersM",
+   "value": 1167,
+   "label": {
+    "ar": "عامل نظافة",
+    "en": "male cleaners"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 9",
+   "visible": true,
+   "axis": "clean",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "cleanersF",
+   "value": 1215,
+   "label": {
+    "ar": "عاملة نظافة",
+    "en": "female cleaners"
+   },
+   "group": "operations",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 9",
+   "visible": true,
+   "axis": "clean",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "acInstalled",
+   "value": 2856,
+   "label": {
+    "ar": "مكيفاً وُرّد ورُكّب من 3017",
+    "en": "AC units installed of 3017"
+   },
+   "group": "engineering",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 10",
+   "visible": true,
+   "axis": "assets",
+   "period": "2025",
+   "location": "region"
+  },
+  {
+   "id": "acReuse",
+   "value": 150,
+   "label": {
+    "ar": "مكيفاً أُعيد استخدامه",
+    "en": "AC units reused"
+   },
+   "group": "environment",
+   "source": "ملف «مبادرات تحسين جودة البيئة التعليمية» — صفحة 4",
+   "visible": true,
+   "axis": "assets",
+   "prefix": "+",
+   "location": "region"
+  },
+  {
+   "id": "binSchools",
+   "value": 51,
+   "label": {
+    "ar": "مدرسة طُبّقت فيها منظومة الحاويات",
+    "en": "schools with the bin system"
+   },
+   "group": "environment",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 38",
+   "visible": true,
+   "axis": "clean",
+   "period": "2025",
+   "location": "yanbu"
+  },
+  {
+   "id": "subs",
+   "value": 620,
+   "label": {
+    "ar": "م من الهبوطات عولجت",
+    "en": "m of subsidence repaired"
+   },
+   "group": "engineering",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 41",
+   "visible": true,
+   "axis": "environment",
+   "period": "2025",
+   "location": "yanbu"
+  },
+  {
+   "id": "injuries",
+   "value": 0,
+   "label": {
+    "ar": "إصابات بشرية في أكتوبر",
+    "en": "injuries in October"
+   },
+   "group": "safety",
+   "source": "اجتماع الأمن والسلامة — صفحة 3",
+   "visible": true,
+   "axis": "safety",
+   "period": "2026",
+   "location": "region"
+  },
+  {
+   "id": "reports",
+   "value": 4,
+   "label": {
+    "ar": "بلاغات سلامة، عولجت 100%",
+    "en": "safety reports, 100% resolved"
+   },
+   "group": "safety",
+   "source": "اجتماع الأمن والسلامة — صفحة 4",
+   "visible": true,
+   "axis": "safety",
+   "period": "2026",
+   "location": "region"
+  },
+  {
+   "id": "incidents",
+   "value": 3,
+   "label": {
+    "ar": "حوادث سلامة",
+    "en": "safety incidents"
+   },
+   "group": "safety",
+   "source": "اجتماع الأمن والسلامة — صفحة 4",
+   "visible": true,
+   "axis": "safety",
+   "period": "2026",
+   "location": "region"
+  }
+ ],
+ "charts": [
+  {
+   "id": "ac",
+   "title": {
+    "ar": "توريد وتركيب مكيفات خطة الاستعداد",
+    "en": "AC supply and installation"
+   },
+   "axis": "assets",
+   "period": "2025",
+   "location": "region",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 10",
+   "series": [
+    {
+     "ar": "المركّب",
+     "en": "Installed"
+    },
+    {
+     "ar": "المتبقي",
+     "en": "Remaining"
+    }
+   ],
+   "data": [
+    {
+     "name": {
+      "ar": "شباك",
+      "en": "Window"
+     },
+     "v": [
+      1173,
+      0
+     ]
+    },
+    {
+     "name": {
+      "ar": "سبليت",
+      "en": "Split"
+     },
+     "v": [
+      1683,
+      161
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teams",
+   "title": {
+    "ar": "الكوادر الميدانية في خطة الاستعداد",
+    "en": "Field workforce"
+   },
+   "axis": null,
+   "period": "2025",
+   "location": "region",
+   "source": "عرض منجزات خطة الاستعداد — شريحة 8",
+   "series": [
+    {
+     "ar": "الأفراد",
+     "en": "People"
+    }
+   ],
+   "data": [
+    {
+     "name": {
+      "ar": "النظافة",
+      "en": "Cleaning"
+     },
+     "v": [
+      455
+     ]
+    },
+    {
+     "name": {
+      "ar": "الصيانة",
+      "en": "Maintenance"
+     },
+     "v": [
+      246
+     ]
+    },
+    {
+     "name": {
+      "ar": "التكييف",
+      "en": "AC"
+     },
+     "v": [
+      234
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2025-06-19",
+   "title": {
+    "ar": "غسيل وتعقيم الخزانات ضمن خطة الاستعداد",
+    "en": "Tank cleaning for readiness"
+   },
+   "image": {
+    "src": "media/rd-s18-08.webp",
+    "thumb": "media/rd-s18-08.s.webp",
+    "w": 672,
+    "h": 896,
+    "id": "rd-s18-08",
+    "alt": "غسيل وتعقيم الخزانات ضمن خطة الاستعداد",
+    "altEn": "Tank cleaning for readiness",
+    "kind": "field"
+   },
+   "initiative": null,
+   "basis": "تاريخ ختم الصورة"
+  },
+  {
+   "date": "2025-07-05",
+   "title": {
+    "ar": "أعمال مكافحة الحشرات",
+    "en": "Pest control works"
+   },
+   "image": {
+    "src": "media/rd-s20-08.webp",
+    "thumb": "media/rd-s20-08.s.webp",
+    "w": 488,
+    "h": 361,
+    "id": "rd-s20-08",
+    "alt": "أعمال مكافحة الحشرات",
+    "altEn": "Pest control works",
+    "kind": "field"
+   },
+   "initiative": null,
+   "basis": "تاريخ ختم الصورة"
+  },
+  {
+   "date": "2025-07-08",
+   "title": {
+    "ar": "النظافة العميقة للمدارس",
+    "en": "Deep cleaning"
+   },
+   "image": {
+    "src": "media/rd-s22-08.webp",
+    "thumb": "media/rd-s22-08.s.webp",
+    "w": 672,
+    "h": 896,
+    "id": "rd-s22-08",
+    "alt": "النظافة العميقة للمدارس",
+    "altEn": "Deep cleaning",
+    "kind": "field"
+   },
+   "initiative": null,
+   "basis": "تاريخ ختم الصورة"
+  },
+  {
+   "date": "2025-07-25",
+   "title": {
+    "ar": "دهان الفصول الدراسية",
+    "en": "Classroom painting"
+   },
+   "image": {
+    "src": "media/rd-s29-09.webp",
+    "thumb": "media/rd-s29-09.s.webp",
+    "w": 1280,
+    "h": 960,
+    "id": "rd-s29-09",
+    "alt": "دهان الفصول الدراسية",
+    "altEn": "Classroom painting",
+    "kind": "field"
+   },
+   "initiative": null,
+   "basis": "تاريخ ختم الصورة"
+  },
+  {
+   "date": "2025-08-05",
+   "title": {
+    "ar": "معالجة نقاط الإنذار في ينبع",
+    "en": "Fire call points fixed in Yanbu"
+   },
+   "image": {
+    "src": "media/rd-s12-11.webp",
+    "thumb": "media/rd-s12-11.s.webp",
+    "w": 960,
+    "h": 1280,
+    "id": "rd-s12-11",
+    "alt": "معالجة نقاط الإنذار في ينبع",
+    "altEn": "Fire call points fixed in Yanbu",
+    "kind": "field"
+   },
+   "initiative": null,
+   "basis": "تاريخ ختم الصورة"
+  },
+  {
+   "date": "2026-10-04",
+   "title": {
+    "ar": "الاستجابة لحادث كهربائي محدود دون إصابات، واستخلاص الدروس",
+    "en": "Minor electrical incident handled without injuries"
+   },
+   "image": {
+    "src": "media/safety-p09-02.webp",
+    "thumb": "media/safety-p09-02.s.webp",
+    "w": 709,
+    "h": 1065,
+    "id": "safety-p09-02",
+    "alt": "الاستجابة لحادث كهربائي محدود دون إصابات، واستخلاص الدروس",
+    "altEn": "Minor electrical incident handled without injuries",
+    "kind": "field"
+   },
+   "initiative": "safety-awareness",
+   "basis": "اجتماع الأمن والسلامة"
+  },
+  {
+   "date": "2026-10-08",
+   "title": {
+    "ar": "اجتماع الأمن والسلامة: هدفنا صفر إصابات",
+    "en": "Safety meeting: zero injuries"
+   },
+   "image": {
+    "src": "media/safety-p09-02.webp",
+    "thumb": "media/safety-p09-02.s.webp",
+    "w": 709,
+    "h": 1065,
+    "id": "safety-p09-02",
+    "alt": "اجتماع الأمن والسلامة: هدفنا صفر إصابات",
+    "altEn": "Safety meeting: zero injuries",
+    "kind": "field"
+   },
+   "initiative": "safety-awareness",
+   "basis": "اجتماع الأمن والسلامة"
+  },
+  {
+   "date": "2026-10",
+   "title": {
+    "ar": "دورة البواب المدرسي",
+    "en": "School gatekeeper course"
+   },
+   "image": {
+    "src": "media/bawab-p06-01.webp",
+    "thumb": "media/bawab-p06-01.s.webp",
+    "w": 878,
+    "h": 1171,
+    "id": "bawab-p06-01",
+    "alt": "دورة البواب المدرسي",
+    "altEn": "School gatekeeper course",
+    "kind": "field"
+   },
+   "initiative": "gatekeeper",
+   "basis": "ملف الدورة"
+  }
+ ],
+ "places": [
+  {
+   "id": "madinah",
+   "name": {
+    "ar": "المدينة المنورة",
+    "en": "Madinah"
+   },
+   "lat": 24.4709,
+   "lng": 39.6122
+  },
+  {
+   "id": "yanbu",
+   "name": {
+    "ar": "ينبع",
+    "en": "Yanbu"
+   },
+   "lat": 24.0895,
+   "lng": 38.0618
+  },
+  {
+   "id": "alula",
+   "name": {
+    "ar": "العلا",
+    "en": "AlUla"
+   },
+   "lat": 26.6085,
+   "lng": 37.9232
+  }
+ ],
+ "documents": [
+  {
+   "id": "six",
+   "title": {
+    "ar": "مبادرات تحسين جودة البيئة التعليمية",
+    "en": "Education environment initiatives"
+   },
+   "category": {
+    "ar": "تقرير مبادرات",
+    "en": "Initiative report"
+   },
+   "file": "docs/six.pdf",
+   "size": 1000095,
+   "pages": [
+    {
+     "src": "docs/pages/six-01.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "القطاع الغربي-منطقة المدينة المنورة مبادرات تحسين جودة البيئة التعليمية بمنطقة المدينة المنورة"
+    },
+    {
+     "src": "docs/pages/six-02.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "01رسالة المبادرات وأهدافها مبادرات تحسين جودة البيئة التعليمية— شركة تطوير للمباني( TBC )، منطقة المدينة المنورة 02 شركة تطوير للمباني-منطقة المدينة المنورة الرسالة تعمل شركة تطوير للمباني على حزمة من المبادرات النوعية لرفع جودة البيئة التعليمية وتحسين ال مرافق المدرسية في منطقة المدينة المنورة؛ من خالل تعزي ز النظافة والسالمة، ومعالجة المالحظات التشغيلية والتشوهات البصرية من مصدرها، بما يسهم في تو فير بيئة آمنة وجاذبة للتعلم، تراعي احتياجات الطالب و تدعم استدامة المرافق. 6 مبادرات تطويرية 3 محاور عمل 3 جهات مشاركة تعزيز النظافة والسالمة رفع كفاءة ممارسات النظافة، وتطبيق معاي ير الصحة والسالمة"
+    },
+    {
+     "src": "docs/pages/six-03.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "02النظافة الذكية والكفاءة التشغيلية حلول نظافة مبتكرة على مستوى المرفق، ومعالجة مباشرة ألسطح الفصول 03 شركة تطوير للمباني-منطقة المدينة المنورة 01حلول النظافة والكفاءة التشغيلية بإشراف شركة تطوير للمباني( TBC ) وبالتعاون بين المجال العربي وشركة عالمنا أخضر؛ لرفع جودة خدمات النظافة وكفاءتها التشغيلية عبر حلول مبتكرة ومستدامة تن اسب احتياجات المرافق التعليمية. ،مواد تنظيف مبتكرة وصديقة للبيئة تعتمد على البكتيريا النافعة تم مراجعت ها واعتمادها من الجهات ذات العالقة واالختصاص. التطبيق في مدينة طيبة التعليمية لتنوع مرافقها(تعليمية وطبية وحساسة) ، وفي مدرسة أسماء بنت أبي بكر. توثيق النتائج بفيديو مق"
+    },
+    {
+     "src": "docs/pages/six-04.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "03استدامة األصول وإعادة االستخدام إطالة عمر األثاث واألجهزة بدلًا من استبدالها، وتقليل الهدر 04 شركة تطوير للمباني-منطقة المدينة المنورة 03صيانة الطاوالت والكراسي إعادة تأهيل الطاوالت والكراسي داخل المدارس عبر عملية فنية وتنظيمية متكامل ة تبدأ من الفرز وحتى إعادة الطالء؛ لتعيد الحياة لألثاث المدرسي وتعيده إلى المدرسة ب حالة جديدة. رفع جودة البيئة التعليمية وجاهزية الفصول عبر إعادة تأهيل األثاث المدرسي. تقليل الهدر المالي بصيانة األصول بدلًا من التخلص منها، وخفض نسبة االست بدال. فصول نظيفة ومنظمة وجاذبة للطالب، مع تنظيم المستودعات وتقليل التكدس ات. 04 أكثر من150مكيفًا تدوير المكيفات وإعادة استخ"
+    },
+    {
+     "src": "docs/pages/six-05.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "04جودة البيئة المحيطة والمظهر العام محيط خارجي خالٍ من التشوهات، وبيئة داخلية مريحة 05 شركة تطوير للمباني-منطقة المدينة المنورة 05مكافحة الحشائش الضارة ضمن جهود تحسين المظهر العام للمنشآت التعليمية واالرتقاء بمستوى النظاف ة والسالمة؛ دراسة واختيار مادة مناسبة لمكافحة الحشائش والنباتات العشوائية في محيط المدارس. مراعاة اشتراطات السالمة البيئية، والتأكد من مالءمة المادة لالستخدام في محيط المنشآت التعليمية. الحد من نمو الحشائش في الساحات والمحيط الخارجي وإزالة التشوهات البصرية. استدامة النتائج والمحافظة على سالمة الطالب والمرافق. قبل بعد المادة المعتمدة 06تعطير وتطييب المباني ضمن جهود إدارة المرا"
+    },
+    {
+     "src": "docs/pages/six-06.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "بيئة تعليمية نظيفة وآمنة ومستدامة …تلي ق بأبنائنا الطالب في منطقة المدينة المنورة شركة تطوير للمباني القطاع الغربي-منطقة المدينة المنورة"
+    }
+   ],
+   "visible": true
+  },
+  {
+   "id": "partnership",
+   "title": {
+    "ar": "مبادرة شراكة لمدينة طيبة التعليمية للتربية الخاصة",
+    "en": "Taibah partnership"
+   },
+   "category": {
+    "ar": "شراكة",
+    "en": "Partnership"
+   },
+   "file": "docs/partnership.pdf",
+   "size": 1043397,
+   "pages": [
+    {
+     "src": "docs/pages/partnership-01.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "مبادرة شراكة ملدينة طيبة التعليمية للتربية الخاص ة منطقة املدينة املنورة قطاع( Zone30 - Cluster03 ) اسم املشرفة مشاعل املزيني"
+    },
+    {
+     "src": "docs/pages/partnership-02.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "جميع الحق قو محفوظة لـ شركة تطوير للمباني© 2025 مدينة طيبة التعليمية للتربية الخاصة: الجهات المشاركة في االجتماع: •يهدف االجتماع إلى بناء فهم مشترك للبيئة التشغيلية واالحتياجات الحالية، واستكشاف املجاالت التي يمكن من خاللها تقديم قيم ة مضافة عب ر حلول النظافة املتكاملة، وتحسين العمليات، والتدريب، وقياس األداء. •االتفاق على املجاالت ذات األولوية. •تحديد األطراف املعنية الستكمال الدراسة أو التقييم الفني عند الحاجة. •مناقشة فرص التعاون والتقييم العملي ضمن نطاق مناسب. 2 •شركة تطوير للمباني. • االستشاريLAND STERLING . •إدارة مدينة طيبة التعليمية للتربية الخاصة. •شركة املجال العربي . • شركةInnuScien"
+    },
+    {
+     "src": "docs/pages/partnership-03.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "جميع الحق قو محفوظة لـ شركة تطوير للمباني© 2025 3 مقتطفات من االجتماع والزيارة:"
+    },
+    {
+     "src": "docs/pages/partnership-04.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "جميع الحق قو محفوظة لـ شركة تطوير للمباني© 2025 4 مقتطفات من االجتماع والزيارة:"
+    },
+    {
+     "src": "docs/pages/partnership-05.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "جميع الحق قو محفوظة لـ شركة تطوير للمباني© 2025 5 قبل هوية شركة عالمنا األخضر بعض من أعمال عالمنا األخضر"
+    },
+    {
+     "src": "docs/pages/partnership-06.webp",
+     "w": 1400,
+     "h": 788,
+     "text": ""
+    }
+   ],
+   "visible": true
+  },
+  {
+   "id": "readiness",
+   "title": {
+    "ar": "منجزات خطة الاستعداد 1447هـ",
+    "en": "Readiness plan achievements 1447H"
+   },
+   "category": {
+    "ar": "عرض منجزات",
+    "en": "Achievements"
+   },
+   "file": "docs/readiness.pdf",
+   "size": 8317790,
+   "pages": [
+    {
+     "src": "docs/pages/readiness-01.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "منجزات خطة االستعداد وحالة المشاريع االنشائية للعام الدراسي الجديد1447 هـ منطقة المدينة المنورة"
+    },
+    {
+     "src": "docs/pages/readiness-02.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المحتويا ت .1زيارة الرؤساء التنفيذيين .2 منجزات خطة االستعداد للعام الدراسي1447هـ .3المبادرات والتحسينات للبيئة المدرسية .4بيانات توريد التجهيزات المدرسية .5مشاريع االنشاءات .6مشاريع الترميم والتأهيل .7اعمال شركة تطوير لتقنيات التعليم .8تجهيزات شركة رافد للنقل المدرسي"
+    },
+    {
+     "src": "docs/pages/readiness-03.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "زيارة الرؤساء التنفيذيين"
+    },
+    {
+     "src": "docs/pages/readiness-04.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من زيارة الرؤساء التنفيذيين"
+    },
+    {
+     "src": "docs/pages/readiness-05.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من زيارة الرؤساء التنفيذيين"
+    },
+    {
+     "src": "docs/pages/readiness-06.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من زيارة وزير التعليم لمدينة طيبة التعليمية"
+    },
+    {
+     "src": "docs/pages/readiness-07.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "منجزات خطة االستعداد للعام الدراسي1447هـ"
+    },
+    {
+     "src": "docs/pages/readiness-08.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "احصائيات ومنجزات اعمال خطة االستعداد تم انجاز جميع البنود لخطة االستعداد ﻋﺪد اﻟﻤﺒﺎﻧﻲ ﻓﻲ اﻟﺨﻄﺔ 1071 ﻣﺒﻨﻰ عدد الفرق ألعمال النظافة47 عدد العمالة455 بخطة االستعداد •عدد الفرق لمقاولين إدارة المرافق خالل خطة االستعداد عدد الفرق ألعمال الصيانة62 عدد الفنيين246 بخطة االستعداد عدد الفرق ألعمال التكييف56 عدد الفنيين234 بخطة االستعداد"
+    },
+    {
+     "src": "docs/pages/readiness-09.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "احصائيات ومنجزات اعمال خطة االستعداد ﻋﺪد البوابين ﻓﻲ المباني المدرسية 102 4 بواب ﻋﺪد عمال النظافة ﻓﻲ المباني المدرسية ﻋﺪد عمال النظافة ﻓﻲ المباني المدرسية 1167عامل نظافة 1215 عاملة نظافة"
+    },
+    {
+     "src": "docs/pages/readiness-10.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "احصائيات ومنجزات اعمال خطة االستعداد لتوريد وتركيب اجهزة التكييف توريد وتركيب اجهزة التكييف لخطة االستعداد1447 هـ اجمالي عدد المكيفات حسب الخطة 3017 توريد وتركيب مكيفات االسبليت لمنطقة المدينة المنورة االجمالي النسبة المتبقي التركيب التوريد 1844 91.26% 161 1683 1683 توريد وتركيب مكيفات الشباك لمنطقة المدينة المنورة االجمالي النسبة المتبقي التركيب التوريد 1173 100% 0 1173 1173"
+    },
+    {
+     "src": "docs/pages/readiness-11.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال انظمة السالمة لخطة االستعداد1447هـ بعد بعد بعد بعد معالجة جهاز االنذار بعد معالجة فوهة خرطوم الحريق بعد معالجة و تركيب الريليه"
+    },
+    {
+     "src": "docs/pages/readiness-12.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال انظمة السالمة لخطة االستعداد1447هـ بعد بعد ضبط ضغط مضخة الحريق قبل يوجد خلل في ضغط مضخة الحريق بعد"
+    },
+    {
+     "src": "docs/pages/readiness-13.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال الصيانة والتشغيل لخطة االستعداد1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-14.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "بعد صور أعمال الصيانة والتشغيل لخطة االستعداد1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-15.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "اثناء المعالجة صور أعمال الصيانة والتشغيل لخطة االستعداد1447هـ بعد"
+    },
+    {
+     "src": "docs/pages/readiness-16.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال صيانة وغسيل اجهزة التكييف لخطة االستعداد1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-17.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال صيانة وغسيل اجهزة التكييف لخطة االستعداد1447هـ"
+    },
+    {
+     "src": "docs/pages/readiness-18.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال غسيل وتعقيم الخزانات لخطة االستعداد1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-19.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال ازالة الحشائش لخطة االستعداد1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-20.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال رش المبيدات ومكافحة الحشرات لخطة االستعداد1447هـ"
+    },
+    {
+     "src": "docs/pages/readiness-21.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال النزح والتوريد لخطة االستعداد1447هـ"
+    },
+    {
+     "src": "docs/pages/readiness-22.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال النظافة العميقة لخطة االستعداد 1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-23.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال النظافة العميقة لخطة االستعداد 1447هـ بعد"
+    },
+    {
+     "src": "docs/pages/readiness-24.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال النظافة العميقة لخطة االستعداد 1447هـ"
+    },
+    {
+     "src": "docs/pages/readiness-25.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال نظافة الواجهات الخارجية لخطة االستعداد1447هـ"
+    },
+    {
+     "src": "docs/pages/readiness-26.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال الدهانات لخطة االستعداد 1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-27.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال الدهانات لخطة االستعداد 1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-28.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال الدهانات لخطة االستعداد 1447هـ بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-29.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال الدهانات لخطة االستعداد 1447هـ بعد المعالجة اثناء المعالجة قبل المعالجة"
+    },
+    {
+     "src": "docs/pages/readiness-30.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور أعمال الدهانات لخطة االستعداد 1447هـ بعد"
+    },
+    {
+     "src": "docs/pages/readiness-31.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "الزيارات الميدانية لفريق ادارة المرافق"
+    },
+    {
+     "src": "docs/pages/readiness-32.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من الزيارات الميدانية لفريق ادارة المرافق"
+    },
+    {
+     "src": "docs/pages/readiness-33.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من الزيارات الميدانية لفريق ادارة المرافق"
+    },
+    {
+     "src": "docs/pages/readiness-34.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من الورشات واالجتماعات لفريق ادارة المرافق"
+    },
+    {
+     "src": "docs/pages/readiness-35.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "صور من اجتماع البوابين الستالم المباني المدرسية"
+    },
+    {
+     "src": "docs/pages/readiness-36.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المبادرات والتحسينات للبيئة المدرسية"
+    },
+    {
+     "src": "docs/pages/readiness-37.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المبادرات والتحسينات للبيئة المدرسية جرس انذار في دورات المياه الخاصة لذوي االحتياجات الخاصة بمحافظة ينبع"
+    },
+    {
+     "src": "docs/pages/readiness-38.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المبادرات والتحسينات للبيئة المدرسية مبادرة منظومة الحاوياتBICSc تم تطبيقها لعدد51 مدرسة بمحافظة ينبع تهدف المبادرة لرفع كفاءة عمليات النظافة المدرسية، وإعادة تدوير النفايات، والمحافظة .على البيئة وفق معايير الجودة العالمية"
+    },
+    {
+     "src": "docs/pages/readiness-39.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المبادرات والتحسينات للبيئة المدرسية إزالة االحبار والتشوه البصري من على طاوالت الطالب بعد"
+    },
+    {
+     "src": "docs/pages/readiness-40.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المبادرات والتحسينات للبيئة المدرسية تجربة مبيد أعشاب لمكافحة األعشاب بعد اإلنبات بمحيط خنادق الصرف ونقاط التفتيش بالمدارس بمحافظة العال بعد"
+    },
+    {
+     "src": "docs/pages/readiness-41.webp",
+     "w": 1400,
+     "h": 990,
+     "text": "المبادرات والتحسينات للبيئة المدرسية تمت معالجة الهبوطات بمساحة620 م ، مما أسهم في تحسين بيئة المبنى المدرسي ورفع كفاءة التشغيل.بمحافظة ينبع بعد بعد"
+    },
+    {
+     "src": "docs/pages/readiness-42.webp",
+     "w": 1400,
+     "h": 990,
+     "text": ""
+    }
+   ],
+   "visible": true
+  },
+  {
+   "id": "gatekeeper",
+   "title": {
+    "ar": "دورة البواب المدرسي (نسخة محجوبة بيانات التواصل)",
+    "en": "Gatekeeper course (contacts redacted)"
+   },
+   "category": {
+    "ar": "دورة تدريبية",
+    "en": "Training"
+   },
+   "file": "docs/gatekeeper.pdf",
+   "size": 1479357,
+   "pages": [
+    {
+     "src": "docs/pages/gatekeeper-01.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "دورة البواب المدرسي الجولة الفنية واالستجابة األولية للبالغات الطارئة منطقة المدينة المنورة ومحافظاتها شركة تطوير للمباني | ورشة عمل – أكتوبر2026 1 ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026"
+    },
+    {
+     "src": "docs/pages/gatekeeper-02.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 نبذة عن الدورة .البواب هو أول من يصل إلى الموقع، وأول من يرى المشكلة تهدف الدورة إلى تعريف البواب بأنظمة السالمة في المدرسة، وتدريبه على التصرف المبدئي اآلمن في البالغات الطارئة إلى حين وصول .فرقة الصيانة أو الجهات المختصة 1يعرف مواقع غرف الكهرباء والمضخات ولوحة اإلنذار وصناديق الحريق والطفايات .ومخارج الطوارئ 2يتصرف يتخذ اإلجراء المبدئي اآلمن عند الحريق أو تسرب المياه أو أعطال الكهرباء أو .انطالق اإلنذار 3يبلغ يرفع البالغ بالمعلومات الصحيحة ويستقبل .الفريق ويوثق ما حدث"
+    },
+    {
+     "src": "docs/pages/gatekeeper-03.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 مهام البواب اليومية باختصار الوردية الصباحية6:00 – ص2:00ل األوقات وفق جدول كل مدرسة | مرجع للبواب والمشرفدع ّت م | ُ بداية الصباح 6:00 – 6:15 1 • الحضور في الموعد بالزي وبطاقة .التعريف • استالم الموقع وفحص البوابات واألقفال .ظاهريا • جولة سريعة: مخارج الطوارئ، لوحة .اإلنذار، أي تسرب أو خطر ظاهر قبل حضور الطالب 6:15 – 8:00 2 • .تنظيم دخول الطالب والموظفين • .منع دخول غير المصرح لهم • .إغالق المداخل غير المستخدمة • التأكد أن مخارج الطوارئ خالية من .العوائق نهاية الدوام 11:30 – 2:00 3 • تنظيم خروج الطالب بالتنسيق مع إدارة .المدرسة، وعدم خروج طالب د"
+    },
+    {
+     "src": "docs/pages/gatekeeper-04.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 محاور الدورة 1الجولة الفنية.جولة ميدانية مع المراقب والمشرف للتعرف على مواقع األنظمة ومكوناتها 2 أنظمة السالمة في المدرسة.لوحة اإلنذار، المضخات، صناديق الحريق، الطفايات، مخارج الطوارئ 3االستجابة األولية.خطوات التصرف المبدئي اآلمن قبل حضور الفرقة 4سيناريوهات عملية.حريق صغير، تسرب مياه، عطل كهربائي، انطالق اإلنذار، احتجاز 5اإلبالغ والتوثيق.آلية التبليغ المتدرجة، ماذا تقول عند البالغ، والتوثيق بالصور"
+    },
+    {
+     "src": "docs/pages/gatekeeper-05.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 الجولة الفنية مع المراقب والمشرف: مسار الجولة 1 غرفة الكهرباء واللوحة الرئيسية 2 غرفة المضخات وخزان الحريق 3 لوحة التحكم في اإلنذار 4 صناديق الحريق والطفايات 5 مخارج الطوارئ ونقطة التجمع 6 السطح والخزانات العلوية :في كل موقع يتعرف البواب على • .مكان الموقع ومفتاحه وكيفية الوصول إليه بسرعة • .شكل الجهاز في الوضع الطبيعي، ليميز أي تغير • .المحبس أو القاطع الرئيسي وطريقة فصله بأمان • .ما يجوز له لمسه، وما يجب تركه للفني المختص مسؤولية كل طرف في الجولة • :المشرف.يشرح األنظمة ونقاط الخطر وأولويات التصرف • :المراقب.يوضح الجوانب الفنية لكل جهاز ومؤشرات"
+    },
+    {
+     "src": "docs/pages/gatekeeper-06.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 تع ّر ف على أنظمة السالمة في المدرسة لوحة التحكم في اإلنذار • لمبةPower خضراء = وضع .طبيعي • لمبةFault أوFire .اغ فور ًل = ب ّ • ال تضغطReset أوSilence قبل .التحقق صندوق خراطيم الحريق • .الباب يفتح بسهولة وغير مقفل • .الخرطوم ملفوف والمحبس سليم • .ال توضع أمامه أي عوائق غرفة مضخات الحريق • اللوحة على وضعAuto . • .ال يوجد تسرب أو صوت غير طبيعي • .يمنع العبث بالمحابس واإلعدادات مؤشرات تستدعي البالغ • .زجاج مكسور أو باب تالف • .صدأ أو تسرب من األنابيب • .جهاز ناقص أو مفقود"
+    },
+    {
+     "src": "docs/pages/gatekeeper-07.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 القاعدة الذهبية: ما يفعله البواب وما ال يفعله افعل • . قبل أي تصرفلحافظ على سالمتك أوًا • . وال تنتظراغ فور ًلب ّ • .اعزل المنطقة وأبعد الطالب والعاملين • .اافصل المحبس أو القاطع الرئيسي إذا كان آمن ً • .افتح البوابة واستقبل الفرقة وأرشدها للموقع • .ق الوقتثر الحالة وو ّوص ّ ال تفعل • .ال تحاول إصالح األعطال الفنية بنفسك • .ال تلمس األسالك أو اللوحات المكشوفة • .ال تستخدم الماء على حريق كهربائي • .سكت اإلنذار قبل التحقق من السببتال ُ • . بالدخانا مليئ ًاال تدخل مكان ً • .ال تغلق مخارج الطوارئ أو تضع أمامها عوائق"
+    },
+    {
+     "src": "docs/pages/gatekeeper-08.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 االستجابة األولية للبالغ الطارئ: ست خطوات 1 أ ّمن نفسك تأكد أن المكان آمن .لك قبل االقتراب 2 ق ّيم الموقف ما نوع المشكلة؟ هل توجد إصابات؟ 3 اب ّلغ فور ً الطوارئ ثم المشرف وفرقة .الصيانة 4 اعزل وتص ّرف ،إبعاد األشخاص وفصل المصدر إن .أمكن بأمان 5 استقبل الفرقة افتح البوابة مهملوأرشدهم وس ّ .المعلومات 6 و ّثق صور، وقت، ما حدث، وما تم من .إجراء .الهدف من التصرف المبدئي: الحد من الضرر وحماية األرواح حتى وصول المختصين، وليس إصالح العطل"
+    },
+    {
+     "src": "docs/pages/gatekeeper-09.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 ( سيناريوهات عملية: ماذا أفعل؟1 ) حريق صغير 1 .ه الموجودينبل اإلنذار ون ّغش ّ 2 اتصل بالدفاع المدني998 . 3 استخدم الطفاية المناسبة إن كان . ومخرجك خلفكاالحريق صغير ً 4 : غادر وأغلقنخمد خالل ثوا ٍيإذا لم ُ .الباب خلفك انطالق إنذار الحريق 1 اذهب للوحة اإلنذار واقرأ رقم ( المنطقةZone .) 2 .تحقق من الموقع بحذر 3 جد دخان أو نار: أخ ِل المبنىوإن ُ غلوب ّ998 . 4 غ المشرفل: ب ّا كاذب ًاإن كان إنذار ً .وال تعبث باللوحة تسرب مياه أو كسر ماسورة 1 أغلق المحبس الرئيسي أو محبس .المنطقة 2 افصل كهرباء المنطقة إذا وصلت .المياه لمقابس أو لوحات 3 اعزل المكان وضع ت"
+    },
+    {
+     "src": "docs/pages/gatekeeper-10.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 ( سيناريوهات عملية: ماذا أفعل؟2 ) عطل أو شرارة كهربائية 1 .ال تلمس األسالك أو الجهاز 2 افصل القاطع الرئيسي إن كان .االوصول آمن ً 3 .أبعد األشخاص عن المنطقة 4 ، واستخدم طفايةاغ فور ًلب ّCO2 .فقط عند االشتعال احتجاز شخص (مصعد / دورة )مياه 1 طمئن الشخص وتحدث معه .باستمرار 2 .ال تحاول فتح باب المصعد بالقوة 3غ فرقة الصيانة، ولب ّ998 عند .الخطر 4 .َق في الموقع حتى خروجه بأمان اب إصابة أو حالة صحية 1 ال تحرك المصاب إال عند وجود .خطر 2 اتصل بالهالل األحمر997 . 3 .أبلغ إدارة المدرسة والمشرف 4 ق المكان وسبب اإلصابة إن كانثو ّ .من المبنى"
+    },
+    {
+     "src": "docs/pages/gatekeeper-11.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 ( استخدام طفاية الحريق: طريقةPASS ) P اسحب Pull اسحب مسمار األمان من .المقبض A وّجّجه Aim ه فوهة الخرطوم إلى قاعدةجو ّ .النار، ال إلى اللهب S اضغط Squeeze .اضغط المقبض بثبات S ح ّرك Sweep حتىا ويسار ًاك الفوهة يمين ًرح ّ .تنطفئ النار أي طفاية أستخدم؟ • ( البودرةDCP :) .الورق واألخشاب والسوائل المشتعلة • ( ثاني أكسيد الكربونCO2 :) .األجهزة واللوحات الكهربائية تذ ّكر • قف على بعد2 إلى3 . أمتار، وظهرك للمخرج • .افحص المؤشر قبل االستخدام: اإلبرة في المنطقة الخضراء • .غ إلعادة تعبئة الطفايةلبعد االستخدام: ب ّ"
+    },
+    {
+     "src": "docs/pages/gatekeeper-12.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 اإلبالغ والتوثيق: ماذا تقول عند االتصال؟ أنا اسمك وصفتك: بواب مدرسة ...أين اسم المدرسة والحي .والموقع داخلها ماذا ،نوع الحالة: حريق، تسرب .عطل، إصابة متى.وقت مالحظة الحالة من هل توجد إصابات أو أشخاص محتجزون؟ ماذا فعلت .اإلجراء المبدئي الذي اتخذته أرقام الطوارئ 998 الدفاع المدني 997 الهالل األحمر 999 الشرطة أرقام التواصل الداخلية :طوارئ المحال العربي :واتساب البالغات+ :البريد"
+    },
+    {
+     "src": "docs/pages/gatekeeper-13.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 آلية التبليغ عن الظروف والتصرفات غير اآلمنة :مهم جدا مالحظة الظروف والتصرفات غير اآلمنة وتصحيحها واإلبالغ عنها مسؤولية الجميع المرحلة األولى التصحيح المباشر1 • .البحث عن مشرف المجموعة في الموقع • إبالغه بضرورة اتباع طريقة آمنة لتنفيذ .األعمال • .التأكد من تنفيذ التصحيح المرحلة الثانية اإلبالغ الفوري2 • عند عدم االلتزام بالعمل اآلمن أو إذا كان .الظرف شديد الخطورة • :واتساب+ • :البريد المرحلة الثالثة الحاالت الطارئة فقط3 • مجموعة واتساب تضم جميع مشرفي .البوابين • .ستخدم للحاالت الطارئة فقطتُ • :رقم طوارئ المحال العربي :)بيانات البالغ المطلوبة (مع "
+    },
+    {
+     "src": "docs/pages/gatekeeper-14.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ـ جميع الحقوق محفوظة ل شركة تطوير للمباني © 2026 قائمة الجولة اليومية للبواب .مخارج الطوارئ مفتوحة وخالية من العوائق لوحة اإلنذار: لمبةPower . خضراء وال توجد أعطال .صناديق الحريق مغلقة وغير مقفلة وسليمة.الطفايات في أماكنها والمؤشر في األخضر .ال يوجد تسرب مياه في دورات المياه واألسطح.ال توجد أسالك مكشوفة أو لوحات مفتوحة .غرف الكهرباء والمضخات مغلقة وخالية من التخزين.إنارة الطوارئ ولوحات المخارج تعمل .أي مالحظة في الجولة ُتب ّلغ للمشرف في نفس اليوم مع صورة"
+    },
+    {
+     "src": "docs/pages/gatekeeper-15.webp",
+     "w": 1400,
+     "h": 788,
+     "text": ""
+    }
+   ],
+   "visible": true
+  },
+  {
+   "id": "joints",
+   "title": {
+    "ar": "فواصل التمدد الإنشائية",
+    "en": "Expansion joints"
+   },
+   "category": {
+    "ar": "مادة فنية",
+    "en": "Technical"
+   },
+   "file": "docs/joints.pdf",
+   "size": 17483006,
+   "pages": [
+    {
+     "src": "docs/pages/joints-01.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "ﻓﻮاﺻﻞاﻟﺘﻤﺪد ﻓﻲاﻷﺑﻨﻴﺔ"
+    },
+    {
+     "src": "docs/pages/joints-02.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ ﺳﻢﻳﻤﺘﺪﻣﻦاﻋﻠﻰﻧﻘﻄﻪﻓﻲاﻟﻤﺒﻨﻰ5ﺳﻢاﻟﻰ2ﺎﺑﻌﺮض اﻟﺘﻌﺮﻳﻒ:ﻓﺮاغ اﻧﺸﺎﺋﻲﻣﺨﻄﻂﻣﺴﺒﻘ ت(اﻟﻘﻮاﻋﺪﻻﺗﻔﺼﻞ)و اﻟﺤﻮاﺋﻂو ﻳﺘﻮﻗﻒاﻋﻠﻰاﻻﺳﺎﺳﺎ اﻻﻋﻤﺪﻩ و ﻳﺴﺘﻤﺮﻧﺰوﻻﻋﺒﺮاﻻﺳﻘﻒو ﻟﺴﻨﻮﻳﺔو اﻟﻨﺎﺗﺠﺔﻋﻦاﻟﺘﻐﻴﻴﺮات اﻟﺤﺮارﻳﺔا اﻟﺤﺮﻩ ﻛﺔ اﻟﻬﺪف ﻣﻨﻪ:اﻟﺴﻤﺎح ﻟﻠﻤﺒﻨﻰﺑﺎﻟﺤﺮ ﺮوخ اﻟﻴﻮﻣﻴﺔدون ﺗﻮﻟﺪاﺟﻬﺎدات ﺗﺴﺒﺐﺷ ﻣﺘﺮ45اﻟﻰ40ﻛﻞ اﻟﻤﺴﺘﻤﺮﻩ ﻤﺒﺎﻧﻲاﻟﺨﺮﺳﺎﻧﻴﺔ اﻟﻤﺴﺎﻓﺎت ﺣﺴﺐاﻟﻜﻮد اﻟﺴﻌﻮدي:اﻟ 2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2 ﻣﺘﺮ4*4 :ﻓﻮاﺻﻞﺻﻐﻴﺮة ﻛﻞ ﺑﻼط اﻻﺳﻄﺢو اﻻرﺿﻴﺎت اﻟﺨﺎرﺟﻴﺔ"
+    },
+    {
+     "src": "docs/pages/joints-03.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ3 اﻟﻤﺒﺎﻧﻲاﻟﺨﺮﺳﺎﻧﻴﺔ"
+    },
+    {
+     "src": "docs/pages/joints-04.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ4"
+    },
+    {
+     "src": "docs/pages/joints-05.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ5 اﻟﻤﻮاد اﻟﻤﺴﺘﺨﺪﻣﺔﻓﻲاﻟﻔﻮاﺻﻞ ﺒﻞﺑﻮﻟﻲاﻳﺜﻴﻠﻴﻦ ﻟﻤﺸﺮب ﺑﺎﻟﺒﻴﺘﻮﻣﻴﻦ ﺣ اﻟﻮاح اﻟﻔﺎﻳﺒﺮا )ﻳﻮرﺛﻴﻦ ﻣﻌﺠﻮﻧﺔاﻟﻔﻮاﺻﻞ(ﺑﻮﻟﻲ"
+    },
+    {
+     "src": "docs/pages/joints-06.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ6 ﺗﻐﻄﻴﺔاﻟﻔﻮاﺻﻞ"
+    },
+    {
+     "src": "docs/pages/joints-07.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ7"
+    },
+    {
+     "src": "docs/pages/joints-08.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ8"
+    },
+    {
+     "src": "docs/pages/joints-09.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ9"
+    },
+    {
+     "src": "docs/pages/joints-10.webp",
+     "w": 1400,
+     "h": 788,
+     "text": "2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ2025 ©ﺷﺮﻛﺔﺗﻄﻮﻳﺮﻟﻠﻤﺒﺎﻧﻲ ق ﻣﺤﻔﻮﻇﺔﻟـ ﻮ ﺟﻤﻴﻊاﻟﺤﻘ10 ﻓﻮاﺻﻞاﻟﺘﻤﺪد ﻓﻲﺑﻼط اﻻﺳﻄﺢ"
+    },
+    {
+     "src": "docs/pages/joints-11.webp",
+     "w": 1400,
+     "h": 788,
+     "text": ""
+    }
+   ],
+   "visible": true
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MADINAH SIGNATURE 360 — مبادرات طيبة</title>
+<meta name="description" content="مبادرات وإنجازات شركة تطوير للمباني بمنطقة المدينة المنورة">
+<meta name="theme-color" content="#041f1c">
+<script>try{if(localStorage.getItem("ms360-theme")==="navy")document.documentElement.dataset.theme="navy"}catch(_){}</script>
+<meta property="og:title" content="MADINAH SIGNATURE 360 — مبادرات طيبة">
+<meta property="og:description" content="مبادرات وإنجازات شركة تطوير للمباني بمنطقة المدينة المنورة">
+<meta property="og:type" content="website">
+<link rel="icon" href="./brand/favicon.png" type="image/png">
+<link rel="preload" href="./data/content.json" as="fetch" crossorigin="anonymous">
+<link rel="preload" as="image" href="./brand/nabawi.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="./brand/nabawi-small.webp" media="(max-width:700px)">
+<style>
+#boot img{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+#intro{position:fixed;inset:0;z-index:5000;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vh;background:var(--color-night,#041f1c);color:#fff;font-family:system-ui,sans-serif;animation:iout .9s ease-in 3s forwards}
+#intro .lg{width:min(64vw,34vh,360px);animation:irise .9s cubic-bezier(.2,.7,.2,1) .2s both}
+#intro .bd{position:relative;width:min(100vw,76vh);aspect-ratio:864/615;transform-origin:82% 75%;animation:ienter 3.9s linear both}
+#intro .bd img{width:100%;height:100%;display:block;-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 82%,transparent),linear-gradient(transparent 6%,#000 40%,#000 74%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 12%,#000 82%,transparent),linear-gradient(transparent 6%,#000 40%,#000 74%,transparent);mask-composite:intersect}
+#intro p{margin:0;font-size:clamp(1rem,2.4vw,1.5rem);text-align:center;padding:0 1rem;animation:irise .9s ease .8s both}
+#intro button{position:absolute;bottom:calc(1.2rem + env(safe-area-inset-bottom));inset-inline-end:1.2rem;min-height:40px;padding:0 1.1rem;border:1px solid #ffffff66;border-radius:99px;background:#0006;color:#fff;font:inherit;cursor:pointer;z-index:2}
+html.intro .hero .rise,html.intro .unveil{animation-play-state:paused!important}
+@keyframes irise{from{transform:translateY(24px)}}
+@keyframes ienter{0%{transform:scale(.96)}68%{transform:scale(1.08);animation-timing-function:cubic-bezier(.7,0,.9,.4)}100%{transform:scale(7)}}
+@keyframes iout{to{opacity:0;visibility:hidden}}
+</style>
+</head>
+<body><picture id="boot" aria-hidden="true"><source media="(max-width:700px)" srcset="./brand/nabawi-small.webp"><img src="./brand/nabawi.webp" alt="" fetchpriority="high" width="1920" height="1280"></picture><div id="intro"><img class="lg" src="./brand/logo-full.webp" alt="تطوير التعليم القابضة" width="1290" height="819"><div class="bd"><img src="./brand/hq.webp" alt="مبنى تطوير بالمدينة المنورة" width="864" height="615" fetchpriority="high"></div><p dir="rtl">من طيبة نصنع الأثر، وبالابتكار نرتقي بالبيئة التعليمية.</p><button type="button">تخطي</button></div>
+<script>(function(){var e=document.getElementById('intro'),h=document.documentElement,seen;try{seen=sessionStorage.getItem('ms360-intro')}catch(_){}
+if(location.hash.length>2)document.getElementById('boot').remove();
+if(seen||location.hash.length>2||matchMedia('(prefers-reduced-motion: reduce)').matches){e.remove();return}
+h.classList.add('intro');var done=function(){if(!e.isConnected)return;e.remove();h.classList.remove('intro');try{sessionStorage.setItem('ms360-intro','1')}catch(_){}}
+e.querySelector('button').onclick=done;setTimeout(done,3900);addEventListener('keydown',function(k){if(k.key==='Escape')done()})})()</script>
+<div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>
