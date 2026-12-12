@@ -3,6 +3,7 @@ import gsap from 'gsap'
 import {ScrollTrigger} from 'gsap/ScrollTrigger'
 import {useApp,type Initiative,type Img} from '../lib/data'
 import {Lattice,Reveal,Pic,reduced} from '../components/ui'
+import {GOALS} from '../lib/goals'
 gsap.registerPlugin(ScrollTrigger)
 export default function Home(){
   const {c,t,u,list}=useApp();const root=useRef<HTMLDivElement>(null);const s=c.settings
@@ -50,35 +51,35 @@ export default function Home(){
     <section className="wrap py-20 md:py-28">
       <div className="grid items-center gap-8 lg:grid-cols-2">
         <Reveal><p className="kicker">{u('نبذة','About')}</p><h2 className="display mt-2 text-3xl md:text-5xl">{u('المبادرات','Initiatives')}</h2>
-          <p className="mt-5 text-lg leading-loose md:text-xl">{u(`${list.length} مبادرة ميدانية في مدارس منطقة المدينة المنورة، من تأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي. لكل مبادرة قصتها وصورها.`,`${list.length} field initiatives in schools across the Madinah region, from furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care. Each one has its own story and photos.`)}</p><p className="vision mt-5 border-s-4 border-gold ps-3 text-base font-bold">{u('رؤية 2030: ','Vision 2030: ')}{u('ترتبط بمحور «مجتمع حيوي» ببيئة تعليمية آمنة ونظيفة ومستدامة.','Linked to “A Vibrant Society”: safe, clean and sustainable learning environments.')}</p></Reveal>
+          <p className="mt-5 text-lg leading-loose md:text-xl">{u(`${list.length} مبادرة ميدانية في مدارس منطقة المدينة المنورة، من تأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي. لكل مبادرة قصتها وصورها.`,`${list.length} field initiatives in schools across the Madinah region, from furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care. Each one has its own story and photos.`)} {u(...GOALS.initiatives)}</p></Reveal>
         <div className="grid grid-cols-2 gap-2">{features.map(i=><a key={i.id} href={'#/i/'+i.id} aria-label={t(i.title)} className="block overflow-hidden rounded-sm bg-night"><Pic img={i.cover} className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105" sizes="(max-width:1024px) 50vw, 25vw"/></a>)}</div></div>
       <ul className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">{c.axes.map(a=><li key={a.id}><a href={'#/initiatives?a='+a.id} className="axis-box group flex h-full flex-col rounded-md border border-ink/15 border-t-4 border-t-gold bg-white p-4 md:p-6"><h3 className="display text-base md:text-xl">{u(a.ar,a.en)}</h3><p className="mt-2 text-sm opacity-75">{list.filter(x=>x.axis===a.id).length} {u('مبادرات','initiatives')}</p><span className="mt-auto pt-4 font-bold text-teal-deep">{u('المزيد ←','More →')}</span></a></li>)}</ul>
     </section>
 
-    <Block vision={u('ترتبط بمحور «وطن طموح» بإبراز التميز المؤسسي وتقدير فرق العمل.','Linked to “An Ambitious Nation”: recognising institutional excellence and teams.')} tone="dark" kicker={u('التكريم والزيارات','Recognition and visits')} title={u('الإنجازات','Achievements')}
+    <Block goal={u(...GOALS.achievements)} tone="dark" kicker={u('التكريم والزيارات','Recognition and visits')} title={u('الإنجازات','Achievements')}
       text={u('تكريم، وزيارة الرؤساء التنفيذيين، وزيارة وزير التعليم لمدينة طيبة التعليمية، والزيارات الميدانية لفريق إدارة المرافق، موثّقة بصورها.','Recognition, the chief executives’ visit, the Minister of Education’s visit to Taibah Educational City, and facility team field visits, documented in photos.')}
       photos={c.visits.flatMap(v=>v.gallery[0]?[{to:'#/achievements?w=v-'+v.id,label:t(v.title),img:v.gallery[0]}]:[]).slice(0,4)}
       boxes={c.visits.slice(0,4).map(v=>({to:'#/achievements?w=v-'+v.id,title:t(v.title),note:u(v.gallery.length===1?'صورة واحدة':v.gallery.length===2?'صورتان':`${v.gallery.length} ${v.gallery.length<=10?'صور':'صورة'}`,`${v.gallery.length} photo${v.gallery.length===1?'':'s'}`)}))}/>
 
-    <Block vision={u('تدعم مستهدفات برنامج تنمية القدرات البشرية بتأهيل الكوادر.','Supports the Human Capability Development Program by training staff.')} kicker={u('تأهيل ومعرفة','Capability building')} title={u('ورش العمل','Workshops')}
+    <Block goal={u(...GOALS.workshops)} kicker={u('تأهيل ومعرفة','Capability building')} title={u('ورش العمل','Workshops')}
       text={u(`${allWs} من الورش والدورات والاجتماعات، منها دورة البواب المدرسي وتوعية الطلاب بالسلامة وتدريب الكوادر على أدوات التنظيف.`,`${allWs} workshops, courses and meetings, including gatekeeper training, student safety awareness and cleaning-tool training.`)}
       photos={picks.flatMap(w=>[{to:'#/workshops?w='+w.id,label:t(w.title),img:w.gallery[0]}])}
       boxes={picks.map(w=>({to:'#/workshops?w='+w.id,title:t(w.title),note:''}))}/>
 
-    <Block vision={u('ترتبط بمحور «وطن طموح» بمتابعة الأداء بأرقام موثّقة.','Linked to “An Ambitious Nation”: tracking performance with documented figures.')} tone="dark" kicker={u('أرقام موثّقة','Documented figures')} title={u('المؤشرات','Impact figures')}
+    <Block goal={u(...GOALS.dashboard)} tone="dark" kicker={u('أرقام موثّقة','Documented figures')} title={u('المؤشرات','Impact figures')}
       text={u('أبرز الأرقام الموثّقة من ملفات المبادرات، ولكل رقم مصدره في لوحة المؤشرات.','Key documented figures from the initiative files, each with its source on the dashboard.')}
       photos={[]} boxes={stats.map(m=>({to:'#/dashboard',big:m.value.toLocaleString('en-US'),title:t(m.label),note:''}))}/>
 
-    <section id="launch" aria-labelledby="launch-title" className="home-launch wrap py-20 md:py-28"><h2 id="launch-title" className="display text-center text-3xl md:text-5xl">{u('رسالة التدشين','Launch message')}</h2>
-      <div className="launch-space mx-auto mt-8 min-h-[40svh] max-w-4xl rounded-lg border border-ink/15 border-t-4 border-t-gold bg-white p-6 text-lg leading-loose text-ink md:p-10">{s.launch&&<p>{t(s.launch)}</p>}</div></section>
+    <section id="launch" className="home-launch relative flex min-h-[70svh] items-center overflow-hidden"><div className="absolute inset-0 overflow-hidden"><img src={'./'+s.closing.src} alt={u(s.closing.alt,s.closing.altEn??'')} loading="lazy" width={s.closing.w} height={s.closing.h} className="par h-[115%] w-full object-cover"/></div>
+      <div className="launch-space wrap relative text-center">{s.launch&&<p className="display rounded-lg bg-night/70 p-6 text-2xl text-white md:text-4xl">{t(s.launch)}</p>}</div></section>
   </div>
 }
 type Tile={to:string;title:string;note:string;big?:string}
-function Block({vision,kicker,title,text,photos,boxes,tone}:{vision:string;kicker:string;title:string;text:string;photos:{to:string;label:string;img:Img}[];boxes:Tile[];tone?:'dark'}){
+function Block({goal,kicker,title,text,photos,boxes,tone}:{goal:string;kicker:string;title:string;text:string;photos:{to:string;label:string;img:Img}[];boxes:Tile[];tone?:'dark'}){
   const {u}=useApp();const dark=tone==='dark'
   return <section className={'home-block py-20 md:py-28 '+(dark?'bg-night text-white':'')}><div className="wrap">
     <div className={'grid items-center gap-8 '+(photos.length?'lg:grid-cols-2':'')}>
-      <Reveal><p className={'kicker '+(dark?'!text-gold':'')}>{kicker}</p><h2 className="display mt-2 text-3xl md:text-5xl">{title}</h2><p className="mt-5 text-lg leading-loose md:text-xl">{text}</p><p className="vision mt-5 border-s-4 border-gold ps-3 text-base font-bold">{u('رؤية 2030: ','Vision 2030: ')}{vision}</p></Reveal>
+      <Reveal><p className={'kicker '+(dark?'!text-gold':'')}>{kicker}</p><h2 className="display mt-2 text-3xl md:text-5xl">{title}</h2><p className="mt-5 text-lg leading-loose md:text-xl">{text} {goal}</p></Reveal>
       {photos.length>0&&<div className="grid grid-cols-2 gap-2">{photos.map(p=><a key={p.to} href={p.to} aria-label={p.label} className="block overflow-hidden rounded-sm"><Pic img={p.img} className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105" sizes="(max-width:1024px) 50vw, 25vw"/></a>)}</div>}</div>
     <ul className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">{boxes.map(b=><li key={b.title}><a href={b.to} className="more-box flex h-full flex-col rounded-md border border-ink/15 border-t-4 border-t-gold bg-white p-4 text-ink md:p-6">
       {b.big&&<span className="display text-4xl text-teal-deep md:text-5xl">{b.big}</span>}<h3 className="display text-base md:text-xl">{b.title}</h3>{b.note&&<p className="mt-2 text-sm opacity-75">{b.note}</p>}<span className="mt-auto pt-4 font-bold text-teal-deep">{u('المزيد ←','More →')}</span></a></li>)}</ul>

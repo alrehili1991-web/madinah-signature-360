@@ -2,6 +2,7 @@ import {useState} from 'react'
 import {BarChart,Bar,XAxis,YAxis,Tooltip,ResponsiveContainer,Legend,CartesianGrid} from 'recharts'
 import {useApp} from '../lib/data'
 import {PageHead,Counter,Reveal} from '../components/ui'
+import {GOALS} from '../lib/goals'
 const GROUPS:[string,string,string][]=[['operations','التشغيل والكوادر','Operations'],['engineering','الأعمال الهندسية','Engineering'],['environment','الأثر البيئي','Environment'],['safety','الأمن والسلامة','Safety']]
 export default function Dashboard(){
   const {c,t,u,list,lang}=useApp();const [axis,setAxis]=useState(''),[period,setPeriod]=useState(''),[loc,setLoc]=useState('')
@@ -14,7 +15,7 @@ export default function Dashboard(){
   const head=[[inits.length,u('إجمالي المبادرات المعروضة','Initiatives')],[done,u('نُفّذت أو طُبّقت','Implemented')],[ongoing,u('مستمرة','Ongoing')],[partners,u('جهات مشاركة مسمّاة','Named parties')]].filter(x=>x[0])
   const sel=(v:string,set:(s:string)=>void,label:string,opts:[string,string][])=><label className="text-sm">{label}<select className="field" value={v} onChange={e=>set(e.target.value)}><option value="">{u('الكل','All')}</option>{opts.map(([a,b])=><option key={a} value={a}>{b}</option>)}</select></label>
   const tip={direction:lang==='ar'?'rtl':'ltr',borderRadius:8,color:'var(--color-ink)'} as const
-  return <><PageHead kicker="Executive Impact Dashboard" title={u('لوحة الأثر التنفيذية','Executive impact dashboard')}>{u('كل رقم هنا مأخوذ من مستند مذكور تحته. لا تتوفر في الملفات وفورات مالية ولا أعداد مستفيدين، لذلك لا تُعرض.','Every figure cites its source. The files contain no financial savings or beneficiary counts, so none are shown.')}</PageHead>
+  return <><PageHead kicker="Executive Impact Dashboard" title={u('لوحة الأثر التنفيذية','Executive impact dashboard')}>{u('كل رقم هنا مأخوذ من مستند مذكور تحته. لا تتوفر في الملفات وفورات مالية ولا أعداد مستفيدين، لذلك لا تُعرض.','Every figure cites its source. The files contain no financial savings or beneficiary counts, so none are shown.')} {u(...GOALS.dashboard)}</PageHead>
     <div className="wrap py-8"><div className="grid gap-3 sm:grid-cols-3">{sel(axis,setAxis,u('التصنيف','Category'),c.axes.map(a=>[a.id,u(a.ar,a.en)]))}{sel(period,setPeriod,u('الفترة','Period'),[['2025','1447هـ / 2025'],['2026','2026']])}{sel(loc,setLoc,u('الموقع','Location'),[['region',u('المنطقة (إجمالي)','Region total')],...c.places.map(p=>[p.id,t(p.name)] as [string,string])])}</div>
       <div className="mt-8 grid grid-cols-2 gap-px bg-ink/15 lg:grid-cols-4">{head.map(([v,l])=><div key={l as string} className="bg-night p-5 text-white"><p className="display text-5xl text-gold"><Counter to={v as number}/></p><p className="text-sm">{l as string}</p></div>)}</div>
       {GROUPS.map(([g,a,e])=>{const x=ms.filter(m=>m.group===g);return x.length?<section key={g} className="mt-12"><h2 className="display text-2xl">{u(a,e)}</h2><div className="mt-4 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">{x.map(m=><Reveal key={m.id} className="border-t-2 border-teal pt-3"><p className="display text-5xl text-teal-deep"><Counter to={m.value} prefix={m.prefix}/></p><p className="font-bold">{t(m.label)}</p><p className="text-xs opacity-75">{m.source}</p></Reveal>)}</div></section>:null})}
